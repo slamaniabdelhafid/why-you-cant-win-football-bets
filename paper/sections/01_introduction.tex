@@ -1,0 +1,77 @@
+\section{Introduction}\label{sec:intro}
+
+Association football is the largest betting market in the world, and its prices are among the most studied
+probability forecasts in economics and statistics. A large literature builds statistical models of match outcomes
+from public information (goals, results, shots, ratings) and asks whether those models can beat the bookmakers
+\citep{maher1982,dixon1997,hvattum2010,constantinou2013,koopman2015}. Reported answers range from enthusiastic
+to sceptical. Many positive results come from a single league, a few seasons, a soft benchmark (an average or a
+single high-margin bookmaker) or an evaluation that was chosen after the data were seen.
+
+This paper asks a narrow and practical question:
+
+\begin{quote}
+\emph{With free data only, can we demonstrate, with statistical evidence on matches never used in development, a
+betting edge over the closing market?}
+\end{quote}
+
+\noindent ``No'' was an acceptable answer from the start, and it is mostly the answer we obtain. The contribution is
+less the answer itself than \emph{how} it was obtained. Every confirmatory claim was pre-registered, the code was frozen
+by hash before the test data were touched, the test data were opened once, and every hypothesis tried along the way
+is counted and corrected for. The negative results are the main result.
+
+\paragraph{Why it matters.} Three audiences care. Forecasting researchers use betting odds as a benchmark, and they need
+to know how hard that benchmark is to beat and how the result depends on the margin-removal method and on the
+bookmaker used. Researchers in empirical finance and the replication literature will recognise
+the problem of searching many strategies on one historical sample
+\citep{white2000,sullivan1999,bailey2017,harvey2016}. Betting markets are a clean, low-stakes laboratory for it.
+Finally, retail bettors are offered a steady stream of ``models'' and ``systems''. A transparent, fully reproducible
+negative result, with the arithmetic of bankroll ruin, is a useful public good.
+
+\paragraph{Contributions.}
+\begin{itemize}
+\item \textbf{A pre-registered, single-use holdout evaluation} of football betting hypotheses. Three tests were written
+down, with success, failure and inconclusive criteria and a power analysis. The code was frozen by SHA-256 hash and
+the holdout was run once, with every access logged (Section~\ref{sec:prereg}, Figure~\ref{fig:timeline}).
+\item \textbf{A full accounting of the strategy search.} All \NTally{} variants tried during development are counted. A
+global White Reality Check and Hansen SPA test over the rebuilt variants shows that none has significant profit
+after correction (Section~\ref{sec:search}).
+\item \textbf{Model versus market on \NDevMatches{} development matches.} Elo, pi-ratings, Dixon--Coles,
+regularised logistic regression, gradient boosting and their ensemble are all compared with power-devigged Pinnacle
+closing odds. An encompassing (log-pool) test shows that the models add no information to the market, in
+development and in the holdout (Sections~\ref{sec:res-models} and~\ref{sec:res-holdout}).
+\item \textbf{A pre-registered replication of the price-dispersion idea} of \citet{kaunitz2017}. We find a
+statistically robust closing-line value (CLV) at soft bookmakers' prices, but no significant profit. Exploratory
+analysis traces the signal mostly to one bookmaker (Section~\ref{sec:res-explore}).
+\item \textbf{Theory that explains the pattern} (Section~\ref{sec:theory}). We give an information-ordering argument for why
+public-data models cannot beat a calibrated closing line, a simple pricing model for soft-book deviations, the exact
+link between CLV and expected return and the conditions under which it fails, the variance arithmetic that makes ROI
+uninformative at these sample sizes, and gambler's-ruin and Kelly calculations for small bankrolls.
+\item \textbf{A reproducible pipeline.} Every number in this paper is a macro generated from committed result files, and
+a cross-check script verifies them (see the Reproducibility statement).
+\end{itemize}
+
+\paragraph{Summary of findings.}
+\begin{itemize}
+\item \textbf{Models.} In development, the closing market beat every model by \DLLBest{} to \DLLWorst{} nats per match. On
+the holdout, the frozen ensemble received a negative weight when pooled with the closing market
+($b=\HoTOneBthree$, one-sided $p=\HoTOneP$), so the pre-registered FAILURE criterion was met.
+\item \textbf{Market-disagreement rule (test 2).} Backing outcomes the market rates well above our model had a development
+ROI of \HDisDevROI{} but a CLV of \HDisDevCLV{}. The holdout reproduced the pattern (ROI \HoTwoROI, CLV \HoTwoCLV) and
+the test failed.
+\item \textbf{Soft-bookmaker consensus deviation (test 3).} The holdout CLV was \HoThreeCLV{} [\HoThreeCLVLo,
+\HoThreeCLVHi], Holm-adjusted $p=\HoThreeHolm$, so the test succeeded. The ROI was \HoThreeROI{} [\HoThreeROILo,
+\HoThreeROIHi]. Excluding the dominant bookmaker, CLV was \XpNoOneXCLV{} [\XpNoOneXCLVLo, \XpNoOneXCLVHi] (exploratory).
+\item \textbf{Bankroll.} With \CfgStake{} stakes on a \CfgBankroll{} bankroll, both holdout strategies went bust in their realised
+sequence of bets, after \PathThreeFiveRuinAt{} and \PathTwoFiveRuinAt{} bets. With 1\% stakes neither did. The
+surviving signal's growth-optimal stake is about \ThHoThreeKelly{} of the bankroll.
+\end{itemize}
+
+\paragraph{Outline.}
+\begin{itemize}
+\item Section~\ref{sec:related} reviews related work.
+\item Section~\ref{sec:data} describes the data.
+\item Section~\ref{sec:methods} describes the methods and the pre-registration protocol.
+\item Section~\ref{sec:results} presents development, holdout and exploratory results.
+\item Section~\ref{sec:theory} explains them.
+\item Sections~\ref{sec:discussion}--\ref{sec:conclusion} discuss implications and limitations, and conclude.
+\end{itemize}

@@ -1,0 +1,38 @@
+\section{Derivations}\label{app:derivations}
+
+\paragraph{Power devig.} For $B=\sum_k\pi_k>1$ with $\pi_k\in(0,1)$, the function $S(c)=\sum_k\pi_k^c$ is continuous and strictly
+decreasing in $c$, with $S(1)=B>1$ and $S(c)\to0$ as $c\to\infty$. So a unique $c>1$ solves $S(c)=1$. Since
+$\pi_k^c/\pi_k=\pi_k^{c-1}$ is smaller for smaller $\pi_k$, longshots lose proportionally more probability than favourites.
+
+\paragraph{Cluster design effect.} With $G$ matchweek clusters of sizes $n_g$ and bet returns $R_{gi}$, the variance of the mean
+is $\operatorname{Var}(\bar R)=n^{-2}\sum_g\operatorname{Var}\bigl(\sum_iR_{gi}\bigr)$. Positive within-week correlation (for
+example, several bets on one match in test 2) inflates it relative to $\sigma^2/n$. All our standard errors use the
+cluster-robust estimator $n^{-2}\sum_g\bigl(\sum_i(R_{gi}-\bar R)\bigr)^2\cdot G/(G-1)$, with $t_{G-1}$ reference
+distributions.
+
+\paragraph{Diffusion approximation to ruin.} Let $W_t$ be the bankroll in stake units, with drift $\mu$ and variance $\sigma^2$
+per bet. For Brownian motion with drift started at $k>0$, the function $u(x)=P(\text{hit }0\mid W_0=x)$ solves
+$\tfrac12\sigma^2u''+\mu u'=0$ with $u(0)=1$ and $u(\infty)=0$. The solution is $u(x)=e^{-2\mu x/\sigma^2}$ for $\mu>0$. For
+$\mu\le0$ the boundary at infinity cannot be held and $u\equiv1$. The discrete random walk converges to this limit as the
+stake becomes small relative to the bankroll \citep{feller1968}. With only six stake units the approximation is rough,
+which is why we report Monte Carlo figures as well.
+
+\paragraph{Kelly fraction.} For flat fraction $f$, $g(f)=\mathbb E\log(1+fR)=f\mathbb E R-\tfrac12f^2\mathbb ER^2+O(f^3)$. Maximising
+gives $f^*\approx\mu/(\sigma^2+\mu^2)\approx\mu/\sigma^2$ and $g(f^*)\approx\mu^2/(2\sigma^2)$. Moreover $g(f)<0$ for
+$f>2f^*$ to the same order, so over-betting by a factor of two or more turns a positive edge into a negative growth rate.
+We also maximise $g$ numerically over the empirical bet set (Table~\ref{tab:theory}).
+
+\paragraph{Maximum of $J$ price errors.} If $X_1,\dots,X_J$ are independent $N(0,s^2)$, then $\mathbb E\max_jX_j\le s\sqrt{2\log J}$,
+with equality asymptotically. Equation~(\ref{eq:maxedge}) applies this to relative price errors. Correlated errors (books
+copying each other) reduce the effective $J$.
+
+\section{All development strategy variants}\label{app:variants}
+\input{tables/tab_variants}
+
+\section{The pre-registration document}\label{app:prereg}
+The pre-registration is reproduced below exactly as committed (Amendment 1 included); its status lines describe the state at the time of that commit, before the holdout run. Its SHA-256 (line endings
+normalised to LF) was the unlock key for the holdout. Section numbers below refer to the document's own sections.
+
+{\small
+\input{generated/prereg.tex}
+}

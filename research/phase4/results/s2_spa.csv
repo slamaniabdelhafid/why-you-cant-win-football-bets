@@ -1,0 +1,5 @@
+metric,family,T_weeks,K,best,best_mean,rc_p,spa_p_consistent,spa_p_lower,spa_p_upper,n_boot,block
+roi,all60,200,59,OU25|P0.05|max_raw|pre,0.0541,0.182,0.3785,0.305,0.3925,2000,4
+clv,all60,200,59,1X2|P0|max_raw|pre,0.5885425283999629,0.0,0.0,0.0,0.0,2000,4
+roi,gettable48,200,47,1X2|P0|max_cap5|pre,0.8539974999999999,0.1255,0.7795,0.656,0.8005,2000,4
+clv,gettable48,200,47,OU25|P0|max_cap5|pre,0.14793733294080125,0.0,0.0,0.0,0.0,2000,4

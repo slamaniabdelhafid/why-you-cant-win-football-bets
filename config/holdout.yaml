@@ -1,0 +1,23 @@
+# LOCKED HOLDOUT (confirmed by user 2026-11-30). Do not edit without explicit user approval.
+# Code refuses to return these seasons for any evaluation/backtest unless a pre-registered
+# strategy evaluation is explicitly requested (implemented in Phase 4).
+holdout_seasons: ["2425", "2526"]
+development:
+  warmup_seasons: ["0506", "0607", "0708", "0809", "0910", "1011", "1112"]
+  first_eval_season_1x2: "1213"     # Pinnacle closing 1X2 available
+  first_eval_season_ou25: "1920"    # closing O/U 2.5 available
+  last_dev_season: "2324"
+live_from_season: "2627"
+
+# Benchmark that applies within the holdout (documented, not yet used):
+#   2024/25:                  Pinnacle closing (~100% coverage); Betfair Exchange closing also available
+#   2025/26 to ~mid-Jan 2026: Pinnacle closing (E0 last 2026-01-08, SP1 2026-01-12, I1/D1 2026-01-14, F1 2026-01-04)
+#   2025/26 after Pinnacle stops: Betfair Exchange closing net of commission, else market-average closing
+
+# Pre-registered unlock (Phase 4). Stays disabled until the user says "open the holdout".
+# When enabled, prereg_sha256 must equal sha256(docs/PREREGISTRATION.md) as committed, otherwise the
+# holdout stays locked (any later edit of the pre-registration re-locks it).
+holdout_unlock:
+  enabled: false
+  prereg_file: docs/PREREGISTRATION.md
+  prereg_sha256: "1be1029f6b9d2e6f6ac1072b82f24f9be26a670efe8aea0570d1350909e7ba12"

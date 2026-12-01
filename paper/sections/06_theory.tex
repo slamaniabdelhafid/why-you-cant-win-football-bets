@@ -1,0 +1,219 @@
+\section{Why the results came out this way}\label{sec:theory}
+
+\subsection{Why public-data models cannot beat a calibrated closing line}\label{sec:theory-info}
+Let $Y\in\{H,D,A\}$ be the outcome and let $\mathcal F_{\mathrm{pub}}$ be the information in public match data:
+results, goals, shots and ratings. Let $\mathcal F_{\mathrm{close}}$ be the information reflected in closing prices. The
+closing line additionally reflects team news, confirmed line-ups, injuries, weather, motivation and the positions of
+informed bettors. Market makers who accept large stakes, such as Pinnacle and the exchanges, move their prices in
+response to that money \citep{glosten1985,levitt2004}. Two assumptions are natural.
+
+\begin{itemize}
+\item[(A1)] \emph{Information ordering:} $\mathcal F_{\mathrm{pub}}\subseteq\mathcal F_{\mathrm{close}}$. Everything in our
+data was public before the match and is cheap to process.
+\item[(A2)] \emph{Calibration:} the devigged closing probabilities satisfy $m=P(Y\mid\mathcal F_{\mathrm{close}})$.
+\end{itemize}
+
+\begin{proposition}\label{prop:info}
+Under (A1)--(A2), any forecast $q$ that is $\mathcal F_{\mathrm{pub}}$-measurable satisfies
+\[
+\mathbb E\bigl[-\log q_Y\bigr]-\mathbb E\bigl[-\log m_Y\bigr]=\mathbb E\bigl[\mathrm{KL}(m\,\|\,q)\bigr]\;\ge 0,
+\]
+with equality only if $q=m$ almost surely. In the log-pool (\ref{eq:blend}), the population weight on $q$ is $b=0$.
+\end{proposition}
+\begin{proof}
+Conditioning on $\mathcal F_{\mathrm{close}}$ (to which $q$ is measurable, by A1) and using A2,
+$\mathbb E[-\log q_Y+\log m_Y\mid\mathcal F_{\mathrm{close}}]=\sum_k m_k\log(m_k/q_k)=\mathrm{KL}(m\|q)\ge0$.
+Taking expectations gives the first claim. For the second, the likelihood of the pooled model in (\ref{eq:blend}) is
+maximised in population at the true conditional law. Since $P(Y\mid m,q)=P(Y\mid m)=m$ by A1--A2, this is attained at
+$a=1$, $b=0$ and $c=0$.
+\end{proof}
+
+Two caveats apply. Proposition~\ref{prop:info} concerns population quantities. In finite samples, or if the devig
+recovers $m$ only approximately, the estimated $b$ can differ from zero even when (A1)--(A2) hold. This is why we test
+$b$ against an interval rather than a point.
+
+The proposition is the forecasting analogue of the efficient-markets hypothesis in its semi-strong form
+\citep{fama1970}. Prices aggregate dispersed information \citep{hayek1945,wolfers2004}, so a forecaster with strictly less
+information cannot win on a proper scoring rule. The empirical content lies in (A2). If the closing line were
+mis-calibrated in a way that public data could detect, $b$ would be positive. We find $b<0$ in development and in the
+holdout, with confidence intervals ruling out $b\ge 0.25$. A negative population $b$ would mean the market slightly
+\emph{over}-reacts to rating-type information. That is plausible if recreational money follows recent form, though our
+intervals cannot distinguish a small negative $b$ from zero with confidence.
+
+\citet{grossman1980} explain why (A2) can hold only approximately. If prices were perfectly informative, nobody would pay
+to gather information. In equilibrium the residual inefficiency is bounded by the cost of acquiring and trading on
+information. In fixed-odds betting that cost includes the bookmaker margin, a few percent per bet. A public-data model
+competes against informed traders who already paid that cost. The gap we measure (\DLLEns{} nats per match) means the
+public model forgoes a large amount of information, not a small one.
+
+\subsection{A simple model of soft-bookmaker deviations}\label{sec:theory-soft}
+Why should a soft bookmaker ever offer a price \emph{better} than the fair consensus? Let $p$ be the true probability of an
+outcome, which the consensus estimates well. Bookmaker $j$ quotes
+\begin{equation}
+o_j = \frac{1}{(p+\varepsilon_j)(1+\mu_j)},
+\end{equation}
+where $\mu_j>0$ is its margin and $\varepsilon_j$ is a pricing deviation. The deviation can arise from:
+\begin{itemize}
+\item \emph{latency}: the book updates after the market has moved;
+\item \emph{risk management}: shading prices to balance liabilities or to exploit predictable customer biases
+\citep{levitt2004,whelan2024};
+\item \emph{promotional pricing}: boosted odds;
+\item \emph{customer base}: a book serving different markets may price for a different clientele.
+\end{itemize}
+The expected one-unit return of backing at book $j$ is
+\begin{equation}
+\mathbb E[o_jY]-1=\frac{p}{(p+\varepsilon_j)(1+\mu_j)}-1\;\approx\;-\mu_j-\frac{\varepsilon_j}{p}\quad(\text{small }\mu_j,\varepsilon_j/p),
+\end{equation}
+which is positive only when $-\varepsilon_j/p>\mu_j$, that is, when the book under-prices the outcome by more than its
+margin. A bettor choosing the best of $J$ books captures the extreme of $-\varepsilon_j/p-\mu_j$. If relative errors are
+roughly independent with standard deviation $s$, the maximum of $J$ draws is about $s\sqrt{2\log J}$ \citep{feller1968}, so
+\begin{equation}
+\mathbb E\Bigl[\max_j\bigl(\mathbb E[o_jY]-1\bigr)\Bigr]\;\approx\; s\sqrt{2\log J}-\bar\mu. \label{eq:maxedge}
+\end{equation}
+Positive value at the best price therefore needs price dispersion that is large relative to the margin. That is the
+regime the consensus-deviation rule selects. Three consequences follow, and the data match each.
+\begin{enumerate}
+\item \textbf{Small effects.} With soft-book margins of several percent, (\ref{eq:maxedge}) is positive only on the
+minority of matches with unusually large $|\varepsilon_j|$, and the surplus is of the order of a percent. That matches
+test 3's \HoThreeCLV.
+\item \textbf{Short lives.} Latency errors decay as books update. A deviation visible in a snapshot may last minutes, which
+is why timestamps matter (Section~\ref{sec:limitations}).
+\item \textbf{Concentration.} The surplus comes from the books with the largest $s_j$ relative to $\mu_j$. In the holdout
+that was 1xBet, whose selected prices supplied most of the CLV.
+\end{enumerate}
+Finally, a book with persistent negative $\varepsilon_j$ for informed customers loses money to them. It can raise $\mu_j$,
+correct its prices, or limit those customers. The reported regulatory evidence \citep{covers2025} and the experience of
+\citet{kaunitz2017} suggest the third response is common.
+
+\subsection{CLV and expected return}\label{sec:theory-clv}
+\begin{proposition}\label{prop:clv}
+Let a bet on outcome $k$ be placed at price $o$, with the decision based on information $\mathcal G\subseteq\mathcal F_{\mathrm{close}}$.
+If the closing line is conditionally calibrated, $P(Y=k\mid\mathcal F_{\mathrm{close}})=p^{\mathrm{close}}_k$, then
+$\mathbb E[oY_k-1\mid\mathcal F_{\mathrm{close}}]=o\,p^{\mathrm{close}}_k-1=\mathrm{CLV}$. Averaged over any rule whose bets are
+$\mathcal F_{\mathrm{close}}$-measurable, expected ROI equals expected CLV.
+\end{proposition}
+\begin{proof}
+$o$ and the selection event are $\mathcal F_{\mathrm{close}}$-measurable, so
+$\mathbb E[oY_k\mid\mathcal F_{\mathrm{close}}]=o\,P(Y=k\mid\mathcal F_{\mathrm{close}})$. Iterated expectations give the
+unconditional statement.
+\end{proof}
+
+The proposition explains why CLV is a better measure than ROI. It removes the outcome noise $o(Y_k-p^{\mathrm{close}}_k)$,
+which has mean zero but a large variance (Section~\ref{sec:theory-roi}). It also shows that CLV is an expectation
+\emph{under a model}, and it is exactly right only under four conditions:
+\begin{enumerate}
+\item[(i)] \textbf{Conditional calibration.} The closing line must be calibrated on every subset a strategy can select,
+not just on average. This is stronger than aggregate calibration, and a selection rule can find exactly the subsets
+where it fails.
+\item[(ii)] \textbf{The right devig.} The devig must recover $p^{\mathrm{close}}$. Power and Shin differ most for longshots
+(Table~\ref{tab:margin}).
+\item[(iii)] \textbf{A sharp benchmark.} After the Pinnacle gap, a noisier benchmark adds noise to CLV. If the
+benchmark's errors are correlated with the selection, it also adds bias.
+\item[(iv)] \textbf{Executable prices.} The prices must be obtainable at the stake assumed, with no limits or
+cancellations.
+\end{enumerate}
+Section~\ref{sec:theory-roi} gives evidence that (i) may fail for test 2. Section~\ref{sec:theory-fragile} gives
+evidence that (iii) matters for test 3.
+
+\subsection{Why ROI is so noisy, and test 2's ROI with negative CLV}\label{sec:theory-roi}
+For a one-unit bet at odds $o$ with win probability $p$, $R=oY-1$ has
+\begin{equation}
+\mathbb E[R]=op-1,\qquad \operatorname{Var}(R)=o^2p(1-p)\;\approx\;o-1\ \ \text{when }p\approx1/o.
+\end{equation}
+For $n$ independent bets, $\mathrm{SD}(\widehat{\mathrm{ROI}})=\sqrt{\overline{o^2p(1-p)}/n}$. At even-money odds of 2.0,
+1{,}000 bets give an ROI standard deviation of \NoiseSDTwoK{}. A 95\% interval from 350 bets is $\pm$\NoiseHWTwoThreeFifty{}.
+For a strategy with a true edge of about 1\%, a season's ROI is almost pure noise. By contrast CLV, as a per-bet expectation,
+has a per-bet standard deviation of only \SDCLVThree{} for test 3. That is why far fewer bets are needed to detect an edge
+through CLV (Figure~\ref{fig:bets_needed}).
+
+\paragraph{Is test 2 consistent with no edge?} Table~\ref{tab:theory} applies this to the strategies carried to the holdout.
+If the closing line is right, test 2's expected ROI equals its CLV, \HoTwoCLV. The realised ROI was \HoTwoROI. With a
+per-bet standard deviation of \ThHoTwoSDUnit{} units and \HoTwoN{} bets, the standard error of ROI is \ThHoTwoSERoi{}
+assuming independence. The cluster-robust statistic for realised minus expected return is $z=\ThHoTwoZ$ (two-sided
+$p=\ThHoTwoPz$).
+\begin{itemize}
+\item \textbf{The holdout alone} is not inconsistent with zero edge at the 5\% level. Test 2 won \ThHoTwoWinRate{} of
+its bets against a mean closing probability of \ThHoTwoPClose{} ($z=\ThHoTwoZWins$).
+\item \textbf{Development showed the same sign more strongly}: realised minus expected $z=\ThDevHDisZ$ ($p=\ThDevHDisPz$),
+with wins exceeding the closing-implied number by $z=\ThDevHDisZWins$.
+\end{itemize}
+
+Two readings are possible.
+\begin{itemize}
+\item \textbf{Selection on luck.} H-DISAGREE was chosen \emph{because} its development ROI looked good. Its development
+$z$ is therefore biased upwards, by the same winner's-curse logic that the Reality Check corrects for. On this reading
+the holdout's $z=\ThHoTwoZ$ is the only clean evidence, and it is weak.
+\item \textbf{A failure of condition (i).} Outcomes that the market rates far above a ratings model may be teams whose
+strength has changed for reasons the market has seen but has not fully priced. This is a subset on which the
+power-devigged closing line under-states the win probability, a residual favourite--longshot or under-reaction effect
+\citep{moskowitz2021,whelan2024}.
+\end{itemize}
+We did not pre-register this question, so the holdout cannot settle it. It is a well-defined hypothesis for new data:
+on H-DISAGREE selections, realised wins exceed closing-implied wins. If true, it would show that CLV can understate the
+value of some bets, and that ``beat the closing line'' is a model-based criterion with its own blind spots. For test 3, by
+contrast, realised ROI and CLV agree ($z=\ThHoThreeZ$), so CLV gives a coherent account of those bets.
+
+\input{tables/tab_theory}
+
+\subsection{Gambler's ruin and the Kelly criterion}\label{sec:theory-ruin}
+Measure the bankroll in units of the flat stake: $k=B/s$. A sequence of bets with per-unit mean $\mu$ and variance
+$\sigma^2$ is approximately a Brownian motion with drift, and the probability of \emph{ever} being ruined is
+\begin{equation}
+P_{\mathrm{ruin}}\approx\exp\!\bigl(-2\mu k/\sigma^2\bigr)\quad(\mu>0),\qquad P_{\mathrm{ruin}}=1\quad(\mu\le0),\label{eq:ruin}
+\end{equation}
+the diffusion limit of the classical gambler's-ruin problem \citep{feller1968}. For test 3, take $\mu$ = CLV = \HoThreeCLV{} and
+$\sigma^2=\ThHoThreeVar$:
+\begin{itemize}
+\item with \CfgStake{} stakes on \CfgBankroll{} ($k=6$), $P_{\mathrm{ruin}}\approx\ThRuinSix$;
+\item with 1\% stakes ($k=100$), $P_{\mathrm{ruin}}\approx\ThRuinHundred{}$ over an infinite horizon, and much less over two
+seasons (Table~\ref{tab:bankroll}).
+\end{itemize}
+For any strategy with $\mu\le0$, ruin is certain eventually, at any stake.
+
+The \citet{kelly1956} criterion chooses the stake fraction $f$ that maximises expected log growth,
+$g(f)=\mathbb E\log(1+fR)\approx f\mu-\tfrac12 f^2\sigma^2$. This gives $f^*\approx\mu/\sigma^2$, and $g(f)<0$ for
+$f>2f^*$. Using the holdout test-3 bets under the closing-line-right model, we get $f^*\approx\ThHoThreeKellyApprox$
+(exact numerical maximum: \ThHoThreeKelly; development bets: \ThDevCSoftKelly). The expected growth per bet is:
+\begin{itemize}
+\item \ThHoThreeGOne{}$\times10^{-4}$ at a 1\% stake;
+\item \ThHoThreeGTwo{}$\times10^{-4}$ at 2\%, which is already past $2f^*$;
+\item \ThHoThreeGFive{}\% at \CfgStakePct{} (the \CfgStake{} stake).
+\end{itemize}
+Figure~\ref{fig:kelly} plots these curves. Even if the edge were certain, a \CfgStake{} stake is about \FiveOverKelly{} times
+Kelly and has strongly negative growth. With the edge estimated rather than known, \citet{baker2013} show that the stake
+should be shrunk below $f^*$. The 1\% stake used here is already \StakeOverKelly{} times $f^*$, so a fraction of it would
+be the prudent choice.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.62\linewidth]{figures/fig_kelly}
+\caption{Expected log growth per bet as a function of the flat stake fraction, if the closing line is right
+($p^{\mathrm{close}}$ = true probability). It is positive only up to about twice the Kelly fraction, and negative
+everywhere for H-DISAGREE.}
+\label{fig:kelly}
+\end{figure}
+
+\subsection{Is the surviving edge structural or temporary?}\label{sec:theory-fragile}
+The model of Section~\ref{sec:theory-soft} predicts that consensus-deviation value comes from books whose price errors are
+large relative to their margins, and that it lasts only until those books correct or restrict. The exploratory results fit
+that description more than a structural anomaly.
+\begin{itemize}
+\item \textbf{Concentration.} One bookmaker that was not in the development data supplied \XpOneXShareCLVSum{} of the
+summed holdout CLV. Without it the CLV is \XpNoOneXCLV. Its value appears even at small claimed edges, which suggests a
+systematic pricing difference (for example, earlier price moves) rather than occasional errors.
+\item \textbf{Season.} CLV fell from \XpSOneCLV{} to \XpSTwoCLV{} between seasons. This coincides with 1xBet dropping out
+of the source; without 1xBet, 2024/25 shows no value either (\XpSOneNoOneXCLV).
+\item \textbf{Benchmark dependence.} CLV against exchange closing prices is about zero (\XpBenchBfxCLV). Those bets all
+fall in 2025/26 (mostly after the January gap), when 1xBet is absent.
+\end{itemize}
+
+Taken together, the three caveats reduce largely to one observation. One bookmaker's pre-closing prices in one season
+beat the Pinnacle close, and the prices of the other soft bookmakers did not. Two readings remain.
+\begin{itemize}
+\item That bookmaker's quotes genuinely anticipated the closing line, and any bettor with access could have captured the
+value while the quotes lasted.
+\item Its quotes in the source were captured later than the other books' pre-closing quotes, which would give them an
+information advantage no bettor actually had.
+\end{itemize}
+Without timestamps we cannot tell these apart. Either way, the evidence supports a venue-specific (and possibly
+data-specific) pricing anomaly rather than a durable property of football betting markets.

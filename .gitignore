@@ -1,0 +1,38 @@
+# Secrets
+.env
+*.env
+
+# Environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Data (re-downloadable; large) and runtime state
+data/raw/
+data/processed/
+data/*.sqlite
+data/*.db
+logs/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+research/phase3/cache/
+
+# LaTeX build artefacts (paper/main.pdf is committed)
+paper/*.aux
+paper/*.log
+paper/*.bbl
+paper/*.blg
+paper/*.out
+paper/*.toc
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+
+# Per-bet tables with Football-Data.co.uk prices: not redistributable (see docs/RELEASE_CHECKLIST.md)
+private/
+research/phase4/results/*/test*_bets.csv

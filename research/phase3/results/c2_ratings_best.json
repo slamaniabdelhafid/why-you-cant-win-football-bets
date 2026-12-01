@@ -1,0 +1,16 @@
+{
+  "elo": {
+    "k": 10,
+    "home_adv": 20,
+    "gd_lambda": 0.75,
+    "season_regression": 0.0
+  },
+  "elo_tune_ll": 0.9952893557110737,
+  "pi": {
+    "lam": 0.035,
+    "gamma": 0.9,
+    "season_regression": 0.1
+  },
+  "pi_tune_ll": 0.9948666869553868,
+  "n_configs_evaluated": 71
+}

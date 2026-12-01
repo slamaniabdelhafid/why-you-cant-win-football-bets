@@ -1,0 +1,81 @@
+\section{Data}\label{sec:data}
+
+\subsection{Source and coverage}
+All data come from Football-Data.co.uk \citep{footballdata}, a free source of match results, match statistics and
+bookmaker odds. We use \NLeagues{} leagues: the top divisions of England (E0), Spain (SP1), Italy (I1), Germany (D1),
+France (F1), the Netherlands (N1) and Portugal (P1), and the English second tier (E1). The database holds
+\NMatchesAll{} completed matches in \NLeagueSeasons{} league-seasons from 2005/06 onwards (Table~\ref{tab:coverage}).
+Each source file is stored with its SHA-256 hash, and ingestion is idempotent. Team names are mapped to stable
+identifiers through an alias table.
+
+\input{tables/tab_coverage}
+
+\paragraph{Odds fields.} For each match the source provides, depending on season:
+\begin{itemize}
+\item 1X2 (home/draw/away) prices of several individual bookmakers;
+\item an aggregate average and maximum across a wider set of bookmakers. These are Betbrain-based fields in early
+seasons and the source's own market average and maximum later, which we store as separate fields;
+\item Pinnacle prices (a low-margin bookmaker that accepts large stakes from winning customers);
+\item Betfair Exchange prices (a peer-to-peer exchange that charges commission on net winnings);
+\item over/under 2.5 goals prices.
+\end{itemize}
+Prices come in two snapshots. The \emph{pre-closing} snapshot is collected a day or more before kick-off (for weekend
+matches, typically on the Friday). The \emph{closing} snapshot is collected at or near kick-off. Closing prices exist
+for Pinnacle and the averages from 2012/13 and for over/under 2.5 from 2019/20. Neither snapshot carries a
+timestamp, so we never know how long a quoted price was available or for what stake. We store prices with a null
+observation time and a pre-closing/closing label.
+
+\paragraph{Splits.}
+\begin{itemize}
+\item \textbf{Warm-up (2005/06--2011/12).} Ratings are initialised and every hyperparameter is tuned on 2008/09--2011/12
+only.
+\item \textbf{Development evaluation (2012/13--2023/24).} Walk-forward out-of-sample predictions; 2019/20--2023/24 only for
+over/under, because closing over/under prices start then. The development top-five 1X2 set has \NDevMatches{} matches
+with a closing benchmark.
+\item \textbf{Locked holdout (2024/25 and 2025/26).} \NMatchesHoldoutAll{} completed matches in all eight leagues. The
+code refused to return these seasons to any evaluation until the pre-registered unlock (Section~\ref{sec:prereg}).
+\item \textbf{Live (2026/27 onwards).} Excluded from all historical evaluation and reserved for forward paper trading.
+\end{itemize}
+
+\subsection{Data-quality checks}
+Validation checked every league-season for:
+\begin{itemize}
+\item match counts against the expected fixture count;
+\item duplicate fixtures;
+\item results consistent with goals;
+\item shots on target not exceeding shots;
+\item implausible overrounds;
+\item closing-odds coverage.
+\end{itemize}
+Of \DQChecked{} league-seasons checked, \DQFailed{} failed at least one check, and \DQFailedExCov{} failed excluding the
+expected low closing-odds coverage of early seasons. Most remaining flags are isolated implausible booksums in one
+odds field (\DQRowsOverround{} rows). Those prices are treated as missing through the quality thresholds in the
+configuration (1X2 booksum in $[1.00,1.25]$, over/under in $[1.00,1.20]$). Two league-seasons are short because
+2019/20 was curtailed by COVID-19 (France and the Netherlands).
+
+\subsection{Known limitations of the data}
+\begin{enumerate}
+\item \textbf{No timestamps.} ``Pre-closing'' is a snapshot of unknown age. A price recorded in the snapshot may have
+lasted minutes or days, and may have been available only for small stakes.
+\item \textbf{The Pinnacle gap.} Pinnacle quotes disappear from the source in January 2026: England 2026-01-08, Spain
+2026-01-12, Italy and Germany 2026-01-14, France 2026-01-04. In the top five, Pinnacle closing prices cover
+\PinCovTopFiveHoOne{} of 2024/25 matches but only \PinCovTopFiveHoTwo{} of 2025/26 matches. After the gap the
+benchmark falls back to Betfair Exchange and then to the market average (Section~\ref{sec:bench}).
+\item \textbf{A changing bookmaker set.} The individual bookmakers in the files change over time
+(Figure~\ref{fig:coverage}, right). Interwetten supplied \DevBookInterwettenShare{} of the development soft-book
+prices for test 3 and is absent from both holdout seasons. The two holdout seasons also differ from each other: 1xBet
+quotes \OneXShareSOne{} of 2024/25 matches but \OneXShareSTwo{} of 2025/26 matches, Betfair Sportsbook appears only in
+2024/25, and BetMGM, Betfred, Coral and Ladbrokes only in 2025/26. This
+matters for any strategy that selects among bookmakers.
+\item \textbf{Aggregated maxima.} The ``maximum'' price field aggregates many bookmakers. It includes stale or
+erroneous quotes that no bettor could have taken (Section~\ref{sec:res-consensus}).
+\end{enumerate}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_coverage}
+\caption{Left: share of matches with a Pinnacle closing 1X2 price by league and season. Pinnacle closing prices start in
+2012/13 in the source and stop in January 2026 (the lighter final column). Right: number of named bookmakers quoting
+pre-closing 1X2 prices for more than half of the matches in a season.}
+\label{fig:coverage}
+\end{figure}

@@ -1,0 +1,209 @@
+\section{Methods}\label{sec:methods}
+
+Notation: match $i$ with home team $h$ and away team $a$; home and away goals $x,y$; outcome
+$r\in\{H,D,A\}$; decimal odds $o_k$ for outcome $k$; implied probabilities $\pi_k=1/o_k$; booksum
+$B=\sum_k \pi_k>1$ (the overround is $B-1$).
+
+\subsection{Margin removal}\label{sec:margin}
+A margin-removal (``devig'') method maps $\pi$ to probabilities $p$ with $\sum_k p_k=1$. We compare five methods:
+\begin{align}
+\text{proportional:}\quad & p_k = \pi_k/B, \\
+\text{additive:}\quad & p_k = \pi_k - (B-1)/K, \\
+\text{power:}\quad & p_k = \pi_k^{\,c},\ \ c>1 \text{ solving } \textstyle\sum_k \pi_k^c = 1, \label{eq:power}\\
+\text{Shin:}\quad & p_k = \frac{\sqrt{z^2 + 4(1-z)\pi_k^2/B}-z}{2(1-z)},\ \ z\in[0,1) \text{ solving } \textstyle\sum_k p_k=1,\\
+\text{odds ratio:}\quad & p_k = \frac{\pi_k}{c+\pi_k-c\,\pi_k},\ \ c\ge1 \text{ solving } \textstyle\sum_k p_k=1 .
+\end{align}
+Shin's $z$ is the share of insider money in the model of \citet{shin1993}. The power, Shin and odds-ratio methods take
+proportionally more margin from longshots and so reproduce a favourite--longshot bias. Their free parameters are
+found by bisection, since $\sum_k p_k$ is monotone in each. We chose the method on development data
+(Table~\ref{tab:margin}). Power and Shin tie, both beat proportional normalisation on calibration, and we use power
+throughout, with Shin as a sensitivity check.
+
+\subsection{Benchmark}\label{sec:bench}
+The \emph{closing benchmark} for match $i$ is the power-devigged closing probability vector $p^{\mathrm{close}}_i$ from the
+first available of: Pinnacle closing; Betfair Exchange closing (devigged as quoted); market-average closing. Prices
+outside the quality thresholds count as missing. In development the benchmark is almost always Pinnacle. In the
+holdout it switches source when Pinnacle disappears.
+
+\subsection{Forecasting models}\label{sec:models}
+All models use only information available before kick-off. Every hyperparameter was tuned on 2008/09--2011/12 and
+then frozen; nothing was re-tuned after evaluation seasons were scored.
+
+\paragraph{Elo.} Each team has a rating $R$. The expected home score is
+$E=1/\bigl(1+10^{-(R_h+\mathrm{HFA}-R_a)/400}\bigr)$. After a match with actual score $S\in\{1,\tfrac12,0\}$,
+\begin{equation}
+\Delta = K\,(1+|x-y|)^{\lambda}\,(S-E),\qquad R_h\leftarrow R_h+\Delta,\quad R_a\leftarrow R_a-\Delta,
+\end{equation}
+which weights updates by goal difference as in \citet{hvattum2010}. Tuning over \HypRatingConfigs{} configurations
+gave $K=\HypEloK$, $\mathrm{HFA}=\HypEloHFA$ and $\lambda=\HypEloLambda$, with no between-season regression. Promoted
+teams start at the mean of the previous season's three lowest ratings in their league.
+
+\paragraph{Pi-ratings.} Following \citet{constantinou2013}, each team has a home rating $R^H$ and an away rating $R^A$ on a
+goal-difference scale. With $g(R)=\operatorname{sign}(R)(b^{|R|/c}-1)$, the predicted goal difference is
+$\hat g=g(R^H_h)-g(R^A_a)$ and the error is $e=(x-y)-\hat g$. A dampened error
+$\psi(e)=\operatorname{sign}(e)\,c\log_b(1+|e|)$ updates the ratings:
+$R_h^H \mathrel{+}= \lambda\psi$, $R_h^A \mathrel{+}= \gamma\lambda\psi$,
+$R_a^A \mathrel{-}= \lambda\psi$ and $R_a^H \mathrel{-}= \gamma\lambda\psi$, with $b=10$ and $c=3$. We tuned
+$\lambda=\HypPiLambda$, $\gamma=\HypPiGamma$ and a between-season regression of \HypPiReg.
+
+\paragraph{Ordered logit.} Rating differences are mapped to 1X2 probabilities by an ordered logit \citep{mccullagh1980}
+with league-specific cut-points $\theta_{1g}<\theta_{2g}$:
+$P(A)=\sigma(\theta_{1g}-\eta)$, $P(H)=1-\sigma(\theta_{2g}-\eta)$, $\eta=\beta^\top x_i$, where $\sigma$ is the logistic
+function. The model labelled ``Elo + pi'' uses both rating differences as covariates. It is refitted each season on all
+earlier seasons.
+
+\paragraph{Dixon--Coles.} Goals follow
+\begin{equation}
+P(x,y)=\tau_{\lambda,\nu,\rho}(x,y)\,\mathrm{Pois}(x;\lambda)\,\mathrm{Pois}(y;\nu),\quad
+\log\lambda=\mu_g+\eta_g+\alpha_h+\delta_a,\quad \log\nu=\mu_g+\alpha_a+\delta_h, \label{eq:dc}
+\end{equation}
+with $\tau(0,0)=1-\lambda\nu\rho$, $\tau(0,1)=1+\lambda\rho$, $\tau(1,0)=1+\nu\rho$, $\tau(1,1)=1-\rho$ and
+$\tau=1$ otherwise \citep{dixon1997}. Parameters maximise the time-weighted, ridge-penalised log-likelihood
+\begin{equation}
+\ell(\theta)=\sum_i w_i\bigl[\log\tau_i + x_i\log\lambda_i-\lambda_i+y_i\log\nu_i-\nu_i\bigr]
+-\kappa\sum_{\text{teams}}(\alpha^2+\delta^2),\qquad w_i=e^{-\xi(t-t_i)},
+\end{equation}
+over a four-year window, with an analytic gradient and $\rho\in[-0.25,0.25]$. We tuned $\xi=\HypDCXi$ per day (half-life
+\HypDCHalfLife{} years) and $\kappa=\HypDCKappa$. The model is refitted twice weekly, which gave \HypDCFits{} walk-forward
+fits, all converged. The mean fitted $\rho$ was \HypDCRhoMean{} and the mean home effect \HypDCHome{} log-goals.
+Outcome probabilities sum the renormalised score matrix for $x,y\le10$.
+
+\paragraph{Machine learning.} A multinomial logistic regression (L2 penalty $C=\HypLRC$) and LightGBM \citep{ke2017}
+(\HypLGBMLeaves{} leaves; \HypLGBMTrees{} trees for 1X2 and \HypLGBMTreesOU{} for over/under, chosen by early stopping on
+2011/12) use as-of-kickoff features:
+\begin{itemize}
+\item tuned Elo and pi ratings;
+\item rolling goals, points, shots and shots on target;
+\item venue form and rest days;
+\item league scoring rates and league indicators.
+\end{itemize}
+No odds are used as inputs. Each season is predicted from a model trained on all earlier seasons.
+
+\paragraph{Ensemble.} The ensemble averages the 1X2 probabilities of Elo + pi, Dixon--Coles and LightGBM. This
+combination was fixed before evaluation, and it is the model frozen for holdout test 1.
+
+\subsection{The information (encompassing) test}\label{sec:blend}
+Whether a model $q$ adds information to the market $m$ is tested with logarithmic pooling, a conditional logit with
+outcome-specific intercepts:
+\begin{equation}
+p_k \;=\; \frac{\exp\bigl(c_k + a\log m_k + b\log q_k\bigr)}{\sum_j \exp\bigl(c_j + a\log m_j + b\log q_j\bigr)},\qquad c_H=0. \label{eq:blend}
+\end{equation}
+With $b=0$ this is a recalibration of the market. The model adds information if and only if $b>0$. We fit
+(\ref{eq:blend}) by Newton--Raphson and obtain a cluster-robust sandwich covariance with matchweek clusters. We also
+compare, out of sample, a blend fitted on earlier seasons with a market-only recalibration fitted the same way.
+
+\subsection{Forecast evaluation}\label{sec:eval}
+For forecast $p_i$ and outcome $r_i$ we compute:
+\begin{itemize}
+\item log loss $-\log p_{i,r_i}$ (primary; natural logarithm, so differences are in \emph{nats} per match);
+\item the Brier score $\sum_k(p_{ik}-o_{ik})^2$, where $o_{ik}$ indicates the outcome;
+\item the ranked probability score (RPS) on cumulative probabilities in the order $H,D,A$;
+\item calibration: one-vs-rest reliability tables and the slope of the logistic recalibration
+$\operatorname{logit}(o)=\alpha+\beta\operatorname{logit}(p)$ ($\beta>1$ means under-confident).
+\end{itemize}
+Model and market are compared on identical matches through paired loss differences $d_i=L(q_i)-L(m_i)$:
+\begin{itemize}
+\item a Diebold--Mariano-type statistic $t=\bar d/\widehat{\mathrm{SE}}_{\mathrm{cl}}$ with a cluster-robust standard error
+over ISO-week clusters, referred to $t_{G-1}$ (the small-sample spirit of \citealp{harvey1997});
+\item a 95\% matchweek-cluster bootstrap confidence interval \citep{cameron2008} with 2{,}000 resamples.
+\end{itemize}
+
+\subsection{Strategies and closing-line value}\label{sec:clv}
+A strategy maps information available at the pre-closing snapshot to a set of bets with prices $o$. We define the
+\emph{fair closing-line value} of a bet on outcome $k$ as
+\begin{equation}
+\mathrm{CLV} = o_k\,p^{\mathrm{close}}_k - 1, \label{eq:clv}
+\end{equation}
+the bet's expected one-unit return if the devigged closing probability is the true probability. For Betfair Exchange
+prices, $o$ is replaced by the net price $1+(o-1)(1-c)$ with commission $c=\CfgCommission$. The flat-stake return is
+$R=o\,\mathbb 1\{\text{win}\}-1$, and ROI is its mean. The three families carried to the holdout are as follows.
+
+\begin{itemize}
+\item \textbf{H-DISAGREE} (test 2) backs outcome $k$ of a top-five 1X2 match when the power-devigged pre-closing
+probability $m_k$ exceeds the Elo + pi ordered-logit probability $q_k$ by more than $\delta=0.10$. It uses Pinnacle
+pre-closing when all three Pinnacle prices exist and market-average pre-closing otherwise, at the same source's
+price. Several outcomes of one match can qualify. The rule backs outcomes the market rates much more highly than our
+model.
+\item \textbf{C-SOFT} (test 3) is a consensus-deviation rule in the spirit of \citet{kaunitz2017}.
+\begin{itemize}
+\item The consensus probability $\bar p_k$ is the power-devigged market-average pre-closing price.
+\item The price is the best pre-closing quote among \emph{named soft sportsbooks} present in the row: 1xBet, Bet365,
+Bet\&Win, Betfair Sportsbook, Betfred, BetMGM, BetVictor, Coral, Interwetten, Ladbrokes, Paddy Power, Sky Bet and
+William Hill. Pinnacle, exchanges and aggregate maxima are excluded.
+\item It backs the single outcome with the largest edge $\bar p_k o_k-1$ if that edge is positive.
+\item It runs in all eight leagues.
+\end{itemize}
+\item \textbf{Kaunitz-style variants} (development only) use the rule in the authors' published code: bet if
+$(1/\bar o_k-\alpha)\,o_k-1>0$, where $\bar o$ is the average price and $\alpha$ a margin parameter, or the power
+consensus with thresholds. Prices are taken from the raw maximum, a maximum capped at 5\% above the best named
+bookmaker, the best named bookmaker, the best soft bookmaker or Bet365.
+\end{itemize}
+
+\subsection{Backtesting and bankroll simulation}\label{sec:mc}
+Every bet records its price, bookmaker, price type (pre-closing or closing), closing-benchmark source and result. The
+backtester refuses holdout or live seasons unless the pre-registered unlock is active. Bankroll paths start at
+\CfgBankroll{} with flat stakes of \CfgStake{} (\CfgStakePct{} of the bankroll, flagged as very high risk), \$0.30 (1\%)
+and \$0.60 (2\%) of the starting bankroll. There is no compounding and stakes never escalate after losses. Ruin means
+the bankroll falls below the next stake. Two Monte Carlo schemes simulate the same number of bets as realised:
+\begin{itemize}
+\item \emph{bootstrap} resamples whole realised matchweeks, keeping the realised edge and within-week dependence;
+\item \emph{market} draws each bet's result from its closing-line probability, the ``closing line is right'' world in
+which expected ROI equals mean CLV.
+\end{itemize}
+
+\subsection{Multiple testing}\label{sec:multtest}
+\paragraph{Development search.} We rebuilt every strategy variant tried in development, aggregated each variant's
+flat-stake profit (and, where defined, CLV) to a common calendar of weekly totals, and applied White's Reality Check
+\citep{white2000} and Hansen's SPA test \citep{hansen2005} for the null that no variant beats zero. Both use a stationary
+bootstrap \citep{politis1994} with mean block length of 4 weeks and 2{,}000 resamples. We report the consistent
+SPA$_c$ p-value with the lower and upper bounds SPA$_l$ and SPA$_u$, and Holm-adjusted per-variant $p$-values across all
+rebuilt variants. In \SizeN{} simulated datasets under the least-favourable null (all means zero), the implementation
+rejected at nominal 5\% in \SizeRC{} (RC) and \SizeSPA{} (SPA$_c$) of cases, which is close to nominal.
+
+\paragraph{Holdout.} The confirmatory family is the three pre-registered tests, with one-sided family-wise $\alpha=0.05$ under
+Holm's step-down procedure \citep{holm1979}: the smallest $p$ must be below $0.05/3$, the next below $0.05/2$ and the
+last below $0.05$. We report raw and adjusted $p$-values. We do not correct the holdout for the \NTally{} development
+variants. That search could only influence \emph{which} hypotheses were chosen, and the hypotheses were fixed before
+the holdout was seen. The search itself is audited separately with RC/SPA.
+
+\subsection{Pre-registration protocol}\label{sec:prereg}
+The protocol had five parts (Table~\ref{tab:timeline}, Figure~\ref{fig:timeline}).
+\begin{enumerate}
+\item \textbf{Lock.} From the start of the data-building stage, before any model was fitted, the data-access layer refused to return 2024/25--2025/26 to any evaluation or
+backtest code. Unlocking requires two things: a disabled-by-default boolean flag in the configuration, and the exact
+SHA-256 hash of the committed pre-registration document. Editing the document after unlocking changes its hash and
+re-locks the holdout. Every unlocked access is appended to an access log. Unit tests check that the gate cannot be
+bypassed: a string \texttt{"true"} does not unlock, the unlock state is not cached, and holdout bets are refused even
+when explicitly requested while locked.
+\item \textbf{Freeze.} The holdout runner and every module it imports were frozen. The pre-registration lists the
+line-ending-normalised SHA-256 of \NFrozenFiles{} files, and the runner refuses to run if any differs.
+\item \textbf{Pre-register.} The document (Appendix~\ref{app:prereg}) fixes, for each test:
+\begin{itemize}
+\item the hypothesis, data, leagues and closing benchmark, including the Pinnacle gap;
+\item the selection rule, price and stake;
+\item the primary statistic, the one-sided test, $\alpha$ and the Holm family;
+\item the power analysis;
+\item SUCCESS, FAILURE and INCONCLUSIVE criteria;
+\item a prediction.
+\end{itemize}
+It was committed before any holdout access.
+\item \textbf{Amendment.} Test 3 was originally \emph{excluded}. A rule fixed before the development consensus-deviation
+analysis required significant ROI as well as CLV, and ROI was not significant. The investigator then chose to include
+it, with CLV primary and ROI descriptive. The amendment was committed together with the updated hash table
+\emph{before} the unlock. We report this openly. The amendment was made after seeing development (not holdout)
+results, so it changes the confirmatory family but not the integrity of the holdout. It also cuts the other way: it
+increased the Holm burden on tests 1 and 2.
+\item \textbf{Run once.} After the unlock commit the runner verified all hashes, loaded the holdout, and wrote its outputs and
+a completion marker that blocks a second run. The outputs were committed unchanged, and the flag was reset. The
+access log shows \NAccessLog{} entries within two minutes, all from that single run.
+\end{enumerate}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_timeline}
+\caption{Commit timeline of the confirmatory evaluation (git history, UTC). The code freeze, the pre-registration and its
+amendment all precede the unlock; the holdout access log contains only the single run.}
+\label{fig:timeline}
+\end{figure}
+
+\input{tables/tab_timeline}

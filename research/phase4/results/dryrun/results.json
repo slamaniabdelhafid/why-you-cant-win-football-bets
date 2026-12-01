@@ -1,0 +1,150 @@
+{
+  "mode": "dry-run (development seasons)",
+  "targets": [
+    "2223",
+    "2324"
+  ],
+  "run_at_utc": "2026-11-30T15:21:37+00:00",
+  "git_head": "31352b6379db47bb98937e61a0b013c949e98ae8",
+  "prereg": {
+    "family_alpha_one_sided": 0.05,
+    "test1": {
+      "leagues": [
+        "E0",
+        "SP1",
+        "I1",
+        "D1",
+        "F1"
+      ],
+      "market": "1X2",
+      "b_failure_upper": 0.25
+    },
+    "test2": {
+      "leagues": [
+        "E0",
+        "SP1",
+        "I1",
+        "D1",
+        "F1"
+      ],
+      "delta": 0.1,
+      "clv_failure_upper": 0.01
+    },
+    "test3_active": false,
+    "test3": {
+      "leagues": [
+        "E0",
+        "SP1",
+        "I1",
+        "D1",
+        "F1",
+        "E1",
+        "N1",
+        "P1"
+      ],
+      "tau": 0.0,
+      "clv_failure_upper": 0.01
+    }
+  },
+  "holm_adjusted_p": {
+    "test1": 1.0,
+    "test2": 1.0
+  },
+  "verdict": {
+    "test1": "FAILURE",
+    "test2": "FAILURE"
+  },
+  "results": {
+    "test1": {
+      "n_matches": 3578,
+      "benchmark_sources": {
+        "pinnacle_closing": 3578
+      },
+      "b": -0.1608651055055016,
+      "b_se": 0.1143480846138984,
+      "z": -1.406801924568042,
+      "p_one_sided": 0.9202569341293707,
+      "b_ci95": [
+        -0.38498323481769636,
+        0.06325302380669315
+      ],
+      "a": 1.2315025422371932,
+      "raw_dLL_ens_minus_market": {
+        "mean_diff": 0.016435184632875424,
+        "ci_low": 0.011472377021998388,
+        "ci_high": 0.02128605664838448,
+        "p_value": 2.7033466758016115e-08
+      },
+      "frozen_blend_minus_frozen_recal": {
+        "mean_diff": -0.00022873833739665004,
+        "ci_low": -0.0007292490106177806,
+        "ci_high": 0.0003077779420242247,
+        "p_value": 0.4092531234446221
+      },
+      "raw_dLL_by_benchmark_source": {
+        "pinnacle_closing": {
+          "mean": 0.01644,
+          "count": 3578
+        }
+      },
+      "sharpness_common_matches": {},
+      "ou25_raw_dLL_ens_minus_market": {
+        "n": 3578,
+        "mean_diff": 0.0067270039376100075,
+        "ci_low": 0.0034374098193490324,
+        "ci_high": 0.01031709450923795
+      }
+    },
+    "test2": {
+      "n_bets": 350,
+      "clv_test": {
+        "mean": -0.023106530114991333,
+        "se": 0.006022182385729449,
+        "t": -3.83690307516193,
+        "p_one_sided": 0.9998687602659206,
+        "ci_lo": -0.03496046874528877,
+        "ci_hi": -0.012200205181905326,
+        "n": 350,
+        "clusters": 74
+      },
+      "summary": {
+        "n_bets": 350,
+        "n_weeks": 74,
+        "avg_odds": 2.1787142857142854,
+        "win_rate": 0.5314285714285715,
+        "breakeven_win_rate": 0.5055112514399998,
+        "roi": 0.059485714285714274,
+        "roi_lo": -0.04991787980589773,
+        "roi_hi": 0.17127817082282615,
+        "roi_p": 0.2937648787341384,
+        "roi_se": 0.05625061840557399,
+        "roi_n": 350,
+        "clv": -0.023106530114991333,
+        "clv_lo": -0.03496046874528877,
+        "clv_hi": -0.012200205181905326,
+        "clv_p": 0.00026247946815863526,
+        "clv_se": 0.006022182385729449,
+        "clv_n": 350
+      },
+      "failure_upper": 0.01,
+      "close_sources": {
+        "pinnacle_closing": 350
+      },
+      "price_books": {
+        "pinnacle": 350
+      },
+      "by_season": {
+        "2223": {
+          "n": 174,
+          "roi": -0.00103,
+          "clv": -0.0244
+        },
+        "2324": {
+          "n": 176,
+          "roi": 0.11932,
+          "clv": -0.02183
+        }
+      }
+    }
+  }
+}

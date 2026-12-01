@@ -1,0 +1,4 @@
+README.md text eol=lf
+assets/*.svg text eol=lf
+*.png binary
+*.pdf binary

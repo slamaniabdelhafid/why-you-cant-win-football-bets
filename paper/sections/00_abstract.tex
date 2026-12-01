@@ -1,0 +1,22 @@
+\begin{abstract}
+\noindent
+Can a bettor using only free public data beat the football betting market on unseen matches? Using results and
+bookmaker odds for \NLeagues{} European leagues, we built rating, goal and machine-learning models and searched
+\NTally{} betting strategies on development seasons 2012/13--2023/24. We then pre-registered three tests on a locked
+two-season holdout (2024/25--2025/26), froze the code by cryptographic hash, and ran the tests once. On \NDevMatches{}
+development matches every model was less accurate than the power-devigged closing odds (ensemble log-loss gap \DLLEns{}
+nats per match). No strategy's profit survived a data-snooping correction (Hansen SPA $p=\GlobalSPAp$). On the
+holdout, the model added no information to the closing market (blend weight $b=\HoTOneB$, 95\% CI [\HoTOneBLo,
+\HoTOneBHi]; FAILURE). Backing outcomes the market favours over the model had closing-line value of \HoTwoCLV{}
+(FAILURE). Taking the best soft-bookmaker price whenever it beat the margin-free consensus gained closing-line value of
+\HoThreeCLV{} [\HoThreeCLVLo, \HoThreeCLVHi] over \HoThreeN{} bets (Holm $p=\HoThreeHolm$; SUCCESS), with
+non-significant profit (\HoThreeROI). Exploratory analysis traces this signal to one bookmaker quoted only in the first
+holdout season (\HoThreeShareOneX{} of bets). Other bookmakers showed no value, so the development signal did not
+replicate, and the signal may be a data-recording artifact (that bookmaker's quotes possibly captured later). Stakes of
+\CfgStake{} on a \CfgBankroll{} bankroll (\CfgStakePct{} per bet) went bust under every strategy; the growth-optimal
+stake is about \ThHoThreeKelly{} of the bankroll. Free public data do not beat the closing line.
+\end{abstract}
+
+\medskip
+\noindent\textbf{Keywords:} sports forecasting; betting markets; closing-line value; pre-registration; data snooping;
+reality check; Kelly criterion; association football.

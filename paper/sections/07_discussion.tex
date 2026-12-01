@@ -1,0 +1,76 @@
+\section{Discussion}\label{sec:discussion}
+
+\subsection{What the evidence says}
+The main result is negative and, for the question we set out to answer, decisive. With free public data and standard
+models, we found no information beyond the closing market, in twelve development seasons or in two unseen seasons. The
+development search of \NTally{} variants produced no profitable strategy after correction. One qualification
+concerns test 2. Its FAILURE is a statement about closing-line value. Its realised returns were above what the closing
+line implies, in development and again in the holdout (Section~\ref{sec:theory-roi}). We regard this as luck plus
+selection until a fresh test says otherwise, but the verdict itself does not exclude a small edge that CLV fails to see.
+One of the strategies that
+looked best on profit in development (H-DISAGREE) had negative closing-line value there and again on the holdout. Readers
+who judge strategies by backtested ROI should take note: the most attractive development ROIs among model-based rules
+came from rules whose bets were systematically worse than the closing price.
+
+The one positive confirmatory result, test 3, is a statement about \emph{prices}, not \emph{predictions}. It says that the
+best soft-bookmaker price, chosen when it deviates favourably from the margin-free consensus, tends to beat the sharp
+closing line by about a percent. The literature on bookmaker price dispersion predicts exactly this effect
+\citep{kaunitz2017,angelini2019}. Our contribution is to confirm it under pre-registration, with a frozen pipeline and a
+single-use holdout. We also show how fragile it is. It comes from one bookmaker that is quoted in the data in only one of the two
+holdout seasons, and the other soft bookmakers' selected prices have no closing-line value.
+
+\subsection{Comparison with the literature}
+\begin{itemize}
+\item \textbf{Models versus the market.} Our results \emph{agree} with the conclusion of \citet{hvattum2010},
+\citet{forrest2005}, \citet{strumbelj2010} and \citet{wunderlich2018} that odds are better forecasts than result-based
+models. The encompassing test sharpens this to ``no residual information'' in the sense of Proposition~\ref{prop:info}.
+\item \textbf{Earlier profits.} Our results \emph{contrast} with the profitable model-based strategies of
+\citet{dixon1997}, \citet{dixonpope2004}, \citet{koopman2015} and \citet{constantinou2013}. The likely reasons are the
+benchmark (sharp closing odds versus average or single soft-bookmaker odds), the period (lower margins and better pricing
+today, as \citet{forrest2005} anticipated) and the absence of a selection correction in some earlier work.
+\item \textbf{Consensus deviation.} Our results \emph{partially replicate} \citet{kaunitz2017}. The direction of the effect
+survives a strict test, but profit is not demonstrated, and an important part of their apparent edge at maximum odds
+reflects outlier quotes.
+\item \textbf{Decorrelation.} Consistent with \citet{hubacek2019} and \citet{hubacek2023}, only information
+orthogonal to the market could matter, and our public-data models have none.
+\item \textbf{Methodology.} The strategy search behaves as the finance data-snooping literature predicts
+\citep{white2000,sullivan1999,bailey2017,harvey2016}. The best of many variants looks good in sample and is consistent with
+luck once the search is accounted for.
+\end{itemize}
+
+\subsection{Practical implications}
+Using the test-3 signal would require several things, none of which our data supply.
+
+\paragraph{Live, timestamped odds from many bookmakers.} The signal exists in snapshots of unknown age. Acting on it means
+polling a dozen or more soft bookmakers continuously and betting within minutes. Commercial odds feeds that do this
+usually charge, and free tiers have tight request limits. Without timestamps we cannot say what fraction of the
+deviations could actually have been taken.
+
+\paragraph{Legality and the specific bookmaker.} \HoThreeShareOneX{} of the holdout signal came from 1xBet, a bookmaker not
+licensed in many jurisdictions. Without it the evidence is weak (\XpNoOneXCLV, Section~\ref{sec:res-explore}). Anyone
+considering this must check the law where they live. We give no advice to bet with any operator.
+
+\paragraph{Account restrictions.} Consistently beating the closing line at soft bookmakers is exactly the profile that gets
+accounts limited \citep{kaunitz2017,covers2025}. Any edge lasts only as long as the accounts do. A strategy whose value
+depends on soft-book errors is self-limiting.
+
+\paragraph{Minimum stakes and bankroll size.} With a \CfgBankroll{} bankroll, 1\% stakes are \$0.30. That is near or
+below many bookmakers' minimum bet, and \CfgStake{} stakes go bust under any strategy we tested
+(Table~\ref{tab:bankroll}). At a CLV of about \HoThreeCLV{} and the holdout's average of \BetsPerSeasonThree{} bets per season,
+expected profit is about \ExpUnitsSeason{} stakes per season, with a standard deviation of about \SDUnitsSeason{} stakes. Meaningful income would need a bankroll
+in the thousands, staked at or below the Kelly fraction (\ThHoThreeKelly), and would still include losing seasons.
+
+\paragraph{Monitoring.} The edge disappeared from the data when the bookmaker that carried it stopped being quoted. Any live use should begin with paper trading on timestamped
+prices and should track CLV, not profit, against a pre-declared stopping rule.
+
+\subsection{Lessons for forecasting and betting research}
+\begin{enumerate}
+\item \textbf{Benchmark against sharp closing prices.} Use a margin-removal method that handles the favourite--longshot
+bias. Beating average or single soft-bookmaker odds is a much weaker claim.
+\item \textbf{Use an encompassing test.} Ask whether the model adds information to the market, not just whether it is
+accurate.
+\item \textbf{Evaluate strategies by CLV, and audit CLV's own assumptions.} Test 2 shows that a selection rule can find
+subsets where the closing line may be conditionally mis-calibrated.
+\item \textbf{Count everything that was tried.} Correct the search with RC/SPA, and confirm on a single-use holdout with a
+pre-registered, hash-frozen pipeline. The cost is small and the credibility gain is large.
+\end{enumerate}

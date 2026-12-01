@@ -1,0 +1,12 @@
+top5 pinnacle 1X2 power-shin dLL=-0.000017 CI[-0.000094,+0.000059] p=0.656
+top5 market_avg 1X2 power-shin dLL=+0.000050 CI[-0.000105,+0.000224] p=0.581
+top5 pinnacle OU25 power-shin dLL=-0.000061 CI[-0.000132,+0.000013] p=0.107
+top5 market_avg OU25 power-shin dLL=-0.000051 CI[-0.000170,+0.000070] p=0.421
+exp pinnacle 1X2 power-shin dLL=-0.000084 CI[-0.000190,+0.000028] p=0.127
+exp market_avg 1X2 power-shin dLL=-0.000226 CI[-0.000509,+0.000052] p=0.126
+exp pinnacle OU25 power-shin dLL=-0.000014 CI[-0.000128,+0.000121] p=0.813
+exp market_avg OU25 power-shin dLL=+0.000000 CI[-0.000175,+0.000197] p=0.999
+all8 pinnacle 1X2 power-shin dLL=-0.000043 CI[-0.000105,+0.000020] p=0.173
+all8 market_avg 1X2 power-shin dLL=-0.000058 CI[-0.000208,+0.000094] p=0.482
+all8 pinnacle OU25 power-shin dLL=-0.000043 CI[-0.000111,+0.000019] p=0.199
+all8 market_avg OU25 power-shin dLL=-0.000031 CI[-0.000137,+0.000073] p=0.557

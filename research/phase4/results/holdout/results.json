@@ -1,0 +1,235 @@
+{
+  "mode": "HOLDOUT",
+  "targets": [
+    "2425",
+    "2526"
+  ],
+  "run_at_utc": "2026-11-30T16:49:52+00:00",
+  "git_head": "778f495fe83ccf9d3de1fbb11497d3c356a52faf",
+  "frozen_file_check": {
+    "checked": 23,
+    "mismatches": {}
+  },
+  "prereg": {
+    "family_alpha_one_sided": 0.05,
+    "test1": {
+      "leagues": [
+        "E0",
+        "SP1",
+        "I1",
+        "D1",
+        "F1"
+      ],
+      "market": "1X2",
+      "b_failure_upper": 0.25
+    },
+    "test2": {
+      "leagues": [
+        "E0",
+        "SP1",
+        "I1",
+        "D1",
+        "F1"
+      ],
+      "delta": 0.1,
+      "clv_failure_upper": 0.01
+    },
+    "test3_active": true,
+    "test3": {
+      "leagues": [
+        "E0",
+        "SP1",
+        "I1",
+        "D1",
+        "F1",
+        "E1",
+        "N1",
+        "P1"
+      ],
+      "tau": 0.0,
+      "clv_failure_upper": 0.01
+    }
+  },
+  "holm_adjusted_p": {
+    "test3": 6.665837098448914e-07,
+    "test1": 1.0,
+    "test2": 1.0
+  },
+  "verdict": {
+    "test1": "FAILURE",
+    "test2": "FAILURE",
+    "test3": "SUCCESS"
+  },
+  "results": {
+    "test1": {
+      "n_matches": 3504,
+      "benchmark_sources": {
+        "pinnacle_closing": 2650,
+        "betfair_exchange_closing": 743,
+        "market_avg_closing": 111
+      },
+      "b": -0.23235918701467936,
+      "b_se": 0.12997849046458293,
+      "z": -1.7876741465773027,
+      "p_one_sided": 0.963085702410687,
+      "b_ci95": [
+        -0.4871123490996052,
+        0.022393975070246458
+      ],
+      "a": 1.2635199910437445,
+      "raw_dLL_ens_minus_market": {
+        "mean_diff": 0.017755757047499335,
+        "ci_low": 0.012134644147566624,
+        "ci_high": 0.022939069947416683,
+        "p_value": 1.0713531217066783e-08
+      },
+      "frozen_blend_minus_frozen_recal": {
+        "mean_diff": -0.00032107895695995174,
+        "ci_low": -0.0008758861515740285,
+        "ci_high": 0.00027156106425415844,
+        "p_value": 0.27645710566146875
+      },
+      "raw_dLL_by_benchmark_source": {
+        "betfair_exchange_closing": {
+          "mean": 0.01364,
+          "count": 743
+        },
+        "market_avg_closing": {
+          "mean": 0.01217,
+          "count": 111
+        },
+        "pinnacle_closing": {
+          "mean": 0.01914,
+          "count": 2650
+        }
+      },
+      "sharpness_common_matches": {
+        "n": 2649,
+        "pinnacle": 0.961342291082788,
+        "betfair_exchange": 0.9608989815588929,
+        "market_avg": 0.9605782992130232
+      },
+      "ou25_raw_dLL_ens_minus_market": {
+        "n": 3504,
+        "mean_diff": 0.0079802630262062,
+        "ci_low": 0.0045360477914458235,
+        "ci_high": 0.011342336305693255
+      }
+    },
+    "test2": {
+      "n_bets": 352,
+      "clv_test": {
+        "mean": -0.031336020406345276,
+        "se": 0.004922637603005862,
+        "t": -6.365697200056098,
+        "p_one_sided": 0.9999999920193848,
+        "ci_lo": -0.041057558279157,
+        "ci_hi": -0.02173516687688758,
+        "n": 352,
+        "clusters": 73
+      },
+      "summary": {
+        "n_bets": 352,
+        "n_weeks": 73,
+        "avg_odds": 2.150625,
+        "win_rate": 0.5397727272727273,
+        "breakeven_win_rate": 0.5157988192269166,
+        "roi": 0.07164772727272727,
+        "roi_lo": -0.03071095687331536,
+        "roi_hi": 0.17371269069412662,
+        "roi_p": 0.18141953289191762,
+        "roi_se": 0.0530938989202603,
+        "roi_n": 352,
+        "clv": -0.031336020406345276,
+        "clv_lo": -0.041057558279157,
+        "clv_hi": -0.02173516687688758,
+        "clv_p": 1.5961230263318095e-08,
+        "clv_se": 0.004922637603005862,
+        "clv_n": 352
+      },
+      "failure_upper": 0.01,
+      "close_sources": {
+        "pinnacle_closing": 249,
+        "betfair_exchange_closing": 83,
+        "market_avg_closing": 20
+      },
+      "price_books": {
+        "pinnacle": 249,
+        "market_avg": 103
+      },
+      "by_season": {
+        "2425": {
+          "n": 163,
+          "roi": 0.05957,
+          "clv": -0.0267
+        },
+        "2526": {
+          "n": 189,
+          "roi": 0.08206,
+          "clv": -0.03534
+        }
+      }
+    },
+    "test3": {
+      "n_bets": 1373,
+      "clv_test": {
+        "mean": 0.011869830945602837,
+        "se": 0.0021460643815046586,
+        "t": 5.530976166372327,
+        "p_one_sided": 2.2219456994829715e-07,
+        "ci_lo": 0.007507031152732227,
+        "ci_hi": 0.0158054882994281,
+        "n": 1373,
+        "clusters": 76
+      },
+      "summary": {
+        "n_bets": 1373,
+        "n_weeks": 76,
+        "avg_odds": 2.574974508375819,
+        "win_rate": 0.526584122359796,
+        "breakeven_win_rate": 0.5140826154727243,
+        "roi": 0.020145666423889295,
+        "roi_lo": -0.032511449259533844,
+        "roi_hi": 0.0738899477185805,
+        "roi_p": 0.48599467520760414,
+        "roi_se": 0.028773014842329424,
+        "roi_n": 1373,
+        "clv": 0.011869830945602837,
+        "clv_lo": 0.007507031152732227,
+        "clv_hi": 0.0158054882994281,
+        "clv_p": 4.443891398965943e-07,
+        "clv_se": 0.0021460643815046586,
+        "clv_n": 1373
+      },
+      "failure_upper": 0.01,
+      "close_sources": {
+        "pinnacle_closing": 1183,
+        "betfair_exchange_closing": 159,
+        "market_avg_closing": 31
+      },
+      "price_books": {
+        "1xbet": 826,
+        "betandwin": 148,
+        "bet365": 115,
+        "betmgm": 80,
+        "betfair": 79,
+        "coral": 71,
+        "betfred": 30,
+        "williamhill": 21,
+        "ladbrokes": 3
+      },
+      "by_season": {
+        "2425": {
+          "n": 1032,
+          "roi": 0.00588,
+          "clv": 0.01402
+        },
+        "2526": {
+          "n": 341,
+          "roi": 0.06331,
+          "clv": 0.00536
+        }
+      }
+    }
+  }
+}

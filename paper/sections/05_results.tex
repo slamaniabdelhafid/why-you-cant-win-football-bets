@@ -1,0 +1,311 @@
+\section{Results}\label{sec:results}
+
+Sections~\ref{sec:res-margin}--\ref{sec:res-consensus} report development results (seasons up to 2023/24).
+Sections~\ref{sec:res-holdout}--\ref{sec:res-bankroll} report the pre-registered holdout results.
+Section~\ref{sec:res-explore} reports exploratory analyses, which are \emph{post hoc} and carry no confirmatory weight.
+
+\subsection{Margin removal}\label{sec:res-margin}
+On \NDevMatches{} top-five development matches the power-devigged Pinnacle closing line has log loss \LogLossMarketPin{}
+(Table~\ref{tab:margin}). Proportional normalisation is under-confident, with calibration slope \CalSlopeProp{}
+against \CalSlopePower{} for power and \CalSlopeShin{} for Shin. The log-loss differences between methods are tiny
+(power versus proportional \DLLPowerVsProp{}, $p=\DLLPowerVsPropP$), so benchmark conclusions do not hinge on the
+method. The development CLV results were also recomputed with Shin and proportional probabilities
+(Section~\ref{sec:res-consensus}).
+
+\input{tables/tab_margin}
+
+\subsection{Models versus the closing market}\label{sec:res-models}
+Every model is significantly less accurate than the closing market (Table~\ref{tab:models}). Log-loss gaps range from
+\DLLBest{} to \DLLWorst{} nats per match. For the ensemble the gap is \DLLEns{} [\DLLEnsLo, \DLLEnsHi], about \DLLEnsZ{}
+cluster-robust standard errors. In every development season and every league, the 95\% interval of every model's gap
+lies above zero (Figure~\ref{fig:dll}). The models
+are reasonably calibrated: their reliability curves (Figure~\ref{fig:reliability}) lie close to the diagonal, but less
+sharply than the market's. The deficit is therefore mainly one of resolution rather than calibration. The market separates strong from
+weak favourites better than any public-data model. For over/under 2.5 the gap is smaller but still positive
+(\DLLOUBest{} to \DLLOUWorst{}; Table~\ref{tab:models_ou}).
+
+\input{tables/tab_models}
+\input{tables/tab_models_ou}
+
+The encompassing test answers the more relevant question of whether the models carry \emph{any} information the market
+lacks. Pooled with the market (equation~\ref{eq:blend}), every model receives a \emph{negative} weight. The weights range
+from \DevOOSBlendMinB{} to \DevOOSBlendMaxB{} (Table~\ref{tab:models}); the ensemble's is $b=\DevBlendB$ (SE \DevBlendBSE).
+The out-of-sample blend is no better than the market: for the ensemble the difference is \DevOOSBlendEns{} nats,
+$p=\DevOOSBlendEnsP$. A negative $b$ means the market is, if anything, slightly over-weighted towards the information in
+public ratings.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_reliability}
+\caption{Development reliability diagrams (1X2, top five, 2012/13--2023/24; bins with at least 50 matches; 95\% binomial
+intervals). All forecasts are close to calibrated; the market is sharper.}
+\label{fig:reliability}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_dll}
+\caption{Log-loss difference, model minus closing market (positive means the market is better), by development season and
+by league, with 95\% matchweek-cluster bootstrap intervals.}
+\label{fig:dll}
+\end{figure}
+
+\subsection{The development strategy search}\label{sec:search}
+Table~\ref{tab:search} lists the four families of development strategies. Together with a descriptive favourites rule
+from the initial feasibility study and one variant that placed no bets, they make up the tally of \NTally{} variants.
+\begin{itemize}
+\item \textbf{Model-value rules.} These back outcomes whose model probability exceeds the market's (\NCFourVariants{}
+variants).
+\item \textbf{Market--model disagreement rules} (\NESixVariants{}).
+\item \textbf{Low-odds rules} (\NESevenVariants{}).
+\item \textbf{Consensus-deviation rules} (\NSTwoVariants{}).
+\end{itemize}
+
+Over \NVariantsRebuilt{} rebuilt variants and \NWeeksDev{} development matchweeks:
+\begin{itemize}
+\item \textbf{ROI.} The best variant's weekly profit is consistent with luck: Reality Check $p=\GlobalRCp$; SPA$_c$
+$p=\GlobalSPAp$, bounds [\GlobalSPApLo, \GlobalSPApUp]. After Holm correction \NPosROISig{} variants have significantly
+positive ROI and \NNegROISig{} have significantly negative ROI.
+\item \textbf{CLV.} By contrast, CLV is significant (SPA$_c$ $p=\GlobalCLVSPAp$ over \NCLVVariants{} variants with a
+pre-closing price). All \NPosCLVSig{} variants with Holm-significant positive CLV are consensus-deviation rules.
+\end{itemize}
+
+Figure~\ref{fig:roi_clv} shows why CLV and ROI tell different stories. Variants line up along the line ROI = CLV,
+with enormous vertical scatter for small bet sets. CLV places each variant precisely; ROI does not.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.75\linewidth]{figures/fig_roi_clv}
+\caption{ROI against mean fair CLV for development variants with a pre-closing price (marker area proportional to the
+square root of the number of bets), with the two holdout betting tests (95\% intervals). ROI scatters widely around the
+line ROI = CLV; CLV is far more precise.}
+\label{fig:roi_clv}
+\end{figure}
+
+\input{tables/tab_search}
+
+\paragraph{The market-disagreement rule (test 2) in development.} H-DISAGREE belonged to the family with the most attractive
+development ROIs among model-based rules (market--model disagreement). It returned \HDisDevROI{} [\HDisDevROILo, \HDisDevROIHi] over \HDisDevN{} bets. Its CLV was \HDisDevCLV{}
+[\HDisDevCLVLo, \HDisDevCLVHi], negative in all twelve seasons. Its bets were systematically worse than the closing price.
+We therefore pre-registered it with CLV as the primary metric and predicted FAILURE. A random outcome at the same price
+source and matches has CLV \PlcHDisRand{} (Table~\ref{tab:placebo}). So the selection recovers about half of the
+bookmaker margin, but not all of it.
+
+\subsection{Consensus deviation in development}\label{sec:res-consensus}
+Table~\ref{tab:consensus} reports the 1X2 consensus-deviation variants (2019/20--2023/24, all eight leagues, pre-closing
+prices).
+\begin{itemize}
+\item \textbf{Profit.} Nothing survives the data-snooping correction for ROI: SPA$_c$ $p=\STwoSPAROIp$ over the
+implementable variants and $p=\STwoSPAROIpGettable$ over the \NGettable{} variants whose prices could plausibly have been
+obtained. The best of those made \BestRealROI{} [\BestRealROILo, \BestRealROIHi] over \BestRealN{} bets.
+\item \textbf{CLV.} CLV is strongly positive at every price source.
+\item \textbf{Are maximum odds real?} Partly not. Between \OutlierShareMin{} and \OutlierShareMax{} of the maximum-price
+bets were more than 5\% above every named major bookmaker. For the largest maximum-price variant, outlier bets
+contributed \MaxRawPZeroROIFromOutl{} of the \MaxRawPZeroROI{} stake units of total profit.
+\item \textbf{The soft-book variant (C-SOFT).} At prices of named soft bookmakers only, the rule had CLV \CSoftDevCLV{}
+[\CSoftDevCLVLo, \CSoftDevCLVHi] and ROI \CSoftDevROI{} [\CSoftDevROILo, \CSoftDevROIHi] over \CSoftDevN{} bets.
+\end{itemize}
+
+The CLV of C-SOFT is robust in development:
+\begin{itemize}
+\item \textbf{Devig method.} It is \CSoftDevCLVShin{} with Shin and \CSoftDevCLVProp{} with proportional devigging.
+\item \textbf{Benchmark.} Against the market-average closing benchmark it is \CSoftDevCLVAvgClose.
+\item \textbf{Placebos.} The same matches with a random outcome at the best soft price give \PlcCSoftRand; every outcome of
+every eligible match gives \PlcCSoftAll{} (Table~\ref{tab:placebo}). The positive CLV is created by the selection rule,
+not by price shopping alone.
+\end{itemize}
+A rule fixed before this analysis excluded consensus deviation from the holdout unless ROI was also significant. It was
+added by amendment (Section~\ref{sec:prereg}).
+
+\input{tables/tab_consensus}
+\input{tables/tab_placebo}
+
+\subsection{Pre-registered holdout results}\label{sec:res-holdout}
+Table~\ref{tab:holdout} gives the three confirmatory results exactly as produced by the single run. The verdicts follow
+mechanically from the pre-registered rules.
+
+\input{tables/tab_holdout}
+
+\paragraph{Test 1: model information. FAILURE.} On \HoTOneN{} top-five holdout matches, the closing benchmark was
+Pinnacle for \HoTOneNPin{}, Betfair Exchange for \HoTOneNBfx{} and the market average for \HoTOneNAvg{} matches.
+\begin{itemize}
+\item \textbf{Encompassing weight.} The frozen ensemble's weight is $b=\HoTOneBthree$ (SE \HoTOneBSE, $z=\HoTOneZ$,
+one-sided $p=\HoTOneP$, Holm $p=\HoTOneHolm$). The upper confidence bound \HoTOneBHi{} is below the pre-registered
+0.25, so the null of no information is \emph{confirmed}, not merely not rejected. We predicted this outcome.
+\item \textbf{Raw accuracy.} The ensemble's log loss exceeds the market's by \HoTOneDLL{} [\HoTOneDLLLo, \HoTOneDLLHi], the
+same magnitude as in development.
+\item \textbf{Frozen blend.} The development blend applied to the holdout does no better than the frozen market
+recalibration: \HoTOneFrozen{} [\HoTOneFrozenLo, \HoTOneFrozenHi].
+\item \textbf{Over/under 2.5.} The model is worse by \HoTOneOU{} [\HoTOneOULo, \HoTOneOUHi].
+\item \textbf{Benchmark sharpness.} On the \HoTOneSharpN{} matches with all three closing sources, Pinnacle
+(\HoTOneSharpPin), Betfair Exchange (\HoTOneSharpBfx) and the market average (\HoTOneSharpAvg) have nearly identical
+log loss (a descriptive comparison; no test was pre-registered). So the benchmark switch after the Pinnacle gap is
+unlikely to matter for test 1.
+\end{itemize}
+
+\paragraph{Robustness of the family.} Two checks confirm that the amendment adding test 3 does not drive the verdicts.
+\begin{itemize}
+\item \textbf{Original two-test family.} Under Holm with tests 1 and 2 only, as originally pre-registered, test 1's
+adjusted $p$ is \HolmTwoFamOne{}, so both verdicts are unchanged.
+\item \textbf{Most conservative correction.} Test 3's one-sided $p=\HoThreeP$ is below a Bonferroni threshold of
+\BonfAll{}, which counts all \NTally{} development variants plus the three holdout tests.
+\end{itemize}
+
+\paragraph{Sample sizes.} The pre-registration expected about \HDisExpBets{} bets for test 2 and \CSoftExpBets{} for
+test 3, extrapolated from development rates. The holdout produced \HoTwoN{} and \HoThreeN.
+\begin{itemize}
+\item \textbf{Test 2} placed fewer bets than expected, although still enough for its CLV interval to exclude zero.
+\item \textbf{Test 3} placed more because the bookmaker set changed. 1xBet and Betfair Sportsbook are quoted only in
+2024/25. With them, the best soft price beat the consensus far more often in 2024/25 (\XpSOneN{} bets) than in 2025/26
+(\XpSTwoN).
+\end{itemize}
+Because the sample size was not fixed in advance, power differs from plan. This does not invalidate the test, but it is
+one reason the test-3 result describes the rule under the holdout's bookmaker mix, not under the development mix.
+
+\paragraph{Test 2: market disagreement. FAILURE.} The rule placed \HoTwoN{} bets over \HoTwoWeeks{} matchweeks.
+\begin{itemize}
+\item \textbf{CLV.} Mean fair CLV was \HoTwoCLV{} [\HoTwoCLVLo, \HoTwoCLVHi] ($t=\HoTwoCLVt$; one-sided $p=\HoTwoP$). The
+upper bound is below +1\%, so the verdict is FAILURE, as predicted.
+\item \textbf{ROI.} The ROI was again positive, \HoTwoROI{} [\HoTwoROILo, \HoTwoROIHi], $p=\HoTwoROIP$, with a win rate
+of \HoTwoWinRate{} against a break-even rate of \HoTwoBEWinRate. Section~\ref{sec:theory-roi} examines whether this
+is luck.
+\end{itemize}
+The verdict is precisely that the rule's prices do not beat the devigged closing line. It is \emph{not} a demonstration
+that the rule has no profitable edge. Section~\ref{sec:theory-roi} shows that the closing line may under-state these
+selections' win probabilities, which would make CLV a biased measure for this particular bet set.
+
+\paragraph{Test 3: soft-book consensus deviation. SUCCESS.} The rule placed \HoThreeN{} bets in \HoThreeWeeks{}
+matchweeks at average odds \HoThreeOdds.
+\begin{itemize}
+\item \textbf{CLV.} Mean fair CLV was \HoThreeCLV{} [\HoThreeCLVLo, \HoThreeCLVHi] ($t=\HoThreeCLVt$; one-sided
+$p=\HoThreeP$; Holm $p=\HoThreeHolm$), which passes the pre-registered bar by a wide margin. The estimate is below the
+development value (\CSoftDevCLV), as expected for a variant selected from many.
+\item \textbf{ROI (secondary, descriptive).} The ROI was \HoThreeROI{} [\HoThreeROILo, \HoThreeROIHi] ($p=\HoThreeROIP$).
+Profitability is \emph{not} demonstrated.
+\end{itemize}
+Three qualifications belong with this verdict.
+\begin{enumerate}
+\item \textbf{One bookmaker.} The success rests mostly on one bookmaker, 1xBet, which is absent from the development data
+and quoted in the source only in 2024/25 (Section~\ref{sec:res-explore}). The pre-registered \emph{rule} succeeded; the development \emph{finding}, value at the
+bookmakers then in the data, was not itself replicated.
+\item \textbf{Benchmark composition.} The CLV is measured against a benchmark whose composition changes during the
+holdout.
+\item \textbf{Devig sensitivity.} This was checked only in development, where Shin and proportional devigging changed the
+C-SOFT CLV from \CSoftDevCLV{} to \CSoftDevCLVShin{} and \CSoftDevCLVProp. A shift of that size would not overturn the
+holdout verdict. We did not re-open the holdout database to check it there (Section~\ref{sec:limitations}).
+\end{enumerate}
+
+\subsection{Bankroll outcomes}\label{sec:res-bankroll}
+Table~\ref{tab:bankroll} and Figure~\ref{fig:bankroll} report the stake rules side by side. \CfgStake{} on \CfgBankroll{}
+is \CfgStakePct{} of the bankroll per bet and is not a viable stake size.
+\begin{itemize}
+\item \textbf{\CfgStake{} stakes.} Both strategies went bust in the realised order of holdout bets. Test 3 went bust after
+\PathThreeFiveRuinAt{} bets, even though it has positive CLV; test 2 after \PathTwoFiveRuinAt{}. The simulated risk of
+ruin was \MCThreeFiveBootRuin{} (bootstrap) and \MCThreeFiveMktRuin{} (closing line right) for test 3.
+\item \textbf{1\% stakes (\$0.30).} Neither strategy went bust. Test 3 ended at \PathThreeOneFinal{} (maximum drawdown
+\PathThreeOneDD), with simulated ruin probabilities of \MCThreeOneBootRuin{} and \MCThreeOneMktRuin{} and a
+\MCThreeOneBootLoss--\MCThreeOneMktLoss{} chance of finishing below \CfgBankroll.
+\item \textbf{Test 2 at 1\%.} It ended at \PathTwoOneFinal{}. That profit coexists with a CLV of \HoTwoCLV, and under the
+closing-line-right simulation the median final bankroll is \MCTwoOneMktMed.
+\end{itemize}
+
+\input{tables/tab_bankroll}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_bankroll}
+\caption{Bankroll paths on the holdout bets: realised (black, in the order the bets were placed) and Monte Carlo
+medians with 50\% and 90\% bands (bootstrap: blue; closing-line-right: orange). Left: \CfgStake{} per bet (first 150
+bets shown); right: 1\% (\$0.30) per bet. The fan charts are an independent re-simulation for display. The ruin
+probabilities quoted in the text and in Table~\ref{tab:bankroll} come from the run's committed Monte Carlo output.}
+\label{fig:bankroll}
+\end{figure}
+
+\subsection{Exploratory analyses (post hoc)}\label{sec:res-explore}
+Nothing in this subsection was pre-registered. These analyses use only the bet tables written by the single holdout
+run. They do not query the database again and they do not re-test the holdout. They involve many subgroup comparisons
+with no multiplicity correction, so they describe patterns and suggest hypotheses. They are not findings.
+
+\paragraph{Where test 3's CLV comes from.} Table~\ref{tab:explore} and Figure~\ref{fig:test3} break the test-3 CLV down
+along several dimensions.
+\begin{itemize}
+\item \textbf{One bookmaker.} 1xBet, a bookmaker absent from the development data, supplied \HoThreeNOneX{} of the
+\HoThreeN{} bets (\HoThreeShareOneX) and \XpOneXShareCLVSum{} of the summed CLV. Its bets had CLV \XpBookOneXCLV{}
+[\XpBookOneXCLVLo, \XpBookOneXCLVHi]. The remaining \XpNoOneXN{} bets had CLV \XpNoOneXCLV{} [\XpNoOneXCLVLo,
+\XpNoOneXCLVHi], indistinguishable from zero (two-sided $p=\XpNoOneXP$). Bet365's selected prices had CLV
+\XpBookBThreeCLV.
+\item \textbf{Not outlier quotes.} Unlike aggregated maximum odds, the selected prices are rarely far from the consensus:
+only \XpEdgeFiveN{} bets had a claimed edge of 5\% or more. Excluding them leaves CLV at \XpNoEdgeFiveCLV{}
+[\XpNoEdgeFiveCLVLo, \XpNoEdgeFiveCLVHi]. Instead, 1xBet's prices beat the close even when they barely beat the
+consensus. For claimed edges below 1\%, 1xBet bets had CLV \XpOneXLowEdgeCLV{} [\XpOneXLowEdgeCLVLo,
+\XpOneXLowEdgeCLVHi] against \XpOtherLowEdgeCLV{} [\XpOtherLowEdgeCLVLo, \XpOtherLowEdgeCLVHi] for the other books.
+This pattern fits a bookmaker whose pre-closing prices systematically anticipate the closing line (a low-margin book
+that moves early, or a book whose pre-closing snapshot is taken later), rather than isolated erroneous quotes.
+\item \textbf{Seasons.} CLV was \XpSOneCLV{} [\XpSOneCLVLo, \XpSOneCLVHi] in 2024/25 (\XpSOneN{} bets) but
+\XpSTwoCLV{} [\XpSTwoCLVLo, \XpSTwoCLVHi] in 2025/26 (\XpSTwoN{} bets). This apparent fade coincides with the change in
+the bookmaker set. 1xBet quotes \OneXShareSOne{} of 2024/25 matches and \OneXShareSTwo{} of 2025/26 matches. The
+2024/25 bets priced by other bookmakers had CLV \XpSOneNoOneXCLV{} [\XpSOneNoOneXCLVLo, \XpSOneNoOneXCLVHi]
+(\XpSOneNoOneXN{} bets). The ``concentration'' and the ``fade'' are therefore largely one fact: the signal came from 1xBet's
+prices in 2024/25.
+\item \textbf{Benchmark.} CLV against Pinnacle closing was \XpBenchPinCLV{} (\XpBenchPinN{} bets); against Betfair Exchange
+closing it was \XpBenchBfxCLV{} [\XpBenchBfxCLVLo, \XpBenchBfxCLVHi] (\XpBenchBfxN{} bets). Within 2025/26 alone, the
+\XpPinSTwoN{} Pinnacle-benchmarked bets (before the January gap) had CLV \XpPinSTwoCLV{} [\XpPinSTwoCLVLo,
+\XpPinSTwoCLVHi]. The \XpNonPinSTwoN{} later bets had \XpNonPinSTwoCLV{} [\XpNonPinSTwoCLVLo, \XpNonPinSTwoCLVHi]. This
+within-season comparison holds the bookmaker set fixed, because 1xBet is absent throughout 2025/26. However, the
+benchmark switch coincides with the second half of the season, so a within-season change and a benchmark effect remain
+confounded.
+\item \textbf{Leagues.} By league, CLV ranged from \XpLeagueMinCLV{} to \XpLeagueMaxCLV, positive in \XpNLeaguesPos{} of
+eight.
+\end{itemize}
+
+\input{tables/tab_explore}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_test3}
+\caption{Exploratory: test-3 fair CLV on the holdout with 95\% cluster-bootstrap intervals, by bookmaker (development
+values in blue where the bookmaker existed in development; 1xBet, BetMGM and Betfair Sportsbook did not), by season and
+by quarter. Pinnacle closing prices stop in January 2026.}
+\label{fig:test3}
+\end{figure}
+
+\paragraph{CLV distributions and placebos.} Figure~\ref{fig:clv_dist} compares per-bet CLV distributions. For C-SOFT the
+whole distribution, not just its tail, is shifted to the right of the random-outcome placebo. For H-DISAGREE it is
+centred below zero.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_clv_dist}
+\caption{Per-bet fair CLV (clipped to $\pm0.3$) for each strategy in development and in the holdout, and for a development
+placebo that bets a random outcome of the same matches at the same price source.}
+\label{fig:clv_dist}
+\end{figure}
+
+\paragraph{Power: what this study could and could not detect.} Table~\ref{tab:power} and Figure~\ref{fig:power} give the
+minimum detectable effects (80\% power) implied by the realised holdout standard errors.
+\begin{itemize}
+\item \textbf{Test 1} could detect an encompassing weight of about \MDETOneB.
+\item \textbf{Tests 2 and 3} could detect CLV of \MDETwoCLV{} and \MDEThreeCLV{} respectively.
+\item \textbf{ROI} is another matter: the minimum detectable ROI was \MDETwoROI{} for test 2 and \MDEThreeROI{} for test 3.
+\end{itemize}
+Figure~\ref{fig:bets_needed} generalises the point. At odds of 2.6, detecting a true 1\% edge through profit needs about
+\NeedROIOneTwoSix{} independent bets. Through CLV it needs about \NeedCLVOneTwoSix{}, roughly \NeedRatio{} times fewer.
+A study powered on ROI for edges of the size that plausibly exist is not feasible with a few seasons of data.
+
+\input{tables/tab_power}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_power}
+\caption{Power of the three pre-registered tests as a function of the true effect, given the realised holdout standard
+errors (solid: one-sided $\alpha=0.05$; dashed: Holm's first step, $\alpha/3$). The vertical line marks the test-3 estimate.}
+\label{fig:power}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.6\linewidth]{figures/fig_bets_needed}
+\caption{Independent bets needed for 80\% power (one-sided $\alpha=0.05$) to detect a true edge: through flat-stake profit at
+various odds, and through CLV using the holdout per-bet CLV standard deviation of test 3 (\SDCLVThree).}
+\label{fig:bets_needed}
+\end{figure}

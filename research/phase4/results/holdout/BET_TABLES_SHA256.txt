@@ -1,0 +1,7 @@
+# The per-bet tables written by the single holdout run (and the development dry run) contain bookmaker prices from
+# Football-Data.co.uk, whose terms grant no redistribution rights. They are therefore not distributed.
+# Regenerate them with research/phase4/rebuild_bet_tables.py (see paper, Data availability) and compare with these
+# SHA-256 values (line endings normalised to LF):
+8c44026e43632a800478fd77923c644f6ea92abe7ef4a142a37ea90352cbbfb5  research/phase4/results/holdout/test2_bets.csv
+204595705c4582e517515ba0bc5f07415f26b49b37a0c80b0b81e622560773e2  research/phase4/results/holdout/test3_bets.csv
+ecc1839a73b86dc5d4972637c47b02447f760e1708b261c52bfacf2bce7525aa  research/phase4/results/dryrun/test2_bets.csv

@@ -1,0 +1,3 @@
+metric,T_weeks,K,best,best_mean,rc_p,spa_p_consistent,spa_p_lower,spa_p_upper,n_boot,block
+ROI (weekly P/L),482,160,S2|1X2|K0.03|max_raw|close_REF,0.3745850622406639,0.771,0.277,0.222,0.333,2000,4
+fair CLV,482,132,S2|1X2|P0|max_raw|pre,0.24420851800828336,0.294,0.0,0.0,0.0,2000,4

@@ -1,0 +1,69 @@
+{
+  "alpha_one_sided": 0.05,
+  "power": 0.8,
+  "sd_used": 0.4763793426859967,
+  "deff_used": 0.9700201803578217,
+  "sets": [
+    {
+      "set": "development 2012/13-2023/24",
+      "n": 2507,
+      "seasons": 12,
+      "bets_per_season": 208.91666666666666,
+      "mean_excess": 0.028273331362204487,
+      "sd": 0.4743513041262215,
+      "deff": 0.9700201803578217,
+      "win_rate": 0.543677702433187,
+      "mean_p_close": 0.5154043710709827
+    },
+    {
+      "set": "holdout 2024/25-2025/26",
+      "n": 352,
+      "seasons": 2,
+      "bets_per_season": 176.0,
+      "mean_excess": 0.038774387915671865,
+      "sd": 0.4763793426859967,
+      "deff": 0.8339329625452665,
+      "win_rate": 0.5397727272727273,
+      "mean_p_close": 0.5009983393570554
+    }
+  ],
+  "table": [
+    {
+      "effect_pp": 1.0,
+      "n_required": 13610
+    },
+    {
+      "effect_pp": 1.5,
+      "n_required": 6049
+    },
+    {
+      "effect_pp": 2.0,
+      "n_required": 3403
+    },
+    {
+      "effect_pp": 2.5,
+      "n_required": 2178
+    },
+    {
+      "effect_pp": 3.0,
+      "n_required": 1513
+    }
+  ],
+  "primary_effect": 0.028,
+  "n_min": 1736,
+  "dev_bets_per_season": 208.91666666666666,
+  "expected_seasons_to_n_min": 9.0,
+  "shrunk_effect": 0.014,
+  "n_shrunk": 6944,
+  "power_one_season_at_primary": 0.21702799147737745,
+  "frozen_files_sha256": {
+    "research/phase4/strategies.py": "87be1a4da28f1c3d0ddd27f901a1313ed41aa33ddd02830860c4bcde3ca7e44f",
+    "research/phase4/frozen_pipeline.py": "bbd0ffeee8c78637899ad5387a9849e3e0a2ed7b40633cca547d6ac0d128f024",
+    "edgelab/data/market.py": "f922dc4905f15ae481e14e13868405829b70ac6cf6c3feffa44126d4295cb81e",
+    "edgelab/odds/margin.py": "dc44493eb83ebb9341f83b884140708c9a476a09e466886ccb43b81be447f9e7",
+    "edgelab/evaluation/compare.py": "1742258f9e263bcabefabb34e0a2cf52ac55dbfce7dcd37a91419452ad61d20c",
+    "edgelab/models/ordered_logit.py": "1c7a19f6ce7038d09b2f57d758335e0f2310af676c12312bc805e11bf681f5ee",
+    "edgelab/features/elo.py": "2facfc19cbcd27aa894570af29e6407410e3b660b58b1c676ea8e36913943e41",
+    "edgelab/features/pi.py": "ba60f6ccaff64d0c9879449ffac6adb904c5fd866964420a2cb4dc945854ecf9"
+  }
+}

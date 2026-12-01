@@ -1,0 +1,121 @@
+\section{Related work}\label{sec:related}
+
+\subsection{Goal and rating models}
+\citet{maher1982} modelled home and away goals as independent Poisson variables with team attack and defence
+parameters. \citet{dixon1997} added a correction for low scores, which the independent model handles poorly, and
+exponential time-weighting of the likelihood. They reported positive returns against 1990s bookmaker odds.
+\citet{karlis2003} proposed bivariate and diagonal-inflated Poisson models to capture goal correlation and excess
+draws. \citet{rue2000} and \citet{koopman2015} let team strengths evolve as latent stochastic processes, and
+\citet{boshnakov2017} replaced the Poisson with Weibull count marginals. \citet{goddard2005} compared goal-based and
+result-based regressions and found little difference in forecasting performance.
+
+Rating systems summarise past results in one number per team. \citet{hvattum2010} adapted the chess rating of
+\citet{elo1978} to football, weighting updates by goal difference and mapping rating differences to probabilities with
+an ordered logit \citep{mccullagh1980}. They found Elo informative but less accurate than bookmaker odds.
+\citet{constantinou2013} proposed pi-ratings, with separate home and away ratings updated from goal-difference
+errors, and reported improvements over Elo. \citet{wunderlich2018} showed that ratings derived \emph{from} betting
+odds forecast better than result-based Elo. Machine-learning studies such as the 2017 Soccer Prediction Challenge
+\citep{berrar2019} found that good rating features matter more than the learning algorithm.
+
+\emph{Relation to our results.} Our Dixon--Coles, Elo, pi-rating and LightGBM \citep{ke2017} models reproduce the
+literature's relative ordering. The goal and rating models are within a few thousandths of a nat of each other,
+consistent with \citet{goddard2005} and \citet{berrar2019}. All of them are clearly worse than the closing market. This
+\emph{agrees} with \citet{hvattum2010} and \citet{wunderlich2018}. It is consistent with the betting profits reported
+by \citet{dixon1997} and \citet{koopman2015} applying to older, higher-margin markets or to benchmarks other than sharp
+closing odds. On a modern sharp closing line, with a pre-registered test, we find no information beyond the market.
+
+\subsection{Betting-market efficiency and the favourite--longshot bias}
+Fixed-odds football markets have been tested for efficiency since \citet{pope1989}. \citet{kuypers2000} documented
+inefficiencies and offered a bookmaker-behaviour explanation. \citet{dixonpope2004} and \citet{goddard2004} found
+that statistical forecasts contain some information not in the odds of that period. \citet{forrest2005} showed that
+odds-setters' forecasts improved over time and came to dominate statistical models. \citet{vlastakis2009} found
+occasional arbitrage across bookmakers and some profitable model-based strategies. \citet{angelini2019} studied
+\lit{41} bookmakers over eleven years and concluded that most leagues were efficient when the best available odds
+were used, with a few exceptions. \citet{direr2013} reported a favourite--longshot pattern in European football odds.
+\citet{deutscher2018} found inefficiencies that disappear quickly. \citet{winkelmann2021} documented a temporary
+mispricing when home advantage vanished in empty stadiums.
+
+The favourite--longshot bias, the tendency of longshots to be over-priced relative to favourites, is documented
+across betting markets \citep{thaler1988}. Explanations include risk-loving bettors and probability misperception
+\citep{snowberg2010}, insider trading \citep{shin1991,shin1993} and bookmaker risk aversion under competition
+\citep{whelan2024}. \citet{levitt2004} argued that bookmakers do not simply balance their books; they set prices to
+exploit predictable bettor biases. \citet{moskowitz2021} used sports betting as a laboratory for asset-pricing anomalies
+and found momentum-like price drift that is too small to overcome transaction costs.
+
+\emph{Relation to our results.} We \emph{agree} that sharp closing prices are close to efficient for the information we
+have. Our consensus-deviation result \emph{extends} \citet{angelini2019}: the value lies not in the average market but in
+the dispersion of individual bookmakers' prices around it. Like \citet{moskowitz2021} and \citet{deutscher2018}, we find
+that the residual inefficiency is small relative to the bookmaker margin and fragile over time.
+
+\subsection{The closing line as a forecast and closing-line value as a skill measure}
+Betting odds are strong probability forecasts \citep{spann2009,strumbelj2010}. The prices of exchanges and of
+low-margin bookmakers that accept informed money (``sharp'' books) are typically more accurate than those of
+high-margin, retail-oriented bookmakers (``soft'' books) \citep{franck2010,strumbelj2010}. In matched UK horse-racing data, person-to-person
+exchanges showed significantly lower pricing biases than traditional bookmakers \citep{smith2006}. This microstructure
+difference matters below, because the same soft-book price can look good against one sharp benchmark and neutral against
+another.
+Prices incorporate information quickly, including in-play \citep{croxson2014}. These properties are the economic
+basis for treating the \emph{closing} price, the last price before kick-off, as the best available estimate of the
+outcome probability. Prediction markets are known to aggregate dispersed information in the same way
+\citep{wolfers2004,hayek1945}.
+
+\emph{Closing-line value} (CLV) measures whether a bettor obtains prices better than the margin-free closing price.
+CLV is widely used by practitioners as the most reliable short-run indicator of skill. We found no peer-reviewed
+treatment that derives its relation to expected return or tests its conditional calibration, and we supply both
+(Section~\ref{sec:theory-clv}). Our holdout result \emph{qualifies} the practitioner view. CLV is an expectation under a
+model of the truth (the devigged closing line), and on one selected bet set (test 2) the realised outcomes deviate
+from that model by more than chance would comfortably allow (Section~\ref{sec:theory-roi}).
+
+\subsection{Margin removal}
+Bookmaker odds imply probabilities that sum to more than one. \citet{shin1993} derived margin-removal from a model with
+insider traders. \citet{strumbelj2014} found that Shin probabilities forecast football better than basic normalisation.
+\citet{clarke2017} proposed the power method, which raises implied probabilities to a common power and so takes more
+margin from longshots. We compare proportional, additive, power, Shin and odds-ratio methods on Pinnacle closing odds.
+Power and Shin are statistically indistinguishable and both are better calibrated than proportional normalisation
+(Table~\ref{tab:margin}), which \emph{agrees} with \citet{strumbelj2014} and \citet{clarke2017}.
+
+\subsection{Exploiting price dispersion and decorrelation}
+\citet{kaunitz2017} proposed betting whenever a bookmaker's price exceeds what the average across bookmakers implies,
+after a margin adjustment. They reported simulated profits over hundreds of thousands of matches and positive real-money
+returns, until bookmakers restricted their accounts. \citet{hubacek2019} trained models to be accurate and
+\emph{decorrelated} from bookmaker probabilities. \citet{hubacek2023} formalised why a model that scores worse than the
+market can still make money if its errors are orthogonal to the market's biases.
+
+\emph{Relation to our results.} Our test 3 is a pre-registered, out-of-sample replication of the core
+\citeauthor{kaunitz2017} idea at prices of named, non-sharp bookmakers. We \emph{replicate} its sign on the
+pre-registered metric (CLV), but not its profitability. We also show that a large part of the apparent profit at aggregated
+``maximum'' odds comes from outlier quotes that are more than 5\% above every named major bookmaker. No
+bettor could rely on taking such quotes.
+Our encompassing test is the population analogue of \citeauthor{hubacek2019}'s decorrelation idea. It asks whether the
+part of the model orthogonal to the market predicts outcomes, and finds that it does not.
+
+\subsection{Forecast evaluation}
+Proper scoring rules reward honest probability forecasts \citep{gneiting2007}. Football forecasts are commonly scored by
+the Brier score \citep{brier1950} and the ranked probability score \citep{epstein1969}, which \citet{constantinou2012}
+advocated for ordinal outcomes. \citet{wheatcroft2021} argued that the logarithmic (ignorance) score identifies the
+better forecaster more reliably. We use log loss as the primary metric and report the others. Paired forecast
+comparisons follow \citet{diebold1995}, with the small-sample adjustment of \citet{harvey1997}. Our observations are
+dependent within matchweeks, so we use cluster-robust variances and cluster (block) bootstraps
+\citep{cameron2008,politis1994}.
+
+\subsection{Pre-registration, data snooping and backtest overfitting}
+The replication crisis showed how flexible analysis inflates false positives
+\citep{ioannidis2005,simmons2011,osc2015}. Pre-registration, stating the hypotheses and analysis before seeing the
+data, is the standard remedy \citep{nosek2018}. In finance, testing many trading rules on one history is known as
+data snooping. The responses include White's Reality Check \citep{white2000,sullivan1999}, Hansen's test for superior
+predictive ability \citep{hansen2005}, stepwise procedures \citep{romano2005}, multiple-testing thresholds for factor
+discovery \citep{harvey2016,harvey2015}, the deflated Sharpe ratio \citep{bailey2014} and the probability of backtest
+overfitting \citep{bailey2017}. We combine a single-use, pre-registered holdout with RC/SPA over the development search
+and Holm's step-down procedure \citep{holm1979} across the confirmatory tests.
+
+\subsection{Staking, ruin and account restrictions}
+\citet{kelly1956} derived the growth-optimal bet size. \citet{thorp2006} and \citet{maclean2010} discuss its properties
+and the case for fractional Kelly. \citet{baker2013} showed that Kelly stakes should be shrunk when the edge is
+estimated. Classical gambler's-ruin results \citep{feller1968} give the probability of losing a finite bankroll.
+
+That bookmakers restrict winning customers is widely reported but seldom documented. \citet{kaunitz2017} report their
+own accounts being limited. A trade-press report of a Massachusetts Gaming Commission staff analysis
+\citep{covers2025} states that about \lit{0.64\%} of accounts in that state were limited, and that bettors who consistently
+beat the closing line were more likely to have their limits reduced. We use these sources only qualitatively, and we
+could not verify the underlying regulatory document. \citet{newall2015} and \citet{levitt2004} describe how bookmaker
+pricing and product design favour the house.

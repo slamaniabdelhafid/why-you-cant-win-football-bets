@@ -1,0 +1,1211 @@
+test,alpha,effect,power
+test1_b,Holm first step (alpha/3),0.0,0.016666666666666722
+test1_b,Holm first step (alpha/3),0.005,0.018327892324916238
+test1_b,Holm first step (alpha/3),0.01,0.020128145713135464
+test1_b,Holm first step (alpha/3),0.015,0.022076177605658404
+test1_b,Holm first step (alpha/3),0.02,0.024181002189646462
+test1_b,Holm first step (alpha/3),0.025,0.026451876888342038
+test1_b,Holm first step (alpha/3),0.03,0.02889827906610983
+test1_b,Holm first step (alpha/3),0.035,0.03152987954580662
+test1_b,Holm first step (alpha/3),0.04,0.03435651289289708
+test1_b,Holm first step (alpha/3),0.045,0.03738814444696415
+test1_b,Holm first step (alpha/3),0.05,0.04063483410970439
+test1_b,Holm first step (alpha/3),0.055,0.04410669692897131
+test1_b,Holm first step (alpha/3),0.06,0.04781386055071342
+test1_b,Holm first step (alpha/3),0.065,0.051766419644478916
+test1_b,Holm first step (alpha/3),0.07,0.05597438744322511
+test1_b,Holm first step (alpha/3),0.075,0.060447644574137094
+test1_b,Holm first step (alpha/3),0.08,0.06519588539364359
+test1_b,Holm first step (alpha/3),0.085,0.07022856207641007
+test1_b,Holm first step (alpha/3),0.09,0.07555482674435546
+test1_b,Holm first step (alpha/3),0.095,0.08118347195720671
+test1_b,Holm first step (alpha/3),0.1,0.08712286992030449
+test1_b,Holm first step (alpha/3),0.105,0.09338091079780753
+test1_b,Holm first step (alpha/3),0.11,0.09996494054961147
+test1_b,Holm first step (alpha/3),0.115,0.10688169873771436
+test1_b,Holm first step (alpha/3),0.12,0.11413725677193443
+test1_b,Holm first step (alpha/3),0.125,0.12173695708534632
+test1_b,Holm first step (alpha/3),0.13,0.1296853537461241
+test1_b,Holm first step (alpha/3),0.135,0.13798615502423345
+test1_b,Holm first step (alpha/3),0.14,0.14664216843825362
+test1_b,Holm first step (alpha/3),0.145,0.15565524880921544
+test1_b,Holm first step (alpha/3),0.15,0.16502624984443992
+test1_b,Holm first step (alpha/3),0.155,0.17475497976477605
+test1_b,Holm first step (alpha/3),0.16,0.1848401614732263
+test1_b,Holm first step (alpha/3),0.165,0.19527939774166392
+test1_b,Holm first step (alpha/3),0.17,0.20606914186520864
+test1_b,Holm first step (alpha/3),0.17500000000000002,0.2172046742009448
+test1_b,Holm first step (alpha/3),0.18,0.2286800849692165
+test1_b,Holm first step (alpha/3),0.185,0.2404882636519946
+test1_b,Holm first step (alpha/3),0.19,0.2526208952741116
+test1_b,Holm first step (alpha/3),0.195,0.26506846379995447
+test1_b,Holm first step (alpha/3),0.2,0.27782026282096284
+test1_b,Holm first step (alpha/3),0.20500000000000002,0.29086441364859145
+test1_b,Holm first step (alpha/3),0.21,0.3041878908638858
+test1_b,Holm first step (alpha/3),0.215,0.31777655530917526
+test1_b,Holm first step (alpha/3),0.22,0.3316151944403369
+test1_b,Holm first step (alpha/3),0.225,0.3456875698904094
+test1_b,Holm first step (alpha/3),0.23,0.35997647202781236
+test1_b,Holm first step (alpha/3),0.23500000000000001,0.3744637812258825
+test1_b,Holm first step (alpha/3),0.24,0.3891305354956684
+test1_b,Holm first step (alpha/3),0.245,0.4039570040717455
+test1_b,Holm first step (alpha/3),0.25,0.41892276648198606
+test1_b,Holm first step (alpha/3),0.255,0.4340067965775132
+test1_b,Holm first step (alpha/3),0.26,0.44918755094916124
+test1_b,Holm first step (alpha/3),0.265,0.46444306111232
+test1_b,Holm first step (alpha/3),0.27,0.47975102880362525
+test1_b,Holm first step (alpha/3),0.275,0.4950889237010835
+test1_b,Holm first step (alpha/3),0.28,0.510434082854297
+test1_b,Holm first step (alpha/3),0.28500000000000003,0.5257638110938219
+test1_b,Holm first step (alpha/3),0.29,0.5410554816785754
+test1_b,Holm first step (alpha/3),0.295,0.5562866364377529
+test1_b,Holm first step (alpha/3),0.3,0.5714350846689293
+test1_b,Holm first step (alpha/3),0.305,0.5864790000668761
+test1_b,Holm first step (alpha/3),0.31,0.6013970149779021
+test1_b,Holm first step (alpha/3),0.315,0.6161683113019989
+test1_b,Holm first step (alpha/3),0.32,0.630772707399354
+test1_b,Holm first step (alpha/3),0.325,0.6451907403984403
+test1_b,Holm first step (alpha/3),0.33,0.6594037433493717
+test1_b,Holm first step (alpha/3),0.335,0.6733939167179281
+test1_b,Holm first step (alpha/3),0.34,0.6871443937719244
+test1_b,Holm first step (alpha/3),0.34500000000000003,0.7006392994717195
+test1_b,Holm first step (alpha/3),0.35000000000000003,0.7138638025398656
+test1_b,Holm first step (alpha/3),0.355,0.7268041604503991
+test1_b,Holm first step (alpha/3),0.36,0.7394477571452667
+test1_b,Holm first step (alpha/3),0.365,0.7517831333530443
+test1_b,Holm first step (alpha/3),0.37,0.7638000094526568
+test1_b,Holm first step (alpha/3),0.375,0.7754893008914299
+test1_b,Holm first step (alpha/3),0.38,0.7868431262317656
+test1_b,Holm first step (alpha/3),0.385,0.797854807963308
+test1_b,Holm first step (alpha/3),0.39,0.808518866276978
+test1_b,Holm first step (alpha/3),0.395,0.8188310060531101
+test1_b,Holm first step (alpha/3),0.4,0.8287880973675632
+test1_b,Holm first step (alpha/3),0.405,0.8383881498666323
+test1_b,Holm first step (alpha/3),0.41000000000000003,0.8476302814034655
+test1_b,Holm first step (alpha/3),0.41500000000000004,0.8565146813651516
+test1_b,Holm first step (alpha/3),0.42,0.8650425691504924
+test1_b,Holm first step (alpha/3),0.425,0.8732161482834937
+test1_b,Holm first step (alpha/3),0.43,0.8810385566667899
+test1_b,Holm first step (alpha/3),0.435,0.8885138134925169
+test1_b,Holm first step (alpha/3),0.44,0.8956467633356686
+test1_b,Holm first step (alpha/3),0.445,0.9024430179568649
+test1_b,Holm first step (alpha/3),0.45,0.9089088963379408
+test1_b,Holm first step (alpha/3),0.455,0.9150513634651156
+test1_b,Holm first step (alpha/3),0.46,0.9208779683610584
+test1_b,Holm first step (alpha/3),0.465,0.9263967818493096
+test1_b,Holm first step (alpha/3),0.47000000000000003,0.9316163345126631
+test1_b,Holm first step (alpha/3),0.47500000000000003,0.9365455552817227
+test1_b,Holm first step (alpha/3),0.48,0.9411937110613803
+test1_b,Holm first step (alpha/3),0.485,0.9455703477719242
+test1_b,Holm first step (alpha/3),0.49,0.9496852331483558
+test1_b,Holm first step (alpha/3),0.495,0.9535483016067863
+test1_b,Holm first step (alpha/3),0.5,0.9571696014509683
+test1_b,Holm first step (alpha/3),0.505,0.9605592446555905
+test1_b,Holm first step (alpha/3),0.51,0.9637273594263505
+test1_b,Holm first step (alpha/3),0.515,0.9666840457004878
+test1_b,Holm first step (alpha/3),0.52,0.9694393337157692
+test1_b,Holm first step (alpha/3),0.525,0.9720031457412625
+test1_b,Holm first step (alpha/3),0.53,0.9743852610299335
+test1_b,Holm first step (alpha/3),0.535,0.9765952840214381
+test1_b,Holm first step (alpha/3),0.54,0.9786426157937198
+test1_b,Holm first step (alpha/3),0.545,0.9805364287343521
+test1_b,Holm first step (alpha/3),0.55,0.9822856443771776
+test1_b,Holm first step (alpha/3),0.555,0.98389891432678
+test1_b,Holm first step (alpha/3),0.56,0.9853846041728086
+test1_b,Holm first step (alpha/3),0.5650000000000001,0.9867507802781695
+test1_b,Holm first step (alpha/3),0.5700000000000001,0.9880051993096394
+test1_b,Holm first step (alpha/3),0.5750000000000001,0.9891553003665069
+test1_b,Holm first step (alpha/3),0.58,0.9902081995523724
+test1_b,Holm first step (alpha/3),0.585,0.9911706868271312
+test1_b,Holm first step (alpha/3),0.59,0.9920492249703584
+test1_b,Holm first step (alpha/3),0.595,0.9928499504836503
+test1_b,Holm first step (alpha/3),0.6,0.9935786762578397
+test2_clv,Holm first step (alpha/3),0.0,0.016666666666666722
+test3_clv,Holm first step (alpha/3),0.0,0.016666666666666722
+test2_clv,Holm first step (alpha/3),0.00025,0.018888809651412403
+test3_clv,Holm first step (alpha/3),0.00025,0.022133543105746927
+test2_clv,Holm first step (alpha/3),0.0005,0.021358134113470584
+test3_clv,Holm first step (alpha/3),0.0005,0.029042186075246976
+test2_clv,Holm first step (alpha/3),0.00075,0.024095068759508897
+test3_clv,Holm first step (alpha/3),0.00075,0.03765528251646057
+test2_clv,Holm first step (alpha/3),0.001,0.02712080318081394
+test3_clv,Holm first step (alpha/3),0.001,0.04824876961555432
+test2_clv,Holm first step (alpha/3),0.00125,0.03045719689843486
+test3_clv,Holm first step (alpha/3),0.00125,0.06110257284333792
+test2_clv,Holm first step (alpha/3),0.0015,0.03412667156532983
+test3_clv,Holm first step (alpha/3),0.0015,0.07648898732683095
+test2_clv,Holm first step (alpha/3),0.00175,0.03815208603170107
+test3_clv,Holm first step (alpha/3),0.00175,0.09465904409493997
+test2_clv,Holm first step (alpha/3),0.002,0.04255659422731225
+test3_clv,Holm first step (alpha/3),0.002,0.11582745314248993
+test2_clv,Holm first step (alpha/3),0.0022500000000000003,0.047363486088092585
+test3_clv,Holm first step (alpha/3),0.0022500000000000003,0.14015695591936783
+test2_clv,Holm first step (alpha/3),0.0025,0.052596012050432614
+test3_clv,Holm first step (alpha/3),0.0025,0.1677431208469377
+test2_clv,Holm first step (alpha/3),0.00275,0.05827719195107385
+test3_clv,Holm first step (alpha/3),0.00275,0.19860074643907077
+test2_clv,Holm first step (alpha/3),0.003,0.06442960949835878
+test3_clv,Holm first step (alpha/3),0.003,0.23265307107343125
+test2_clv,Holm first step (alpha/3),0.0032500000000000003,0.07107519381601124
+test3_clv,Holm first step (alpha/3),0.0032500000000000003,0.26972490821545314
+test2_clv,Holm first step (alpha/3),0.0035,0.07823498989703802
+test3_clv,Holm first step (alpha/3),0.0035,0.3095406248260085
+test2_clv,Holm first step (alpha/3),0.00375,0.0859289201356565
+test3_clv,Holm first step (alpha/3),0.00375,0.35172756721624154
+test2_clv,Holm first step (alpha/3),0.004,0.09417553942178714
+test3_clv,Holm first step (alpha/3),0.004,0.3958251362547046
+test2_clv,Holm first step (alpha/3),0.00425,0.10299178657775337
+test3_clv,Holm first step (alpha/3),0.00425,0.44129925943482745
+test2_clv,Holm first step (alpha/3),0.0045000000000000005,0.1123927351824267
+test3_clv,Holm first step (alpha/3),0.0045000000000000005,0.48756154715345457
+test2_clv,Holm first step (alpha/3),0.00475,0.12239134705630922
+test3_clv,Holm first step (alpha/3),0.00475,0.5339920046799632
+test2_clv,Holm first step (alpha/3),0.005,0.1329982318643967
+test3_clv,Holm first step (alpha/3),0.005,0.5799638469270878
+test2_clv,Holm first step (alpha/3),0.00525,0.14422141642514258
+test3_clv,Holm first step (alpha/3),0.00525,0.6248687681394428
+test2_clv,Holm first step (alpha/3),0.0055,0.15606612738720943
+test3_clv,Holm first step (alpha/3),0.0055,0.6681409761387906
+test2_clv,Holm first step (alpha/3),0.00575,0.16853459094570616
+test3_clv,Holm first step (alpha/3),0.00575,0.7092784158829517
+test2_clv,Holm first step (alpha/3),0.006,0.18162585321221464
+test3_clv,Holm first step (alpha/3),0.006,0.7478598660780134
+test2_clv,Holm first step (alpha/3),0.00625,0.19533562472540533
+test3_clv,Holm first step (alpha/3),0.00625,0.783556964887254
+test2_clv,Holm first step (alpha/3),0.006500000000000001,0.20965615239024749
+test3_clv,Holm first step (alpha/3),0.006500000000000001,0.8161406634301772
+test2_clv,Holm first step (alpha/3),0.00675,0.2245761218641814
+test3_clv,Holm first step (alpha/3),0.00675,0.8454820693893004
+test2_clv,Holm first step (alpha/3),0.007,0.24008059307028184
+test3_clv,Holm first step (alpha/3),0.007,0.8715480785595658
+test2_clv,Holm first step (alpha/3),0.00725,0.25615097111428353
+test3_clv,Holm first step (alpha/3),0.00725,0.894392557073288
+test2_clv,Holm first step (alpha/3),0.0075,0.27276501441994694
+test3_clv,Holm first step (alpha/3),0.0075,0.9141441003011286
+test2_clv,Holm first step (alpha/3),0.00775,0.2898968813828363
+test3_clv,Holm first step (alpha/3),0.00775,0.9309915394899395
+test2_clv,Holm first step (alpha/3),0.008,0.307517216284921
+test3_clv,Holm first step (alpha/3),0.008,0.9451683925729532
+test2_clv,Holm first step (alpha/3),0.00825,0.325593274621568
+test3_clv,Holm first step (alpha/3),0.00825,0.9569373734136425
+test2_clv,Holm first step (alpha/3),0.0085,0.34408908737971794
+test3_clv,Holm first step (alpha/3),0.0085,0.966575906602467
+test2_clv,Holm first step (alpha/3),0.00875,0.3629656631834166
+test3_clv,Holm first step (alpha/3),0.00875,0.9743633716565973
+test2_clv,Holm first step (alpha/3),0.009000000000000001,0.3821812266031255
+test3_clv,Holm first step (alpha/3),0.009000000000000001,0.9805705517334644
+test2_clv,Holm first step (alpha/3),0.00925,0.4016914903213157
+test3_clv,Holm first step (alpha/3),0.00925,0.985451516216108
+test2_clv,Holm first step (alpha/3),0.0095,0.42144995827170295
+test3_clv,Holm first step (alpha/3),0.0095,0.9892379469467122
+test2_clv,Holm first step (alpha/3),0.00975,0.44140825633562014
+test3_clv,Holm first step (alpha/3),0.00975,0.9921357405467921
+test2_clv,Holm first step (alpha/3),0.01,0.4615164866982798
+test3_clv,Holm first step (alpha/3),0.01,0.9943235925616538
+test2_clv,Holm first step (alpha/3),0.01025,0.4817236015508075
+test3_clv,Holm first step (alpha/3),0.01025,0.9959531943647341
+test2_clv,Holm first step (alpha/3),0.0105,0.5019777914803609
+test3_clv,Holm first step (alpha/3),0.0105,0.9971506463441162
+test2_clv,Holm first step (alpha/3),0.010750000000000001,0.5222268836282468
+test3_clv,Holm first step (alpha/3),0.010750000000000001,0.9980187023965938
+test2_clv,Holm first step (alpha/3),0.011,0.5424187445206988
+test3_clv,Holm first step (alpha/3),0.011,0.9986395006459864
+test2_clv,Holm first step (alpha/3),0.01125,0.5625016823929511
+test3_clv,Holm first step (alpha/3),0.01125,0.9990774927137918
+test2_clv,Holm first step (alpha/3),0.0115,0.5824248438363593
+test3_clv,Holm first step (alpha/3),0.0115,0.9993823489277114
+test2_clv,Holm first step (alpha/3),0.01175,0.6021385997003832
+test3_clv,Holm first step (alpha/3),0.01175,0.9995916815430687
+test2_clv,Holm first step (alpha/3),0.012,0.6215949153738806
+test3_clv,Holm first step (alpha/3),0.012,0.9997334866217582
+test2_clv,Holm first step (alpha/3),0.01225,0.6407477008489549
+test3_clv,Holm first step (alpha/3),0.01225,0.9998282541831899
+test2_clv,Holm first step (alpha/3),0.0125,0.659553136329138
+test3_clv,Holm first step (alpha/3),0.0125,0.99989073413079
+test2_clv,Holm first step (alpha/3),0.012750000000000001,0.6779699695738214
+test3_clv,Holm first step (alpha/3),0.012750000000000001,0.9999313723468528
+test2_clv,Holm first step (alpha/3),0.013000000000000001,0.695959781662847
+test3_clv,Holm first step (alpha/3),0.013000000000000001,0.9999574483867462
+test2_clv,Holm first step (alpha/3),0.01325,0.713487218408044
+test3_clv,Holm first step (alpha/3),0.01325,0.9999739551399451
+test2_clv,Holm first step (alpha/3),0.0135,0.7305201852202636
+test3_clv,Holm first step (alpha/3),0.0135,0.9999842636214131
+test2_clv,Holm first step (alpha/3),0.01375,0.7470300038484972
+test3_clv,Holm first step (alpha/3),0.01375,0.9999906146013712
+test2_clv,Holm first step (alpha/3),0.014,0.7629915300289845
+test3_clv,Holm first step (alpha/3),0.014,0.9999944747124027
+test2_clv,Holm first step (alpha/3),0.01425,0.7783832317039039
+test3_clv,Holm first step (alpha/3),0.01425,0.9999967892905786
+test2_clv,Holm first step (alpha/3),0.0145,0.7931872280786563
+test3_clv,Holm first step (alpha/3),0.0145,0.9999981584591099
+test2_clv,Holm first step (alpha/3),0.014750000000000001,0.8073892903719624
+test3_clv,Holm first step (alpha/3),0.014750000000000001,0.9999989574741552
+test2_clv,Holm first step (alpha/3),0.015,0.8209788056629785
+test3_clv,Holm first step (alpha/3),0.015,0.9999994174828006
+test2_clv,Holm first step (alpha/3),0.01525,0.8339487057445116
+test3_clv,Holm first step (alpha/3),0.01525,0.9999996787530828
+test2_clv,Holm first step (alpha/3),0.0155,0.8462953633427702
+test3_clv,Holm first step (alpha/3),0.0155,0.9999998251483421
+test2_clv,Holm first step (alpha/3),0.01575,0.8580184584549742
+test3_clv,Holm first step (alpha/3),0.01575,0.999999906072276
+test2_clv,Holm first step (alpha/3),0.016,0.8691208178813222
+test3_clv,Holm first step (alpha/3),0.016,0.9999999502028856
+test2_clv,Holm first step (alpha/3),0.01625,0.8796082312837388
+test3_clv,Holm first step (alpha/3),0.01625,0.9999999739448052
+test2_clv,Holm first step (alpha/3),0.0165,0.8894892472886762
+test3_clv,Holm first step (alpha/3),0.0165,0.9999999865457959
+test2_clv,Holm first step (alpha/3),0.01675,0.8987749532649278
+test3_clv,Holm first step (alpha/3),0.01675,0.9999999931437078
+test2_clv,Holm first step (alpha/3),0.017,0.907478742451383
+test3_clv,Holm first step (alpha/3),0.017,0.9999999965518779
+test2_clv,Holm first step (alpha/3),0.01725,0.9156160720869118
+test3_clv,Holm first step (alpha/3),0.01725,0.9999999982886745
+test2_clv,Holm first step (alpha/3),0.0175,0.9232042161094158
+test3_clv,Holm first step (alpha/3),0.0175,0.999999999161826
+test2_clv,Holm first step (alpha/3),0.017750000000000002,0.930262015848959
+test3_clv,Holm first step (alpha/3),0.017750000000000002,0.9999999995948812
+test2_clv,Holm first step (alpha/3),0.018000000000000002,0.9368096319472007
+test3_clv,Holm first step (alpha/3),0.018000000000000002,0.9999999998067708
+test2_clv,Holm first step (alpha/3),0.01825,0.9428683004992108
+test3_clv,Holm first step (alpha/3),0.01825,0.9999999999090503
+test2_clv,Holm first step (alpha/3),0.0185,0.9484600961417591
+test3_clv,Holm first step (alpha/3),0.0185,0.9999999999577562
+test2_clv,Holm first step (alpha/3),0.01875,0.9536077045122452
+test3_clv,Holm first step (alpha/3),0.01875,0.9999999999806378
+test2_clv,Holm first step (alpha/3),0.019,0.9583342061825169
+test3_clv,Holm first step (alpha/3),0.019,0.9999999999912427
+test2_clv,Holm first step (alpha/3),0.01925,0.9626628738397337
+test3_clv,Holm first step (alpha/3),0.01925,0.9999999999960915
+test2_clv,Holm first step (alpha/3),0.0195,0.9666169841496725
+test3_clv,Holm first step (alpha/3),0.0195,0.9999999999982787
+test2_clv,Holm first step (alpha/3),0.01975,0.9702196454034426
+test3_clv,Holm first step (alpha/3),0.01975,0.9999999999992519
+test2_clv,Holm first step (alpha/3),0.02,0.9734936417228952
+test3_clv,Holm first step (alpha/3),0.02,0.9999999999996793
+test2_clv,Holm first step (alpha/3),0.02025,0.9764612942887304
+test3_clv,Holm first step (alpha/3),0.02025,0.9999999999998642
+test2_clv,Holm first step (alpha/3),0.0205,0.9791443397633199
+test3_clv,Holm first step (alpha/3),0.0205,0.9999999999999433
+test2_clv,Holm first step (alpha/3),0.02075,0.9815638258115718
+test3_clv,Holm first step (alpha/3),0.02075,0.9999999999999767
+test2_clv,Holm first step (alpha/3),0.021,0.9837400233809249
+test3_clv,Holm first step (alpha/3),0.021,0.9999999999999905
+test2_clv,Holm first step (alpha/3),0.02125,0.9856923551880487
+test3_clv,Holm first step (alpha/3),0.02125,0.9999999999999962
+test2_clv,Holm first step (alpha/3),0.021500000000000002,0.9874393396764433
+test3_clv,Holm first step (alpha/3),0.021500000000000002,0.9999999999999984
+test2_clv,Holm first step (alpha/3),0.021750000000000002,0.9889985495565418
+test3_clv,Holm first step (alpha/3),0.021750000000000002,0.9999999999999994
+test2_clv,Holm first step (alpha/3),0.022,0.9903865839179661
+test3_clv,Holm first step (alpha/3),0.022,0.9999999999999998
+test2_clv,Holm first step (alpha/3),0.02225,0.9916190528115341
+test3_clv,Holm first step (alpha/3),0.02225,0.9999999999999999
+test2_clv,Holm first step (alpha/3),0.0225,0.9927105731350873
+test3_clv,Holm first step (alpha/3),0.0225,1.0
+test2_clv,Holm first step (alpha/3),0.02275,0.993674774620403
+test3_clv,Holm first step (alpha/3),0.02275,1.0
+test2_clv,Holm first step (alpha/3),0.023,0.9945243147061312
+test3_clv,Holm first step (alpha/3),0.023,1.0
+test2_clv,Holm first step (alpha/3),0.02325,0.9952709010913781
+test3_clv,Holm first step (alpha/3),0.02325,1.0
+test2_clv,Holm first step (alpha/3),0.0235,0.9959253207935274
+test3_clv,Holm first step (alpha/3),0.0235,1.0
+test2_clv,Holm first step (alpha/3),0.02375,0.996497474579356
+test3_clv,Holm first step (alpha/3),0.02375,1.0
+test2_clv,Holm first step (alpha/3),0.024,0.9969964156976069
+test3_clv,Holm first step (alpha/3),0.024,1.0
+test2_clv,Holm first step (alpha/3),0.02425,0.9974303919111625
+test3_clv,Holm first step (alpha/3),0.02425,1.0
+test2_clv,Holm first step (alpha/3),0.0245,0.9978068899051086
+test3_clv,Holm first step (alpha/3),0.0245,1.0
+test2_clv,Holm first step (alpha/3),0.02475,0.9981326812307728
+test3_clv,Holm first step (alpha/3),0.02475,1.0
+test2_clv,Holm first step (alpha/3),0.025,0.9984138690329312
+test3_clv,Holm first step (alpha/3),0.025,1.0
+test2_clv,Holm first step (alpha/3),0.02525,0.9986559348956973
+test3_clv,Holm first step (alpha/3),0.02525,1.0
+test2_clv,Holm first step (alpha/3),0.025500000000000002,0.9988637852302908
+test3_clv,Holm first step (alpha/3),0.025500000000000002,1.0
+test2_clv,Holm first step (alpha/3),0.025750000000000002,0.9990417967133263
+test3_clv,Holm first step (alpha/3),0.025750000000000002,1.0
+test2_clv,Holm first step (alpha/3),0.026000000000000002,0.9991938603661542
+test3_clv,Holm first step (alpha/3),0.026000000000000002,1.0
+test2_clv,Holm first step (alpha/3),0.02625,0.9993234239430432
+test3_clv,Holm first step (alpha/3),0.02625,1.0
+test2_clv,Holm first step (alpha/3),0.0265,0.9994335323677997
+test3_clv,Holm first step (alpha/3),0.0265,1.0
+test2_clv,Holm first step (alpha/3),0.02675,0.9995268660241962
+test3_clv,Holm first step (alpha/3),0.02675,1.0
+test2_clv,Holm first step (alpha/3),0.027,0.9996057767649428
+test3_clv,Holm first step (alpha/3),0.027,1.0
+test2_clv,Holm first step (alpha/3),0.02725,0.9996723215567164
+test3_clv,Holm first step (alpha/3),0.02725,1.0
+test2_clv,Holm first step (alpha/3),0.0275,0.9997282937249279
+test3_clv,Holm first step (alpha/3),0.0275,1.0
+test2_clv,Holm first step (alpha/3),0.02775,0.9997752518016176
+test3_clv,Holm first step (alpha/3),0.02775,1.0
+test2_clv,Holm first step (alpha/3),0.028,0.9998145460133347
+test3_clv,Holm first step (alpha/3),0.028,1.0
+test2_clv,Holm first step (alpha/3),0.02825,0.9998473424734546
+test3_clv,Holm first step (alpha/3),0.02825,1.0
+test2_clv,Holm first step (alpha/3),0.0285,0.9998746451654998
+test3_clv,Holm first step (alpha/3),0.0285,1.0
+test2_clv,Holm first step (alpha/3),0.02875,0.9998973158211459
+test3_clv,Holm first step (alpha/3),0.02875,1.0
+test2_clv,Holm first step (alpha/3),0.029,0.999916091809184
+test3_clv,Holm first step (alpha/3),0.029,1.0
+test2_clv,Holm first step (alpha/3),0.02925,0.9999316021603031
+test3_clv,Holm first step (alpha/3),0.02925,1.0
+test2_clv,Holm first step (alpha/3),0.029500000000000002,0.9999443818576452
+test3_clv,Holm first step (alpha/3),0.029500000000000002,1.0
+test2_clv,Holm first step (alpha/3),0.029750000000000002,0.9999548845251762
+test3_clv,Holm first step (alpha/3),0.029750000000000002,1.0
+test2_clv,Holm first step (alpha/3),0.03,0.999963493645482
+test3_clv,Holm first step (alpha/3),0.03,1.0
+test2_roi,Holm first step (alpha/3),0.0,0.016666666666666722
+test3_roi,Holm first step (alpha/3),0.0,0.016666666666666722
+test2_roi,Holm first step (alpha/3),0.0025,0.018718836609760422
+test3_roi,Holm first step (alpha/3),0.0025,0.02061754918040763
+test2_roi,Holm first step (alpha/3),0.005,0.0209822284017984
+test3_roi,Holm first step (alpha/3),0.005,0.02533457057632224
+test2_roi,Holm first step (alpha/3),0.0075,0.023473054698545374
+test3_roi,Holm first step (alpha/3),0.0075,0.030923968085318856
+test2_roi,Holm first step (alpha/3),0.01,0.026208099463606707
+test3_roi,Holm first step (alpha/3),0.01,0.03749730009267986
+test2_roi,Holm first step (alpha/3),0.0125,0.02920465773225557
+test3_roi,Holm first step (alpha/3),0.0125,0.04516967047449434
+test2_roi,Holm first step (alpha/3),0.015,0.0324804647315953
+test3_roi,Holm first step (alpha/3),0.015,0.054057525721979985
+test2_roi,Holm first step (alpha/3),0.0175,0.03605361414876602
+test3_roi,Holm first step (alpha/3),0.0175,0.06427604118862393
+test2_roi,Holm first step (alpha/3),0.02,0.03994246546977088
+test3_roi,Holm first step (alpha/3),0.02,0.07593613546009084
+test2_roi,Holm first step (alpha/3),0.0225,0.04416554045595644
+test3_roi,Holm first step (alpha/3),0.0225,0.08914117598275717
+test2_roi,Holm first step (alpha/3),0.025,0.048741408981823366
+test3_roi,Holm first step (alpha/3),0.025,0.10398346337318592
+test2_roi,Holm first step (alpha/3),0.0275,0.05368856462488385
+test3_roi,Holm first step (alpha/3),0.0275,0.12054060473446743
+test2_roi,Holm first step (alpha/3),0.03,0.05902529057355331
+test3_roi,Holm first step (alpha/3),0.03,0.13887190617048384
+test2_roi,Holm first step (alpha/3),0.0325,0.06476951660004471
+test3_roi,Holm first step (alpha/3),0.0325,0.15901492985250937
+test2_roi,Holm first step (alpha/3),0.035,0.0709386680290672
+test3_roi,Holm first step (alpha/3),0.035,0.18098236991401334
+test2_roi,Holm first step (alpha/3),0.0375,0.07754950781667368
+test3_roi,Holm first step (alpha/3),0.0375,0.2047594028489086
+test2_roi,Holm first step (alpha/3),0.04,0.08461797303345009
+test3_roi,Holm first step (alpha/3),0.04,0.2303016610760653
+test2_roi,Holm first step (alpha/3),0.0425,0.09215900721882553
+test3_roi,Holm first step (alpha/3),0.0425,0.2575339625207357
+test2_roi,Holm first step (alpha/3),0.045,0.10018639023489745
+test3_roi,Holm first step (alpha/3),0.045,0.2863499046449437
+test2_roi,Holm first step (alpha/3),0.0475,0.1087125673950689
+test3_roi,Holm first step (alpha/3),0.0475,0.3166123991457823
+test2_roi,Holm first step (alpha/3),0.05,0.11774847977129466
+test3_roi,Holm first step (alpha/3),0.05,0.34815518495113706
+test2_roi,Holm first step (alpha/3),0.0525,0.12730339769022947
+test3_roi,Holm first step (alpha/3),0.0525,0.3807853141363893
+test2_roi,Holm first step (alpha/3),0.055,0.13738475950974094
+test3_roi,Holm first step (alpha/3),0.055,0.41428656034939904
+test2_roi,Holm first step (alpha/3),0.0575,0.1479980178200005
+test3_roi,Holm first step (alpha/3),0.0575,0.4484236549191834
+test2_roi,Holm first step (alpha/3),0.06,0.1591464952350813
+test3_roi,Holm first step (alpha/3),0.06,0.48294721477004465
+test2_roi,Holm first step (alpha/3),0.0625,0.1708312519294634
+test3_roi,Holm first step (alpha/3),0.0625,0.5175991911760208
+test2_roi,Holm first step (alpha/3),0.065,0.1830509670274829
+test3_roi,Holm first step (alpha/3),0.065,0.5521186415519206
+test2_roi,Holm first step (alpha/3),0.0675,0.19580183587154432
+test3_roi,Holm first step (alpha/3),0.0675,0.5862476096604194
+test2_roi,Holm first step (alpha/3),0.07,0.20907748507654794
+test3_roi,Holm first step (alpha/3),0.07,0.6197368939425015
+test2_roi,Holm first step (alpha/3),0.0725,0.22286890712386315
+test3_roi,Holm first step (alpha/3),0.0725,0.6523514895315435
+test2_roi,Holm first step (alpha/3),0.075,0.23716441605945465
+test3_roi,Holm first step (alpha/3),0.075,0.6838755064968359
+test2_roi,Holm first step (alpha/3),0.0775,0.2519496256393522
+test3_roi,Holm first step (alpha/3),0.0775,0.7141163938463999
+test2_roi,Holm first step (alpha/3),0.08,0.2672074510142024
+test3_roi,Holm first step (alpha/3),0.08,0.7429083340188187
+test2_roi,Holm first step (alpha/3),0.0825,0.28291813476649863
+test3_roi,Holm first step (alpha/3),0.0825,0.7701147137212978
+test2_roi,Holm first step (alpha/3),0.085,0.29905929781330864
+test3_roi,Holm first step (alpha/3),0.085,0.7956296214141956
+test2_roi,Holm first step (alpha/3),0.08750000000000001,0.3156060153685296
+test3_roi,Holm first step (alpha/3),0.08750000000000001,0.8193783667666137
+test2_roi,Holm first step (alpha/3),0.09,0.3325309178270419
+test3_roi,Holm first step (alpha/3),0.09,0.8413170603615208
+test2_roi,Holm first step (alpha/3),0.0925,0.3498043160941935
+test3_roi,Holm first step (alpha/3),0.0925,0.8614313304316128
+test2_roi,Holm first step (alpha/3),0.095,0.36739435054367453
+test3_roi,Holm first step (alpha/3),0.095,0.879734285506715
+test2_roi,Holm first step (alpha/3),0.0975,0.38526716245112175
+test3_roi,Holm first step (alpha/3),0.0975,0.8962638561409917
+test2_roi,Holm first step (alpha/3),0.1,0.4033870864258037
+test3_roi,Holm first step (alpha/3),0.1,0.9110796645614676
+test2_roi,Holm first step (alpha/3),0.10250000000000001,0.42171686205453207
+test3_roi,Holm first step (alpha/3),0.10250000000000001,0.9242595779545976
+test2_roi,Holm first step (alpha/3),0.105,0.44021786268630614
+test3_roi,Holm first step (alpha/3),0.105,0.9358960995814699
+test2_roi,Holm first step (alpha/3),0.1075,0.45885033902859484
+test3_roi,Holm first step (alpha/3),0.1075,0.9460927428814948
+test2_roi,Holm first step (alpha/3),0.11,0.47757367500155
+test3_roi,Holm first step (alpha/3),0.11,0.9549605184744123
+test2_roi,Holm first step (alpha/3),0.1125,0.49634665310922166
+test3_roi,Holm first step (alpha/3),0.1125,0.9626146440443367
+test2_roi,Holm first step (alpha/3),0.115,0.5151277264406586
+test3_roi,Holm first step (alpha/3),0.115,0.9691715641514392
+test2_roi,Holm first step (alpha/3),0.11750000000000001,0.5338752943115397
+test3_roi,Holm first step (alpha/3),0.11750000000000001,0.9747463427213497
+test2_roi,Holm first step (alpha/3),0.12,0.5525479785006913
+test3_roi,Holm first step (alpha/3),0.12,0.9794504668400532
+test2_roi,Holm first step (alpha/3),0.1225,0.5711048970266382
+test3_roi,Holm first step (alpha/3),0.1225,0.9833900778494109
+test2_roi,Holm first step (alpha/3),0.125,0.5895059324473997
+test3_roi,Holm first step (alpha/3),0.125,0.9866646256355326
+test2_roi,Holm first step (alpha/3),0.1275,0.6077119917512851
+test3_roi,Holm first step (alpha/3),0.1275,0.9893659251605058
+test2_roi,Holm first step (alpha/3),0.13,0.6256852550358496
+test3_roi,Holm first step (alpha/3),0.13,0.9915775811258285
+test2_roi,Holm first step (alpha/3),0.1325,0.6433894103438148
+test3_roi,Holm first step (alpha/3),0.1325,0.9933747372985913
+test2_roi,Holm first step (alpha/3),0.135,0.6607898722353115
+test3_roi,Holm first step (alpha/3),0.135,0.9948241013500518
+test2_roi,Holm first step (alpha/3),0.1375,0.6778539819211397
+test3_roi,Holm first step (alpha/3),0.1375,0.9959841937189119
+test2_roi,Holm first step (alpha/3),0.14,0.6945511870570893
+test3_roi,Holm first step (alpha/3),0.14,0.9969057695415241
+test2_roi,Holm first step (alpha/3),0.14250000000000002,0.7108531995994698
+test3_roi,Holm first step (alpha/3),0.14250000000000002,0.9976323655248788
+test2_roi,Holm first step (alpha/3),0.145,0.7267341304411656
+test3_roi,Holm first step (alpha/3),0.145,0.9982009281794041
+test2_roi,Holm first step (alpha/3),0.1475,0.7421705998798034
+test3_roi,Holm first step (alpha/3),0.1475,0.9986424854948193
+test2_roi,Holm first step (alpha/3),0.15,0.7571418233088998
+test3_roi,Holm first step (alpha/3),0.15,0.9989828304008239
+test2_roi,Holm first step (alpha/3),0.1525,0.7716296718630793
+test3_roi,Holm first step (alpha/3),0.1525,0.9992431907476775
+test2_roi,Holm first step (alpha/3),0.155,0.7856187080836083
+test3_roi,Holm first step (alpha/3),0.155,0.9994408667017842
+test2_roi,Holm first step (alpha/3),0.1575,0.7990961969949342
+test3_roi,Holm first step (alpha/3),0.1575,0.9995898221048556
+test2_roi,Holm first step (alpha/3),0.16,0.8120520932912794
+test3_roi,Holm first step (alpha/3),0.16,0.99970122131028
+test2_roi,Holm first step (alpha/3),0.1625,0.8244790056198019
+test3_roi,Holm first step (alpha/3),0.1625,0.9997839071877591
+test2_roi,Holm first step (alpha/3),0.165,0.8363721392091025
+test3_roi,Holm first step (alpha/3),0.165,0.9998448193477005
+test2_roi,Holm first step (alpha/3),0.1675,0.8477292183253169
+test3_roi,Holm first step (alpha/3),0.1675,0.999889354205858
+test2_roi,Holm first step (alpha/3),0.17,0.8585503902397416
+test3_roi,Holm first step (alpha/3),0.17,0.9999216703517365
+test2_roi,Holm first step (alpha/3),0.17250000000000001,0.8688381125596907
+test3_roi,Holm first step (alpha/3),0.17250000000000001,0.999944943892407
+test2_roi,Holm first step (alpha/3),0.17500000000000002,0.8785970259066596
+test3_roi,Holm first step (alpha/3),0.17500000000000002,0.9999615791208621
+test2_roi,Holm first step (alpha/3),0.1775,0.8878338140221399
+test3_roi,Holm first step (alpha/3),0.1775,0.9999733801122002
+test2_roi,Holm first step (alpha/3),0.18,0.8965570534416631
+test3_roi,Holm first step (alpha/3),0.18,0.999981688784387
+test2_roi,Holm first step (alpha/3),0.1825,0.9047770549025662
+test3_roi,Holm first step (alpha/3),0.1825,0.9999874946658897
+test2_roi,Holm first step (alpha/3),0.185,0.9125056986419666
+test3_roi,Holm first step (alpha/3),0.185,0.9999915211697575
+test2_roi,Holm first step (alpha/3),0.1875,0.9197562657004514
+test3_roi,Holm first step (alpha/3),0.1875,0.9999942926480587
+test2_roi,Holm first step (alpha/3),0.19,0.9265432672765406
+test3_roi,Holm first step (alpha/3),0.19,0.999996185942908
+test2_roi,Holm first step (alpha/3),0.1925,0.9328822740799437
+test3_roi,Holm first step (alpha/3),0.1925,0.9999974695982488
+test2_roi,Holm first step (alpha/3),0.195,0.9387897475112846
+test3_roi,Holm first step (alpha/3),0.195,0.9999983333760093
+test2_roi,Holm first step (alpha/3),0.1975,0.9442828743557774
+test3_roi,Holm first step (alpha/3),0.1975,0.9999989102474132
+test2_roi,Holm first step (alpha/3),0.2,0.9493794065220109
+test3_roi,Holm first step (alpha/3),0.2,0.9999992926135385
+test2_roi,Holm first step (alpha/3),0.2025,0.9540975071882294
+test3_roi,Holm first step (alpha/3),0.2025,0.9999995441513133
+test2_roi,Holm first step (alpha/3),0.20500000000000002,0.9584556045410424
+test3_roi,Holm first step (alpha/3),0.20500000000000002,0.9999997083805311
+test2_roi,Holm first step (alpha/3),0.20750000000000002,0.9624722541089765
+test3_roi,Holm first step (alpha/3),0.20750000000000002,0.9999998147999879
+test2_roi,Holm first step (alpha/3),0.21,0.9661660105091716
+test3_roi,Holm first step (alpha/3),0.21,0.9999998832407845
+test2_roi,Holm first step (alpha/3),0.2125,0.9695553092430782
+test3_roi,Holm first step (alpha/3),0.2125,0.9999999269257981
+test2_roi,Holm first step (alpha/3),0.215,0.9726583589991997
+test3_roi,Holm first step (alpha/3),0.215,0.9999999545998849
+test2_roi,Holm first step (alpha/3),0.2175,0.9754930447504083
+test3_roi,Holm first step (alpha/3),0.2175,0.999999971999415
+test2_roi,Holm first step (alpha/3),0.22,0.9780768417724381
+test3_roi,Holm first step (alpha/3),0.22,0.9999999828567978
+test2_roi,Holm first step (alpha/3),0.2225,0.9804267405607764
+test3_roi,Holm first step (alpha/3),0.2225,0.9999999895809288
+test2_roi,Holm first step (alpha/3),0.225,0.9825591824868772
+test3_roi,Holm first step (alpha/3),0.225,0.9999999937139783
+test2_roi,Holm first step (alpha/3),0.2275,0.9844900059125884
+test3_roi,Holm first step (alpha/3),0.2275,0.9999999962353009
+test2_roi,Holm first step (alpha/3),0.23,0.9862344023747106
+test3_roi,Holm first step (alpha/3),0.23,0.999999997761846
+test2_roi,Holm first step (alpha/3),0.2325,0.9878068823601456
+test3_roi,Holm first step (alpha/3),0.2325,0.999999998679152
+test2_roi,Holm first step (alpha/3),0.23500000000000001,0.9892212501162382
+test3_roi,Holm first step (alpha/3),0.23500000000000001,0.9999999992262212
+test2_roi,Holm first step (alpha/3),0.23750000000000002,0.9904905868804804
+test3_roi,Holm first step (alpha/3),0.23750000000000002,0.9999999995500338
+test2_roi,Holm first step (alpha/3),0.24,0.9916272418682586
+test3_roi,Holm first step (alpha/3),0.24,0.9999999997402592
+test2_roi,Holm first step (alpha/3),0.2425,0.9926428303260736
+test3_roi,Holm first step (alpha/3),0.2425,0.9999999998511682
+test2_roi,Holm first step (alpha/3),0.245,0.9935482379397454
+test3_roi,Holm first step (alpha/3),0.245,0.9999999999153465
+test2_roi,Holm first step (alpha/3),0.2475,0.9943536308814664
+test3_roi,Holm first step (alpha/3),0.2475,0.9999999999522046
+test2_roi,Holm first step (alpha/3),0.25,0.9950684707849978
+test3_roi,Holm first step (alpha/3),0.25,0.9999999999732134
+test2_roi,Holm first step (alpha/3),0.2525,0.9957015339535537
+test3_roi,Holm first step (alpha/3),0.2525,0.9999999999850983
+test2_roi,Holm first step (alpha/3),0.255,0.9962609341286528
+test3_roi,Holm first step (alpha/3),0.255,0.999999999991771
+test2_roi,Holm first step (alpha/3),0.2575,0.9967541481791238
+test3_roi,Holm first step (alpha/3),0.2575,0.9999999999954894
+test2_roi,Holm first step (alpha/3),0.26,0.997188044106194
+test3_roi,Holm first step (alpha/3),0.26,0.9999999999975457
+test2_roi,Holm first step (alpha/3),0.2625,0.9975689108018979
+test3_roi,Holm first step (alpha/3),0.2625,0.9999999999986745
+test2_roi,Holm first step (alpha/3),0.265,0.9979024890427001
+test3_roi,Holm first step (alpha/3),0.265,0.9999999999992895
+test2_roi,Holm first step (alpha/3),0.2675,0.9981940032470861
+test3_roi,Holm first step (alpha/3),0.2675,0.9999999999996219
+test2_roi,Holm first step (alpha/3),0.27,0.9984481935739083
+test3_roi,Holm first step (alpha/3),0.27,0.9999999999998003
+test2_roi,Holm first step (alpha/3),0.2725,0.9986693479865296
+test3_roi,Holm first step (alpha/3),0.2725,0.9999999999998953
+test2_roi,Holm first step (alpha/3),0.275,0.9988613339554637
+test3_roi,Holm first step (alpha/3),0.275,0.9999999999999455
+test2_roi,Holm first step (alpha/3),0.2775,0.9990276295185586
+test3_roi,Holm first step (alpha/3),0.2775,0.9999999999999718
+test2_roi,Holm first step (alpha/3),0.28,0.9991713534622048
+test3_roi,Holm first step (alpha/3),0.28,0.9999999999999856
+test2_roi,Holm first step (alpha/3),0.28250000000000003,0.999295294429084
+test3_roi,Holm first step (alpha/3),0.28250000000000003,0.9999999999999927
+test2_roi,Holm first step (alpha/3),0.28500000000000003,0.9994019387972484
+test3_roi,Holm first step (alpha/3),0.28500000000000003,0.9999999999999963
+test2_roi,Holm first step (alpha/3),0.28750000000000003,0.999493497211527
+test3_roi,Holm first step (alpha/3),0.28750000000000003,0.9999999999999981
+test2_roi,Holm first step (alpha/3),0.29,0.9995719296812503
+test3_roi,Holm first step (alpha/3),0.29,0.9999999999999991
+test2_roi,Holm first step (alpha/3),0.2925,0.9996389691879295
+test3_roi,Holm first step (alpha/3),0.2925,0.9999999999999996
+test2_roi,Holm first step (alpha/3),0.295,0.9996961437728378
+test3_roi,Holm first step (alpha/3),0.295,0.9999999999999998
+test2_roi,Holm first step (alpha/3),0.2975,0.9997447970974279
+test3_roi,Holm first step (alpha/3),0.2975,0.9999999999999999
+test2_roi,Holm first step (alpha/3),0.3,0.9997861074893014
+test3_roi,Holm first step (alpha/3),0.3,1.0
+test1_b,alpha = 0.05,0.0,0.050000000000000044
+test1_b,alpha = 0.05,0.005,0.05409459284173269
+test1_b,alpha = 0.05,0.01,0.05845015617677787
+test1_b,alpha = 0.05,0.015,0.06307647291116153
+test1_b,alpha = 0.05,0.02,0.06798310857858238
+test1_b,alpha = 0.05,0.025,0.07317935429252616
+test1_b,alpha = 0.05,0.03,0.07867416791444454
+test1_b,alpha = 0.05,0.035,0.08447611377888276
+test1_b,alpha = 0.05,0.04,0.09059330134971089
+test1_b,alpha = 0.05,0.045,0.09703332321283853
+test1_b,alpha = 0.05,0.05,0.10380319283947714
+test1_b,alpha = 0.05,0.055,0.11090928257967142
+test1_b,alpha = 0.05,0.06,0.11835726236796557
+test1_b,alpha = 0.05,0.065,0.12615203964126648
+test1_b,alpha = 0.05,0.07,0.13429770098276766
+test1_b,alpha = 0.05,0.075,0.14279745601484134
+test1_b,alpha = 0.05,0.08,0.15165358406774287
+test1_b,alpha = 0.05,0.085,0.16086738414951424
+test1_b,alpha = 0.05,0.09,0.17043912873540779
+test1_b,alpha = 0.05,0.095,0.180368021882306
+test1_b,alpha = 0.05,0.1,0.19065216215491132
+test1_b,alpha = 0.05,0.105,0.20128851082590415
+test1_b,alpha = 0.05,0.11,0.21227286578188997
+test1_b,alpha = 0.05,0.115,0.22359984153092333
+test1_b,alpha = 0.05,0.12,0.23526285566594024
+test1_b,alpha = 0.05,0.125,0.24725412209186337
+test1_b,alpha = 0.05,0.13,0.259564651272859
+test1_b,alpha = 0.05,0.135,0.2721842577006879
+test1_b,alpha = 0.05,0.14,0.2851015747258442
+test1_b,alpha = 0.05,0.145,0.298304076830822
+test1_b,alpha = 0.05,0.15,0.31177810936005657
+test1_b,alpha = 0.05,0.155,0.3255089256545566
+test1_b,alpha = 0.05,0.16,0.33948073147175295
+test1_b,alpha = 0.05,0.165,0.35367673650339576
+test1_b,alpha = 0.05,0.17,0.3680792127372581
+test1_b,alpha = 0.05,0.17500000000000002,0.38266955934275904
+test1_b,alpha = 0.05,0.18,0.39742837369720063
+test1_b,alpha = 0.05,0.185,0.41233552810892216
+test1_b,alpha = 0.05,0.19,0.42737025173706933
+test1_b,alpha = 0.05,0.195,0.44251121715558
+test1_b,alpha = 0.05,0.2,0.45773663096206846
+test1_b,alpha = 0.05,0.20500000000000002,0.473024327791162
+test1_b,alpha = 0.05,0.21,0.48835186705703965
+test1_b,alpha = 0.05,0.215,0.5036966317219025
+test1_b,alpha = 0.05,0.22,0.5190359283662357
+test1_b,alpha = 0.05,0.225,0.5343470878232859
+test1_b,alpha = 0.05,0.23,0.5496075656343427
+test1_b,alpha = 0.05,0.23500000000000001,0.5647950415832674
+test1_b,alpha = 0.05,0.24,0.5798875175782257
+test1_b,alpha = 0.05,0.245,0.5948634131656231
+test1_b,alpha = 0.05,0.25,0.6097016579856039
+test1_b,alpha = 0.05,0.255,0.6243817805098066
+test1_b,alpha = 0.05,0.26,0.6388839924399865
+test1_b,alpha = 0.05,0.265,0.6531892681901059
+test1_b,alpha = 0.05,0.27,0.6672794189239839
+test1_b,alpha = 0.05,0.275,0.6811371606749541
+test1_b,alpha = 0.05,0.28,0.6947461761325037
+test1_b,alpha = 0.05,0.28500000000000003,0.7080911697428094
+test1_b,alpha = 0.05,0.29,0.7211579158346799
+test1_b,alpha = 0.05,0.295,0.733933299548852
+test1_b,alpha = 0.05,0.3,0.7464053504160505
+test1_b,alpha = 0.05,0.305,0.7585632684969333
+test1_b,alpha = 0.05,0.31,0.7703974430641534
+test1_b,alpha = 0.05,0.315,0.7818994638725607
+test1_b,alpha = 0.05,0.32,0.7930621251272737
+test1_b,alpha = 0.05,0.325,0.803879422320282
+test1_b,alpha = 0.05,0.33,0.8143465421637761
+test1_b,alpha = 0.05,0.335,0.8244598459019541
+test1_b,alpha = 0.05,0.34,0.8342168463321161
+test1_b,alpha = 0.05,0.34500000000000003,0.8436161789100123
+test1_b,alpha = 0.05,0.35000000000000003,0.8526575673532827
+test1_b,alpha = 0.05,0.355,0.8613417841901609
+test1_b,alpha = 0.05,0.36,0.8696706067282143
+test1_b,alpha = 0.05,0.365,0.8776467689396319
+test1_b,alpha = 0.05,0.37,0.885273909775459
+test1_b,alpha = 0.05,0.375,0.8925565184312105
+test1_b,alpha = 0.05,0.38,0.8994998770906464
+test1_b,alpha = 0.05,0.385,0.9061100016733052
+test1_b,alpha = 0.05,0.39,0.9123935811049739
+test1_b,alpha = 0.05,0.395,0.918357915618871
+test1_b,alpha = 0.05,0.4,0.9240108545793693
+test1_b,alpha = 0.05,0.405,0.9293607342999148
+test1_b,alpha = 0.05,0.41000000000000003,0.934416316302919
+test1_b,alpha = 0.05,0.41500000000000004,0.9391867264422097
+test1_b,alpha = 0.05,0.42,0.9436813952786718
+test1_b,alpha = 0.05,0.425,0.9479100000674221
+test1_b,alpha = 0.05,0.43,0.9518824086807977
+test1_b,alpha = 0.05,0.435,0.9556086257560408
+test1_b,alpha = 0.05,0.44,0.9590987413203524
+test1_b,alpha = 0.05,0.445,0.9623628821093986
+test1_b,alpha = 0.05,0.45,0.9654111657588463
+test1_b,alpha = 0.05,0.455,0.9682536580124878
+test1_b,alpha = 0.05,0.46,0.970900333055357
+test1_b,alpha = 0.05,0.465,0.9733610370463117
+test1_b,alpha = 0.05,0.47000000000000003,0.975645454892134
+test1_b,alpha = 0.05,0.47500000000000003,0.9777630802745818
+test1_b,alpha = 0.05,0.48,0.9797231889132116
+test1_b,alpha = 0.05,0.485,0.9815348150203816
+test1_b,alpha = 0.05,0.49,0.9832067308807768
+test1_b,alpha = 0.05,0.495,0.9847474294661775
+test1_b,alpha = 0.05,0.5,0.9861651099770771
+test1_b,alpha = 0.05,0.505,0.9874676661861794
+test1_b,alpha = 0.05,0.51,0.988662677444764
+test1_b,alpha = 0.05,0.515,0.9897574022013476
+test1_b,alpha = 0.05,0.52,0.9907587738729376
+test1_b,alpha = 0.05,0.525,0.9916733989023764
+test1_b,alpha = 0.05,0.53,0.9925075568306769
+test1_b,alpha = 0.05,0.535,0.9932672022107525
+test1_b,alpha = 0.05,0.54,0.9939579681883614
+test1_b,alpha = 0.05,0.545,0.9945851715772837
+test1_b,alpha = 0.05,0.55,0.9951538192585482
+test1_b,alpha = 0.05,0.555,0.9956686157377472
+test1_b,alpha = 0.05,0.56,0.9961339716999555
+test1_b,alpha = 0.05,0.5650000000000001,0.9965540134083194
+test1_b,alpha = 0.05,0.5700000000000001,0.9969325927998295
+test1_b,alpha = 0.05,0.5750000000000001,0.9972732981399716
+test1_b,alpha = 0.05,0.58,0.9975794651067014
+test1_b,alpha = 0.05,0.585,0.9978541881833521
+test1_b,alpha = 0.05,0.59,0.9981003322495209
+test1_b,alpha = 0.05,0.595,0.9983205442685567
+test1_b,alpha = 0.05,0.6,0.9985172649798654
+test2_clv,alpha = 0.05,0.0,0.050000000000000044
+test3_clv,alpha = 0.05,0.0,0.050000000000000044
+test2_clv,alpha = 0.05,0.00025,0.05546041998587409
+test3_clv,alpha = 0.05,0.00025,0.0632114269707428
+test2_clv,alpha = 0.05,0.0005,0.06138117686891214
+test3_clv,alpha = 0.05,0.0005,0.07899426787586245
+test2_clv,alpha = 0.05,0.00075,0.0677845457296788
+test3_clv,alpha = 0.05,0.00075,0.09759515707865524
+test2_clv,alpha = 0.05,0.001,0.07469203026260104
+test3_clv,alpha = 0.05,0.001,0.11922210882660256
+test2_clv,alpha = 0.05,0.00125,0.08212412835008076
+test3_clv,alpha = 0.05,0.00125,0.1440288660508845
+test2_clv,alpha = 0.05,0.0015,0.09010008995407748
+test3_clv,alpha = 0.05,0.0015,0.17209985817553491
+test2_clv,alpha = 0.05,0.00175,0.09863766996466761
+test3_clv,alpha = 0.05,0.00175,0.2034369442401991
+test2_clv,alpha = 0.05,0.002,0.10775287892600255
+test3_clv,alpha = 0.05,0.002,0.23794913604269297
+test2_clv,alpha = 0.05,0.0022500000000000003,0.11745973480745042
+test3_clv,alpha = 0.05,0.0022500000000000003,0.2754463979549338
+test2_clv,alpha = 0.05,0.0025,0.1277700191937728
+test3_clv,alpha = 0.05,0.0025,0.31563840147858857
+test2_clv,alpha = 0.05,0.00275,0.13869304142569466
+test3_clv,alpha = 0.05,0.00275,0.3581387841648809
+test2_clv,alpha = 0.05,0.003,0.15023541432453275
+test3_clv,alpha = 0.05,0.003,0.40247504986909166
+test2_clv,alpha = 0.05,0.0032500000000000003,0.16240084517591802
+test3_clv,alpha = 0.05,0.0032500000000000003,0.44810378898581515
+test2_clv,alpha = 0.05,0.0035,0.175189945623413
+test3_clv,alpha = 0.05,0.0035,0.49443044054102325
+test2_clv,alpha = 0.05,0.00375,0.18860006402962143
+test3_clv,alpha = 0.05,0.00375,0.5408324128550216
+test2_clv,alpha = 0.05,0.004,0.20262514369826168
+test3_clv,alpha = 0.05,0.004,0.5866840721660045
+test2_clv,alpha = 0.05,0.00425,0.21725561011528638
+test3_clv,alpha = 0.05,0.00425,0.6313819351090864
+test2_clv,alpha = 0.05,0.0045000000000000005,0.23247829006178183
+test3_clv,alpha = 0.05,0.0045000000000000005,0.6743683819062752
+test2_clv,alpha = 0.05,0.00475,0.24827636507911155
+test3_clv,alpha = 0.05,0.00475,0.7151523448149174
+test2_clv,alpha = 0.05,0.005,0.26462936133234255
+test3_clv,alpha = 0.05,0.005,0.7533257044009126
+test2_clv,alpha = 0.05,0.00525,0.2815131774278468
+test3_clv,alpha = 0.05,0.00525,0.7885745118409779
+test2_clv,alpha = 0.05,0.0055,0.29890015120313695
+test3_clv,alpha = 0.05,0.0055,0.8206846043871934
+test2_clv,alpha = 0.05,0.00575,0.3167591659309307
+test3_clv,alpha = 0.05,0.00575,0.8495416435948433
+test2_clv,alpha = 0.05,0.006,0.3350557957758481
+test3_clv,alpha = 0.05,0.006,0.8751260334387081
+test2_clv,alpha = 0.05,0.00625,0.3537524897227583
+test3_clv,alpha = 0.05,0.00625,0.897503526943459
+test2_clv,alpha = 0.05,0.006500000000000001,0.3728087925730267
+test3_clv,alpha = 0.05,0.006500000000000001,0.9168125764222477
+test2_clv,alpha = 0.05,0.00675,0.39218160099169136
+test3_clv,alpha = 0.05,0.00675,0.9332496095224609
+test2_clv,alpha = 0.05,0.007,0.41182545199787285
+test3_clv,alpha = 0.05,0.007,0.9470534216939166
+test2_clv,alpha = 0.05,0.00725,0.4316928407352818
+test3_clv,alpha = 0.05,0.00725,0.9584897793359154
+test2_clv,alpha = 0.05,0.0075,0.4517345638517323
+test3_clv,alpha = 0.05,0.0075,0.9678371505300714
+test2_clv,alpha = 0.05,0.00775,0.4719000843674025
+test3_clv,alpha = 0.05,0.00775,0.9753742513118285
+test2_clv,alpha = 0.05,0.008,0.49213791353133574
+test3_clv,alpha = 0.05,0.008,0.9813698454415767
+test2_clv,alpha = 0.05,0.00825,0.5123960048629804
+test3_clv,alpha = 0.05,0.00825,0.986074992449266
+test2_clv,alpha = 0.05,0.0085,0.5326221553573598
+test3_clv,alpha = 0.05,0.0085,0.9897177245623926
+test2_clv,alpha = 0.05,0.00875,0.5527644087037508
+test3_clv,alpha = 0.05,0.00875,0.9924999629295032
+test2_clv,alpha = 0.05,0.009000000000000001,0.5727714553315298
+test3_clv,alpha = 0.05,0.009000000000000001,0.9945963646011299
+test2_clv,alpha = 0.05,0.00925,0.5925930241539126
+test3_clv,alpha = 0.05,0.00925,0.9961547243350636
+test2_clv,alpha = 0.05,0.0095,0.6121802610294009
+test3_clv,alpha = 0.05,0.0095,0.9972975342371753
+test2_clv,alpha = 0.05,0.00975,0.6314860891983674
+test3_clv,alpha = 0.05,0.00975,0.9981243206380581
+test2_clv,alpha = 0.05,0.01,0.6504655472729362
+test3_clv,alpha = 0.05,0.01,0.9987144207606609
+test2_clv,alpha = 0.05,0.01025,0.6690761007548017
+test3_clv,alpha = 0.05,0.01025,0.9991299208603774
+test2_clv,alpha = 0.05,0.0105,0.6872779235188728
+test3_clv,alpha = 0.05,0.0105,0.9994185429747903
+test2_clv,alpha = 0.05,0.010750000000000001,0.7050341462202441
+test3_clv,alpha = 0.05,0.010750000000000001,0.999616331511037
+test2_clv,alpha = 0.05,0.011,0.7223110691464141
+test3_clv,alpha = 0.05,0.011,0.9997500482160646
+test2_clv,alpha = 0.05,0.01125,0.7390783376335531
+test3_clv,alpha = 0.05,0.01125,0.9998392314569461
+test2_clv,alpha = 0.05,0.0115,0.7553090787821148
+test3_clv,alpha = 0.05,0.0115,0.9998979119649235
+test2_clv,alpha = 0.05,0.01175,0.7709799988302027
+test3_clv,alpha = 0.05,0.01175,0.9999360025379133
+test2_clv,alpha = 0.05,0.012,0.7860714411600114
+test3_clv,alpha = 0.05,0.012,0.999960394917486
+test2_clv,alpha = 0.05,0.01225,0.8005674055110816
+test3_clv,alpha = 0.05,0.01225,0.9999758049605417
+test2_clv,alpha = 0.05,0.0125,0.8144555295424991
+test3_clv,alpha = 0.05,0.0125,0.9999854092789474
+test2_clv,alpha = 0.05,0.012750000000000001,0.8277270344141034
+test3_clv,alpha = 0.05,0.012750000000000001,0.9999913145829173
+test2_clv,alpha = 0.05,0.013000000000000001,0.8403766365350871
+test3_clv,alpha = 0.05,0.013000000000000001,0.999994896627374
+test2_clv,alpha = 0.05,0.01325,0.8524024280493784
+test3_clv,alpha = 0.05,0.01325,0.9999970401727802
+test2_clv,alpha = 0.05,0.0135,0.8638057289848424
+test3_clv,alpha = 0.05,0.0135,0.9999983056298041
+test2_clv,alpha = 0.05,0.01375,0.8745909142832275
+test3_clv,alpha = 0.05,0.01375,0.999999042642733
+test2_clv,alpha = 0.05,0.014,0.884765219147273
+test3_clv,alpha = 0.05,0.014,0.9999994661060548
+test2_clv,alpha = 0.05,0.01425,0.8943385262895547
+test3_clv,alpha = 0.05,0.01425,0.9999997061382387
+test2_clv,alpha = 0.05,0.0145,0.9033231387451872
+test3_clv,alpha = 0.05,0.0145,0.9999998403640789
+test2_clv,alpha = 0.05,0.014750000000000001,0.9117335419197128
+test3_clv,alpha = 0.05,0.014750000000000001,0.9999999144124924
+test2_clv,alpha = 0.05,0.015,0.9195861584880449
+test3_clv,alpha = 0.05,0.015,0.9999999547127992
+test2_clv,alpha = 0.05,0.01525,0.926899099645137
+test3_clv,alpha = 0.05,0.01525,0.9999999763506395
+test2_clv,alpha = 0.05,0.0155,0.9336919160400722
+test3_clv,alpha = 0.05,0.0155,0.999999987811901
+test2_clv,alpha = 0.05,0.01575,0.9399853515093018
+test3_clv,alpha = 0.05,0.01575,0.9999999938010331
+test2_clv,alpha = 0.05,0.016,0.9458011024692073
+test3_clv,alpha = 0.05,0.016,0.9999999968885426
+test2_clv,alpha = 0.05,0.01625,0.951161585540814
+test3_clv,alpha = 0.05,0.01625,0.9999999984587812
+test2_clv,alpha = 0.05,0.0165,0.9560897156682816
+test3_clv,alpha = 0.05,0.0165,0.9999999992466174
+test2_clv,alpha = 0.05,0.01675,0.9606086966656624
+test3_clv,alpha = 0.05,0.01675,0.9999999996365766
+test2_clv,alpha = 0.05,0.017,0.9647418257910112
+test3_clv,alpha = 0.05,0.017,0.9999999998269977
+test2_clv,alpha = 0.05,0.01725,0.968512313610536
+test3_clv,alpha = 0.05,0.01725,0.9999999999187305
+test2_clv,alpha = 0.05,0.0175,0.9719431200847857
+test3_clv,alpha = 0.05,0.0175,0.9999999999623265
+test2_clv,alpha = 0.05,0.017750000000000002,0.975056807489939
+test3_clv,alpha = 0.05,0.017750000000000002,0.9999999999827665
+test2_clv,alpha = 0.05,0.018000000000000002,0.9778754104853461
+test3_clv,alpha = 0.05,0.018000000000000002,0.9999999999922208
+test2_clv,alpha = 0.05,0.01825,0.9804203233580184
+test3_clv,alpha = 0.05,0.01825,0.9999999999965349
+test2_clv,alpha = 0.05,0.0185,0.9827122042193441
+test3_clv,alpha = 0.05,0.0185,0.9999999999984769
+test2_clv,alpha = 0.05,0.01875,0.9847708957016061
+test3_clv,alpha = 0.05,0.01875,0.9999999999993394
+test2_clv,alpha = 0.05,0.019,0.9866153615037436
+test3_clv,alpha = 0.05,0.019,0.9999999999997172
+test2_clv,alpha = 0.05,0.01925,0.9882636379682193
+test3_clv,alpha = 0.05,0.01925,0.9999999999998807
+test2_clv,alpha = 0.05,0.0195,0.9897327997340779
+test3_clv,alpha = 0.05,0.0195,0.9999999999999503
+test2_clv,alpha = 0.05,0.01975,0.9910389384048455
+test3_clv,alpha = 0.05,0.01975,0.9999999999999796
+test2_clv,alpha = 0.05,0.02,0.992197153092733
+test3_clv,alpha = 0.05,0.02,0.9999999999999917
+test2_clv,alpha = 0.05,0.02025,0.9932215516510808
+test3_clv,alpha = 0.05,0.02025,0.9999999999999967
+test2_clv,alpha = 0.05,0.0205,0.9941252613830621
+test3_clv,alpha = 0.05,0.0205,0.9999999999999987
+test2_clv,alpha = 0.05,0.02075,0.9949204480139849
+test3_clv,alpha = 0.05,0.02075,0.9999999999999994
+test2_clv,alpha = 0.05,0.021,0.9956183417344792
+test3_clv,alpha = 0.05,0.021,0.9999999999999998
+test2_clv,alpha = 0.05,0.02125,0.9962292691596615
+test3_clv,alpha = 0.05,0.02125,0.9999999999999999
+test2_clv,alpha = 0.05,0.021500000000000002,0.9967626901022086
+test3_clv,alpha = 0.05,0.021500000000000002,1.0
+test2_clv,alpha = 0.05,0.021750000000000002,0.9972272381223065
+test3_clv,alpha = 0.05,0.021750000000000002,1.0
+test2_clv,alpha = 0.05,0.022,0.9976307638919555
+test3_clv,alpha = 0.05,0.022,1.0
+test2_clv,alpha = 0.05,0.02225,0.9979803804924621
+test3_clv,alpha = 0.05,0.02225,1.0
+test2_clv,alpha = 0.05,0.0225,0.9982825098497289
+test3_clv,alpha = 0.05,0.0225,1.0
+test2_clv,alpha = 0.05,0.02275,0.998542929599931
+test3_clv,alpha = 0.05,0.02275,1.0
+test2_clv,alpha = 0.05,0.023,0.9987668197663737
+test3_clv,alpha = 0.05,0.023,1.0
+test2_clv,alpha = 0.05,0.02325,0.9989588087150464
+test3_clv,alpha = 0.05,0.02325,1.0
+test2_clv,alpha = 0.05,0.0235,0.999123017940143
+test3_clv,alpha = 0.05,0.0235,1.0
+test2_clv,alpha = 0.05,0.02375,0.9992631053104566
+test3_clv,alpha = 0.05,0.02375,1.0
+test2_clv,alpha = 0.05,0.024,0.999382306482085
+test3_clv,alpha = 0.05,0.024,1.0
+test2_clv,alpha = 0.05,0.02425,0.9994834742516593
+test3_clv,alpha = 0.05,0.02425,1.0
+test2_clv,alpha = 0.05,0.0245,0.9995691156868108
+test3_clv,alpha = 0.05,0.0245,1.0
+test2_clv,alpha = 0.05,0.02475,0.9996414269265841
+test3_clv,alpha = 0.05,0.02475,1.0
+test2_clv,alpha = 0.05,0.025,0.9997023255938743
+test3_clv,alpha = 0.05,0.025,1.0
+test2_clv,alpha = 0.05,0.02525,0.999753480804787
+test3_clv,alpha = 0.05,0.02525,1.0
+test2_clv,alpha = 0.05,0.025500000000000002,0.9997963407962804
+test3_clv,alpha = 0.05,0.025500000000000002,1.0
+test2_clv,alpha = 0.05,0.025750000000000002,0.9998321582238503
+test3_clv,alpha = 0.05,0.025750000000000002,1.0
+test2_clv,alpha = 0.05,0.026000000000000002,0.9998620132057389
+test3_clv,alpha = 0.05,0.026000000000000002,1.0
+test2_clv,alpha = 0.05,0.02625,0.9998868342096305
+test3_clv,alpha = 0.05,0.02625,1.0
+test2_clv,alpha = 0.05,0.0265,0.9999074168925243
+test3_clv,alpha = 0.05,0.0265,1.0
+test2_clv,alpha = 0.05,0.02675,0.9999244410149398
+test3_clv,alpha = 0.05,0.02675,1.0
+test2_clv,alpha = 0.05,0.027,0.999938485557345
+test3_clv,alpha = 0.05,0.027,1.0
+test2_clv,alpha = 0.05,0.02725,0.9999500421701751
+test3_clv,alpha = 0.05,0.02725,1.0
+test2_clv,alpha = 0.05,0.0275,0.9999595270895517
+test3_clv,alpha = 0.05,0.0275,1.0
+test2_clv,alpha = 0.05,0.02775,0.9999672916492494
+test3_clv,alpha = 0.05,0.02775,1.0
+test2_clv,alpha = 0.05,0.028,0.9999736315160404
+test3_clv,alpha = 0.05,0.028,1.0
+test2_clv,alpha = 0.05,0.02825,0.9999787947706588
+test3_clv,alpha = 0.05,0.02825,1.0
+test2_clv,alpha = 0.05,0.0285,0.9999829889506229
+test3_clv,alpha = 0.05,0.0285,1.0
+test2_clv,alpha = 0.05,0.02875,0.9999863871643517
+test3_clv,alpha = 0.05,0.02875,1.0
+test2_clv,alpha = 0.05,0.029,0.9999891333786799
+test3_clv,alpha = 0.05,0.029,1.0
+test2_clv,alpha = 0.05,0.02925,0.9999913469742503
+test3_clv,alpha = 0.05,0.02925,1.0
+test2_clv,alpha = 0.05,0.029500000000000002,0.9999931266555422
+test3_clv,alpha = 0.05,0.029500000000000002,1.0
+test2_clv,alpha = 0.05,0.029750000000000002,0.9999945537946359
+test3_clv,alpha = 0.05,0.029750000000000002,1.0
+test2_clv,alpha = 0.05,0.03,0.9999956952803496
+test3_clv,alpha = 0.05,0.03,1.0
+test2_roi,alpha = 0.05,0.0,0.050000000000000044
+test3_roi,alpha = 0.05,0.0,0.050000000000000044
+test2_roi,alpha = 0.05,0.0025,0.055047394268867365
+test3_roi,alpha = 0.05,0.0025,0.05962057587284666
+test2_roi,alpha = 0.05,0.005,0.06048909320374899
+test3_roi,alpha = 0.05,0.005,0.07063478314423695
+test2_roi,alpha = 0.05,0.0075,0.06634290940294477
+test3_roi,alpha = 0.05,0.0075,0.08314972517878977
+test2_roi,alpha = 0.05,0.01,0.07262611028814489
+test3_roi,alpha = 0.05,0.01,0.09726300204812122
+test2_roi,alpha = 0.05,0.0125,0.07935525858604126
+test3_roi,alpha = 0.05,0.0125,0.11305911760907661
+test2_roi,alpha = 0.05,0.015,0.08654604758200163
+test3_roi,alpha = 0.05,0.015,0.13060584646349505
+test2_roi,alpha = 0.05,0.0175,0.09421313265610909
+test3_roi,alpha = 0.05,0.0175,0.14995070018157364
+test2_roi,alpha = 0.05,0.02,0.10236996076999638
+test3_roi,alpha = 0.05,0.02,0.1711176440077226
+test2_roi,alpha = 0.05,0.0225,0.11102859971534196
+test3_roi,alpha = 0.05,0.0225,0.19410422010368028
+test2_roi,alpha = 0.05,0.025,0.12019956905797002
+test3_roi,alpha = 0.05,0.025,0.2188792301423882
+test2_roi,alpha = 0.05,0.0275,0.12989167481168318
+test3_roi,alpha = 0.05,0.0275,0.24538111812760766
+test2_roi,alpha = 0.05,0.03,0.14011184994995507
+test3_roi,alpha = 0.05,0.03,0.27351717360943917
+test2_roi,alpha = 0.05,0.0325,0.1508650029084842
+test3_roi,alpha = 0.05,0.0325,0.30316364653368555
+test2_roi,alpha = 0.05,0.035,0.16215387624480515
+test3_roi,alpha = 0.05,0.035,0.33416682896038075
+test2_roi,alpha = 0.05,0.0375,0.17397891760063827
+test3_roi,alpha = 0.05,0.0375,0.36634511754718513
+test2_roi,alpha = 0.05,0.04,0.18633816505697826
+test3_roi,alpha = 0.05,0.04,0.39949202623298957
+test2_roi,alpha = 0.05,0.0425,0.19922714888024168
+test3_roi,alpha = 0.05,0.0425,0.43338007353461483
+test2_roi,alpha = 0.05,0.045,0.2126388115299968
+test3_roi,alpha = 0.05,0.045,0.4677654260087212
+test2_roi,alpha = 0.05,0.0475,0.22656344763547331
+test3_roi,alpha = 0.05,0.0475,0.5023931414209194
+test2_roi,alpha = 0.05,0.05,0.24098866545055742
+test3_roi,alpha = 0.05,0.05,0.5370028244535606
+test2_roi,alpha = 0.05,0.0525,0.2558993710674077
+test3_roi,alpha = 0.05,0.0525,0.5713344863894158
+test2_roi,alpha = 0.05,0.055,0.2712777764100336
+test3_roi,alpha = 0.05,0.055,0.6051343895533581
+test2_roi,alpha = 0.05,0.0575,0.28710343174469843
+test3_roi,alpha = 0.05,0.0575,0.6381606580920782
+test2_roi,alpha = 0.05,0.06,0.30335328313804133
+test3_roi,alpha = 0.05,0.06,0.6701884488692132
+test2_roi,alpha = 0.05,0.0625,0.3200017549711407
+test3_roi,alpha = 0.05,0.0625,0.7010144990334652
+test2_roi,alpha = 0.05,0.065,0.3370208572836227
+test3_roi,alpha = 0.05,0.065,0.7304608986673822
+test2_roi,alpha = 0.05,0.0675,0.3543803173820259
+test3_roi,alpha = 0.05,0.0675,0.7583779757576458
+test2_roi,alpha = 0.05,0.07,0.37204773480689163
+test3_roi,alpha = 0.05,0.07,0.7846462240499466
+test2_roi,alpha = 0.05,0.0725,0.3899887584195467
+test3_roi,alpha = 0.05,0.0725,0.8091772494567585
+test2_roi,alpha = 0.05,0.075,0.4081672840483782
+test3_roi,alpha = 0.05,0.075,0.8319137548620207
+test2_roi,alpha = 0.05,0.0775,0.4265456708315495
+test3_roi,alpha = 0.05,0.0775,0.8528286238916734
+test2_roi,alpha = 0.05,0.08,0.44508497411430537
+test3_roi,alpha = 0.05,0.08,0.871923199336227
+test2_roi,alpha = 0.05,0.0825,0.46374519250958224
+test3_roi,alpha = 0.05,0.0825,0.8892248797627927
+test2_roi,alpha = 0.05,0.085,0.4824855265154302
+test3_roi,alpha = 0.05,0.085,0.9047841773663798
+test2_roi,alpha = 0.05,0.08750000000000001,0.5012646459059431
+test3_roi,alpha = 0.05,0.08750000000000001,0.9186713908305084
+test2_roi,alpha = 0.05,0.09,0.5200409629774707
+test3_roi,alpha = 0.05,0.09,0.9309730490448068
+test2_roi,alpha = 0.05,0.0925,0.538772908641517
+test3_roi,alpha = 0.05,0.0925,0.941788275651724
+test2_roi,alpha = 0.05,0.095,0.5574192083116969
+test3_roi,alpha = 0.05,0.095,0.9512252116958593
+test2_roi,alpha = 0.05,0.0975,0.5759391545353114
+test3_roi,alpha = 0.05,0.0975,0.9593976155745071
+test2_roi,alpha = 0.05,0.1,0.5942928733704439
+test3_roi,alpha = 0.05,0.1,0.9664217376645438
+test2_roi,alpha = 0.05,0.10250000000000001,0.6124415816059723
+test3_roi,alpha = 0.05,0.10250000000000001,0.9724135431028011
+test2_roi,alpha = 0.05,0.105,0.6303478320626291
+test3_roi,alpha = 0.05,0.105,0.9774863318222414
+test2_roi,alpha = 0.05,0.1075,0.6479757443954416
+test3_roi,alpha = 0.05,0.1075,0.9817487815144033
+test2_roi,alpha = 0.05,0.11,0.6652912190379587
+test3_roi,alpha = 0.05,0.11,0.9853034178668225
+test2_roi,alpha = 0.05,0.1125,0.6822621321823564
+test3_roi,alpha = 0.05,0.1125,0.9882454980814518
+test2_roi,alpha = 0.05,0.115,0.6988585099718665
+test3_roi,alpha = 0.05,0.115,0.9906622788711492
+test2_roi,alpha = 0.05,0.11750000000000001,0.7150526803876385
+test3_roi,alpha = 0.05,0.11750000000000001,0.9926326291061901
+test2_roi,alpha = 0.05,0.12,0.7308194016353202
+test3_roi,alpha = 0.05,0.12,0.9942269400183583
+test2_roi,alpha = 0.05,0.1225,0.7461359661713413
+test3_roi,alpha = 0.05,0.1225,0.9955072821168134
+test2_roi,alpha = 0.05,0.125,0.7609822798490016
+test3_roi,alpha = 0.05,0.125,0.9965277573071422
+test2_roi,alpha = 0.05,0.1275,0.7753409160039217
+test3_roi,alpha = 0.05,0.1275,0.9973349966002975
+test2_roi,alpha = 0.05,0.13,0.7891971446313079
+test3_roi,alpha = 0.05,0.13,0.9979687576634308
+test2_roi,alpha = 0.05,0.1325,0.8025389371282117
+test3_roi,alpha = 0.05,0.1325,0.9984625817063628
+test2_roi,alpha = 0.05,0.135,0.8153569473772986
+test3_roi,alpha = 0.05,0.135,0.998844475257262
+test2_roi,alpha = 0.05,0.1375,0.8276444702298937
+test3_roi,alpha = 0.05,0.1375,0.999137588766064
+test2_roi,alpha = 0.05,0.14,0.8393973787011273
+test3_roi,alpha = 0.05,0.14,0.9993608702758225
+test2_roi,alpha = 0.05,0.14250000000000002,0.850614041415394
+test3_roi,alpha = 0.05,0.14250000000000002,0.9995296783056136
+test2_roi,alpha = 0.05,0.145,0.8612952220333481
+test3_roi,alpha = 0.05,0.145,0.9996563433725981
+test2_roi,alpha = 0.05,0.1475,0.8714439625502526
+test3_roi,alpha = 0.05,0.1475,0.9997506721113495
+test2_roi,alpha = 0.05,0.15,0.881065452478458
+test3_roi,alpha = 0.05,0.15,0.9998203916672614
+test2_roi,alpha = 0.05,0.1525,0.8901668860135907
+test3_roi,alpha = 0.05,0.1525,0.9998715349511259
+test2_roi,alpha = 0.05,0.155,0.8987573093349217
+test3_roi,alpha = 0.05,0.155,0.999908769493573
+test2_roi,alpha = 0.05,0.1575,0.9068474602062564
+test3_roi,alpha = 0.05,0.1575,0.999935674112504
+test2_roi,alpha = 0.05,0.16,0.9144496020260993
+test3_roi,alpha = 0.05,0.16,0.9999549685037638
+test2_roi,alpha = 0.05,0.1625,0.9215773544268957
+test3_roi,alpha = 0.05,0.1625,0.9999687012921703
+test2_roi,alpha = 0.05,0.165,0.9282455224454431
+test3_roi,alpha = 0.05,0.165,0.9999784021421195
+test2_roi,alpha = 0.05,0.1675,0.9344699261830989
+test3_roi,alpha = 0.05,0.1675,0.999985203321917
+test2_roi,alpha = 0.05,0.17,0.9402672327485266
+test3_roi,alpha = 0.05,0.17,0.9999899357294294
+test2_roi,alpha = 0.05,0.17250000000000001,0.9456547921309444
+test3_roi,alpha = 0.05,0.17250000000000001,0.9999932038902821
+test2_roi,alpha = 0.05,0.17500000000000002,0.9506504784918965
+test3_roi,alpha = 0.05,0.17500000000000002,0.9999954438908107
+test2_roi,alpha = 0.05,0.1775,0.9552725381921656
+test3_roi,alpha = 0.05,0.1775,0.9999969676496093
+test2_roi,alpha = 0.05,0.18,0.9595394456913189
+test3_roi,alpha = 0.05,0.18,0.9999979963946144
+test2_roi,alpha = 0.05,0.1825,0.9634697682741151
+test3_roi,alpha = 0.05,0.1825,0.9999986857174404
+test2_roi,alpha = 0.05,0.185,0.9670820403740215
+test3_roi,alpha = 0.05,0.185,0.9999991441347273
+test2_roi,alpha = 0.05,0.1875,0.970394648082583
+test3_roi,alpha = 0.05,0.1875,0.9999994467025355
+test2_roi,alpha = 0.05,0.19,0.973425724257241
+test3_roi,alpha = 0.05,0.19,0.9999996449044554
+test2_roi,alpha = 0.05,0.1925,0.9761930544719825
+test3_roi,alpha = 0.05,0.1925,0.9999997737639427
+test2_roi,alpha = 0.05,0.195,0.9787139938971314
+test3_roi,alpha = 0.05,0.195,0.9999998569112798
+test2_roi,alpha = 0.05,0.1975,0.9810053950485006
+test3_roi,alpha = 0.05,0.1975,0.9999999101593282
+test2_roi,alpha = 0.05,0.2,0.9830835462134575
+test3_roi,alpha = 0.05,0.2,0.9999999440033874
+test2_roi,alpha = 0.05,0.2025,0.9849641202433131
+test3_roi,alpha = 0.05,0.2025,0.9999999653527346
+test2_roi,alpha = 0.05,0.20500000000000002,0.9866621332984964
+test3_roi,alpha = 0.05,0.20500000000000002,0.9999999787190024
+test2_roi,alpha = 0.05,0.20750000000000002,0.9881919130456067
+test3_roi,alpha = 0.05,0.20750000000000002,0.9999999870243748
+test2_roi,alpha = 0.05,0.21,0.9895670757336504
+test3_roi,alpha = 0.05,0.21,0.9999999921462791
+test2_roi,alpha = 0.05,0.2125,0.9908005115203039
+test3_roi,alpha = 0.05,0.2125,0.9999999952812045
+test2_roi,alpha = 0.05,0.215,0.9919043773773559
+test3_roi,alpha = 0.05,0.215,0.9999999971855528
+test2_roi,alpha = 0.05,0.2175,0.9928900968768235
+test3_roi,alpha = 0.05,0.2175,0.9999999983336771
+test2_roi,alpha = 0.05,0.22,0.9937683661446344
+test3_roi,alpha = 0.05,0.22,0.9999999990206742
+test2_roi,alpha = 0.05,0.2225,0.99454916526614
+test3_roi,alpha = 0.05,0.2225,0.9999999994286592
+test2_roi,alpha = 0.05,0.225,0.9952417744358538
+test3_roi,alpha = 0.05,0.225,0.999999999669127
+test2_roi,alpha = 0.05,0.2275,0.995854794161403
+test3_roi,alpha = 0.05,0.2275,0.9999999998097943
+test2_roi,alpha = 0.05,0.23,0.996396168857431
+test3_roi,alpha = 0.05,0.23,0.9999999998914624
+test2_roi,alpha = 0.05,0.2325,0.9968732131977425
+test3_roi,alpha = 0.05,0.2325,0.9999999999385206
+test2_roi,alpha = 0.05,0.23500000000000001,0.9972926406320457
+test3_roi,alpha = 0.05,0.23500000000000001,0.9999999999654324
+test2_roi,alpha = 0.05,0.23750000000000002,0.9976605935159448
+test3_roi,alpha = 0.05,0.23750000000000002,0.999999999980707
+test2_roi,alpha = 0.05,0.24,0.9979826743481764
+test3_roi,alpha = 0.05,0.24,0.9999999999893115
+test2_roi,alpha = 0.05,0.2425,0.9982639776563453
+test3_roi,alpha = 0.05,0.2425,0.9999999999941221
+test2_roi,alpha = 0.05,0.245,0.9985091221205957
+test3_roi,alpha = 0.05,0.245,0.9999999999967915
+test2_roi,alpha = 0.05,0.2475,0.9987222825728247
+test3_roi,alpha = 0.05,0.2475,0.9999999999982615
+test2_roi,alpha = 0.05,0.25,0.9989072215564267
+test3_roi,alpha = 0.05,0.25,0.999999999999065
+test2_roi,alpha = 0.05,0.2525,0.9990673201774535
+test3_roi,alpha = 0.05,0.2525,0.9999999999995008
+test2_roi,alpha = 0.05,0.255,0.9992056080219237
+test3_roi,alpha = 0.05,0.255,0.9999999999997354
+test2_roi,alpha = 0.05,0.2575,0.9993247919553659
+test3_roi,alpha = 0.05,0.2575,0.9999999999998609
+test2_roi,alpha = 0.05,0.26,0.9994272836591619
+test3_roi,alpha = 0.05,0.26,0.9999999999999274
+test2_roi,alpha = 0.05,0.2625,0.9995152257936482
+test3_roi,alpha = 0.05,0.2625,0.9999999999999624
+test2_roi,alpha = 0.05,0.265,0.9995905167100483
+test3_roi,alpha = 0.05,0.265,0.9999999999999807
+test2_roi,alpha = 0.05,0.2675,0.999654833662087
+test3_roi,alpha = 0.05,0.2675,0.9999999999999901
+test2_roi,alpha = 0.05,0.27,0.9997096544935667
+test3_roi,alpha = 0.05,0.27,0.999999999999995
+test2_roi,alpha = 0.05,0.2725,0.9997562778003258
+test3_roi,alpha = 0.05,0.2725,0.9999999999999974
+test2_roi,alpha = 0.05,0.275,0.9997958415839587
+test3_roi,alpha = 0.05,0.275,0.9999999999999988
+test2_roi,alpha = 0.05,0.2775,0.9998293404306122
+test3_roi,alpha = 0.05,0.2775,0.9999999999999993
+test2_roi,alpha = 0.05,0.28,0.9998576412612638
+test3_roi,alpha = 0.05,0.28,0.9999999999999997
+test2_roi,alpha = 0.05,0.28250000000000003,0.9998814977103492
+test3_roi,alpha = 0.05,0.28250000000000003,0.9999999999999999
+test2_roi,alpha = 0.05,0.28500000000000003,0.9999015631976682
+test3_roi,alpha = 0.05,0.28500000000000003,0.9999999999999999
+test2_roi,alpha = 0.05,0.28750000000000003,0.9999184027643858
+test3_roi,alpha = 0.05,0.28750000000000003,1.0
+test2_roi,alpha = 0.05,0.29,0.9999325037479139
+test3_roi,alpha = 0.05,0.29,1.0
+test2_roi,alpha = 0.05,0.2925,0.9999442853727348
+test3_roi,alpha = 0.05,0.2925,1.0
+test2_roi,alpha = 0.05,0.295,0.9999541073350469
+test3_roi,alpha = 0.05,0.295,1.0
+test2_roi,alpha = 0.05,0.2975,0.9999622774586914
+test3_roi,alpha = 0.05,0.2975,1.0
+test2_roi,alpha = 0.05,0.3,0.9999690584983743
+test3_roi,alpha = 0.05,0.3,1.0

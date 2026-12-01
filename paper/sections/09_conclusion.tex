@@ -1,0 +1,107 @@
+\section{Conclusion}\label{sec:conclusion}
+
+Can free data beat the football betting market? For forecasting, no. Public-data models, from Elo to gradient boosting,
+are clearly less accurate than the closing odds and add no information to them. This was established on twelve
+development seasons and confirmed by a pre-registered test on two unseen seasons. For betting, the only signal to survive
+a strict, single-use holdout is a price-dispersion effect. Taking soft bookmakers' prices when they deviate favourably from
+the margin-free consensus beat the sharp closing line by about one percent. That signal comes from one bookmaker that is quoted in the data only in 2024/25. The other bookmakers' selected prices
+showed no such value, so the development signal, which came from a different set of bookmakers, did not replicate.
+The signal may also be a data-recording artifact. If that bookmaker's ``pre-closing'' quotes were captured later than the
+others', they would carry information no bettor had at the time. Without timestamps we cannot rule this out. The signal
+did not produce statistically detectable profit.
+Small bankrolls with large stakes go bust whatever the edge. Growth-optimal stakes for an edge of this size are under one
+percent of the bankroll.
+
+Methodologically, the study shows that the standard tools of empirical finance (counting every variant, Reality Check
+and SPA, and pre-registered, hash-frozen, single-use holdouts) are cheap to apply to sports forecasting and change the
+conclusions that backtests would otherwise suggest. The natural next steps are to collect timestamped multi-bookmaker
+prices and to test the two exploratory hypotheses raised here on 2026/27 data, which no part of this study has touched:
+\begin{itemize}
+\item whether soft-book consensus deviations survive at executable prices;
+\item whether outcomes that the market rates far above rating models win more often than the closing line implies.
+\end{itemize}
+
+\section*{Reproducibility statement}\label{sec:repro}
+\addcontentsline{toc}{section}{Reproducibility statement}
+
+\paragraph{Repository structure.}
+\begin{itemize}
+\item \path{edgelab/}: the Python package (data ingestion and validation, margin removal, models, evaluation,
+backtester, multiple-testing statistics, and the holdout gate in \path{edgelab/data/access.py});
+\item \path{research/phase3/} and \path{research/phase4/}: the analysis scripts, with outputs in their
+\path{results/} folders;
+\item \path{docs/PREREGISTRATION.md}: the pre-registration;
+\item \path{research/holdout_access.log}: the holdout access log;
+\item \path{paper/}: this paper. \path{paper/scripts/} generates every number (\path{generated/numbers.tex}), table
+and figure from the committed result files, and \path{check_numbers.py} cross-checks them.
+\end{itemize}
+
+\paragraph{Rerunning.}
+\begin{enumerate}
+\item \texttt{python -m edgelab ingest -{}-fetch} rebuilds the database from Football-Data.co.uk.
+\item The Phase~3 scripts \texttt{c1}--\texttt{c6} and the Phase~4 scripts \texttt{s2}, \texttt{s2b} and \texttt{s3}
+reproduce the development results with a fixed seed.
+\item \texttt{cd paper/scripts \&\& python run\_all.py -{}-with-data -{}-refs} regenerates the paper's derived data, numbers,
+tables, figures, and the HTML and Markdown versions. It then runs the cross-check, whose report
+(\path{paper/generated/check_report.md}) must read ``PASS'' with zero mismatches and zero hard-coded numerals, and
+re-verifies the references (\path{paper/refs_verification.md}).
+\end{enumerate}
+The LaTeX sources are canonical. The HTML preview numbers equations and tables in its own order, which can differ from
+the typeset PDF.
+
+\paragraph{The holdout.} The holdout run itself cannot be repeated by design: the runner refuses a second run.
+\begin{itemize}
+\item \textbf{Committed:} its aggregate outputs (test statistics, Monte Carlo summaries, bankroll paths and model
+predictions).
+\item \textbf{Not distributed:} its two per-bet tables, which contain bookmaker prices (see the Data availability
+statement).
+\end{itemize}
+The relevant commits are:
+\begin{itemize}
+\item \texttt{5c56de1}: frozen code;
+\item \texttt{550ac31}: pre-registration;
+\item \texttt{064f916}: Amendment 1;
+\item \texttt{778f495}: unlock;
+\item \texttt{2b4d8b3}: outputs;
+\item \texttt{80b0cea}: re-lock.
+\end{itemize}
+These hashes refer to the author's private archive repository, which keeps the complete commit history and can be
+made available to reviewers on request. The public repository is a snapshot of the same files with a fresh history.
+
+\paragraph{Software.} Python 3.12, NumPy, pandas, SciPy and LightGBM.
+
+\section*{Data availability statement}
+\addcontentsline{toc}{section}{Data availability statement}
+All match results and bookmaker odds come from Football-Data.co.uk \citep{footballdata}.
+
+\paragraph{Terms of use.} The site's terms allow use by private individuals for league match prediction only. They
+exclude commercial use and grant no redistribution rights. We therefore distribute no data from the source:
+\begin{itemize}
+\item neither the raw files nor the database built from them;
+\item none of our per-bet tables, which contain individual bookmaker prices. These are the two tables written by the
+holdout run and the development rehearsal table.
+\end{itemize}
+The repository contains only code and derived aggregate results (scores, test statistics, confidence intervals, counts
+and simulation summaries).
+
+\paragraph{Regenerating the data.}
+\begin{enumerate}
+\item From the repository root, \texttt{python -m edgelab ingest -{}-fetch} downloads the source files with a one-second
+delay between requests. It rebuilds the database and records each file's SHA-256 hash.
+\item \path{research/phase4/rebuild_bet_tables.py} regenerates the per-bet tables with exactly the frozen code path of
+the holdout runner. It compares their SHA-256 hashes with the values published in
+\path{research/phase4/results/holdout/BET_TABLES_SHA256.txt}. With \texttt{-{}-dry-run} it rebuilds the development
+rehearsal table without touching the holdout; we verified that this reproduces the original table byte for byte.
+\item Rebuilding the holdout tables requires setting the pre-registered unlock in a local copy
+(the unlock procedure at the end of Appendix~\ref{app:prereg}). Every access is logged.
+\item The paper's figures and exploratory breakdowns that use per-bet holdout data are then regenerated by
+\texttt{run\_all.py -{}-with-data}.
+\end{enumerate}
+
+\paragraph{A caveat on file versions.} Football-Data.co.uk occasionally revises its files. A rebuilt table that differs
+from the published hash should be compared row by row before drawing conclusions.
+
+\section*{Acknowledgements and disclosure}
+Software development and drafting were assisted by AI tools. The author designed the study, made every analytical
+decision (including the amendment adding test 3) and takes full responsibility for the content. No real money was
+wagered. The author has no relationship with any bookmaker. Nothing in this paper is betting advice.

@@ -1,0 +1,50 @@
+\section{Limitations}\label{sec:limitations}
+
+\begin{enumerate}
+\item \textbf{Untimed prices.} Pre-closing prices are snapshots of unknown age, and we do not know whether a recorded
+price was available, for how long, or at what stake. CLV computed from such snapshots is an upper bound on what a live
+bettor could have captured. This is the most important practical limitation of test 3.
+
+\item \textbf{The Pinnacle gap and benchmark changes.}
+\begin{itemize}
+\item From January 2026 the holdout benchmark switches from Pinnacle to Betfair Exchange or the market average.
+\item The three sources were equally sharp on common matches for test 1, but test 3's CLV differs sharply between them.
+\item The benchmark switch coincides with the second half of 2025/26, so time and benchmark are confounded.
+\item Exchange prices are devigged as quoted. With lay-side spreads unobserved, the exchange benchmark may be noisier.
+\end{itemize}
+
+\item \textbf{A changing bookmaker set.} The set of soft bookmakers differs between development and holdout. Test 3 is a
+\emph{rule} that adapts to whichever books exist, which is how a bettor would use it, but its development estimate
+describes a different mix of books. Its holdout success rests mostly on a bookmaker that did not exist in the development
+data.
+
+\item \textbf{The amendment.} Test 3 was added by an amendment after development results were known. It was committed
+before the holdout was unlocked, and it tightened the Holm thresholds for the other tests. Even so, a stricter design
+would have fixed the full family before any consensus-deviation analysis. The original pre-specified rule would have
+excluded test 3.
+
+\item \textbf{Exploratory findings are post hoc.} The bookmaker concentration, the season difference, the benchmark dependence and
+the ROI--CLV discrepancy of test 2 were found after the confirmatory run. They suggest hypotheses for new data and should
+not be read as tests. We deliberately did not re-open the holdout database for further analyses (for example
+margin-method sensitivity or a holdout placebo). Those checks are therefore available only on development data.
+
+\item \textbf{Scope.}
+\begin{itemize}
+\item Eight European leagues, two markets (1X2 and over/under 2.5) and public match statistics.
+\item No player-level data, expected goals (not available historically in our source), line-ups or in-play markets.
+\item Asian handicap markets, which are often sharper and lower-margin, were not studied.
+\end{itemize}
+A model using line-ups or player availability is the natural candidate for adding information. That information is
+available only shortly before kick-off and is exactly what the closing line already reflects.
+
+\item \textbf{Power.} The holdout could detect CLV effects of about a percent and model information of moderate size. It
+could not detect ROI effects smaller than \MDEThreeROI. Absence of significant profit is therefore weak evidence of
+absence of profit; the CLV results carry the inferential weight.
+
+\item \textbf{Dependence and inference.} Standard errors cluster by ISO week. Some dependence across weeks (for example,
+team-level persistence of pricing errors) may remain. The stationary bootstrap in the RC/SPA tests partly addresses
+this.
+
+\item \textbf{Single investigator, single repository.} The study was designed, run and written by one team, with an AI
+coding assistant. Independent replication from the published repository is the appropriate next check.
+\end{enumerate}

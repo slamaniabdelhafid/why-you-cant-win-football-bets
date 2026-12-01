@@ -1,0 +1,64 @@
+maher1982|Maher Modelling association football scores Statistica Neerlandica 1982
+dixon1997|Dixon Coles Modelling association football scores and inefficiencies in the football betting market 1997
+karlis2003|Karlis Ntzoufras Analysis of sports data by using bivariate Poisson models 2003
+rue2000|Rue Salvesen Prediction and retrospective analysis of soccer matches in a league 2000
+koopman2015|Koopman Lit A dynamic bivariate Poisson model for analysing and forecasting match results in the English Premier League
+boshnakov2017|Boshnakov Kharrat McHale A bivariate Weibull count model for forecasting association football scores
+hvattum2010|Hvattum Arntzen Using ELO ratings for match result prediction in association football
+constantinou2013|Constantinou Fenton Determining the level of ability of football teams by dynamic ratings based on the relative discrepancies in scores between adversaries
+constantinou2012|Constantinou Fenton Solving the problem of inadequate scoring rules for assessing probabilistic football forecast models
+wheatcroft2021|Wheatcroft Evaluating probabilistic forecasts of football matches: the case against the ranked probability score
+goddard2005|Goddard Regression models for forecasting goals and match results in association football
+berrar2019|Berrar Lopes Dubitzky Incorporating domain knowledge in machine learning for soccer outcome prediction
+ke2017|Ke Meng Finley LightGBM: A highly efficient gradient boosting decision tree 2017
+mccullagh1980|McCullagh Regression models for ordinal data 1980 Journal of the Royal Statistical Society B
+wunderlich2018|Wunderlich Memmert The betting odds rating system: using soccer forecasts to forecast soccer
+lasek2013|Lasek Szlavik Bhulai The predictive power of ranking systems in association football
+angelini2019|Angelini De Angelis Efficiency of online football betting markets
+pope1989|Pope Peel Information, prices and efficiency in a fixed-odds betting market 1989
+dixonpope2004|Dixon Pope The value of statistical forecasts in the UK association football betting market 2004
+forrest2005|Forrest Goddard Simmons Odds-setters as forecasters: the case of English football
+goddard2004|Goddard Asimakopoulos Forecasting football results and the efficiency of fixed-odds betting 2004
+vlastakis2009|Vlastakis Dotsis Markellos How efficient is the European football betting market? Evidence from arbitrage and trading strategies
+levitt2004|Levitt Why are gambling markets organised so differently from financial markets
+snowberg2010|Snowberg Wolfers Explaining the favorite-long shot bias: is it risk-love or misperceptions
+thaler1988|Thaler Ziemba Anomalies: parimutuel betting markets: racetracks and lotteries
+kuypers2000|Kuypers Information and efficiency: an empirical study of a fixed odds betting market
+strumbelj2010|Strumbelj Sikonja Online bookmakers odds as forecasts: the case of European soccer leagues
+spann2009|Spann Skiera Sports forecasting: a comparison of the forecast accuracy of prediction markets, betting odds and tipsters
+franck2010|Franck Verbeek Nuesch Prediction accuracy of different market structures bookmakers versus a betting exchange
+croxson2014|Croxson Reade Information and efficiency: goal arrival in soccer betting
+shin1993|Shin Measuring the incidence of insider trading in a market for state-contingent claims
+shin1991|Shin Optimal betting odds against insider traders 1991
+strumbelj2014|Strumbelj On determining probability forecasts from betting odds
+clarke2017|Clarke Kovalchik Ingram Adjusting bookmakers odds to allow for overround
+hubacek2019|Hubacek Sourek Zelezny Exploiting sports-betting market using machine learning
+hubacek2023|Hubacek Sir Beating the market with a bad predictive model
+gneiting2007|Gneiting Raftery Strictly proper scoring rules, prediction, and estimation
+epstein1969|Epstein A scoring system for probability forecasts of ranked categories
+brier1950|Brier Verification of forecasts expressed in terms of probability
+diebold1995|Diebold Mariano Comparing predictive accuracy 1995
+harvey1997|Harvey Leybourne Newbold Testing the equality of prediction mean squared errors
+cameron2008|Cameron Gelbach Miller Bootstrap-based improvements for inference with clustered errors
+politis1994|Politis Romano The stationary bootstrap 1994
+white2000|White A reality check for data snooping
+hansen2005|Hansen A test for superior predictive ability
+holm1979|Holm A simple sequentially rejective multiple test procedure
+romano2005|Romano Wolf Stepwise multiple testing as formalized data snooping
+sullivan1999|Sullivan Timmermann White Data-snooping, technical trading rule performance, and the bootstrap
+bailey2017|Bailey Borwein Lopez de Prado Zhu The probability of backtest overfitting
+bailey2014|Bailey Lopez de Prado The deflated Sharpe ratio: correcting for selection bias, backtest overfitting and non-normality
+harvey2015|Harvey Liu Backtesting Journal of Portfolio Management 2015
+harvey2016|Harvey Liu Zhu and the cross-section of expected returns
+nosek2018|Nosek Ebersole DeHaven Mellor The preregistration revolution
+osc2015|Open Science Collaboration Estimating the reproducibility of psychological science
+ioannidis2005|Ioannidis Why most published research findings are false
+simmons2011|Simmons Nelson Simonsohn False-positive psychology: undisclosed flexibility in data collection and analysis
+kelly1956|Kelly A new interpretation of information rate 1956 Bell System Technical Journal
+baker2013|Baker McHale Optimal betting under parameter uncertainty: improving the Kelly criterion
+maclean2010|MacLean Thorp Ziemba Long-term capital growth: the good and bad properties of the Kelly and fractional Kelly capital growth criteria
+hayek1945|Hayek The use of knowledge in society 1945
+grossman1980|Grossman Stiglitz On the impossibility of informationally efficient markets
+fama1970|Fama Efficient capital markets: a review of theory and empirical work
+wolfers2004|Wolfers Zitzewitz Prediction markets 2004 Journal of Economic Perspectives
+glosten1985|Glosten Milgrom Bid, ask and transaction prices in a specialist market with heterogeneously informed traders

@@ -1,0 +1,18 @@
+# League registry. `pool` groups leagues whose teams move between them (promotion/relegation),
+# so ratings are carried across divisions within a pool.
+leagues:
+  E0:  {name: Premier League, country: England,     tier: 1, pool: ENG, enabled: true,  milestone: 1}
+  SP1: {name: La Liga,        country: Spain,       tier: 1, pool: ESP, enabled: true,  milestone: 1}
+  I1:  {name: Serie A,        country: Italy,       tier: 1, pool: ITA, enabled: true,  milestone: 1}
+  D1:  {name: Bundesliga,     country: Germany,     tier: 1, pool: GER, enabled: true,  milestone: 1}
+  F1:  {name: Ligue 1,        country: France,      tier: 1, pool: FRA, enabled: true,  milestone: 1}
+  E1:  {name: Championship,   country: England,     tier: 2, pool: ENG, enabled: true,  milestone: 7}
+  N1:  {name: Eredivisie,     country: Netherlands, tier: 1, pool: NED, enabled: true,  milestone: 7}
+  P1:  {name: Primeira Liga,  country: Portugal,    tier: 1, pool: POR, enabled: true,  milestone: 7}
+
+quality_thresholds:
+  max_missing_result_frac: 0.01
+  min_closing_1x2_coverage: 0.90   # below this a league-season is flagged for odds-based evaluation
+  overround_1x2: [1.0, 1.25]
+  overround_ou: [1.0, 1.20]
+  max_goals_per_team: 15

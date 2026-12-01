@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper."
+title: "Can Free Data Beat the Football Betting Market? A Pre-Registered Evaluation of Forecasting Models and Price-Dispersion Strategies"
+authors:
+  - family-names: Slamani
+    given-names: Abdelhafid
+type: software
+license: MIT
+date-released: 2026-11-30
+abstract: >-
+  Code, pre-registrations and aggregate results for a pre-registered evaluation of public-data football forecasting
+  models and betting strategies against the closing market. Match data come from Football-Data.co.uk and are not
+  redistributed; they are downloaded by the included scripts.
+keywords:
+  - sports forecasting
+  - betting markets
+  - closing-line value
+  - pre-registration
+  - data snooping
+preferred-citation:
+  type: article
+  title: "Can Free Data Beat the Football Betting Market? A Pre-Registered Evaluation of Forecasting Models and Price-Dispersion Strategies"
+  authors:
+    - family-names: Slamani
+      given-names: Abdelhafid
+  year: 2026
+  license: CC-BY-4.0
+  notes: "Working paper (paper/main.pdf)."

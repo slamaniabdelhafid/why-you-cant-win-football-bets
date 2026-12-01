@@ -1,0 +1,35 @@
+# Football Edge Lab: global settings (versioned; change => bump config_version)
+config_version: 1
+seed: 20261130
+
+paths:
+  raw_dir: data/raw/football_data
+  db_path: data/edgelab.sqlite
+  research_dir: research
+
+download:
+  base_url: https://www.football-data.co.uk/mmz4281
+  fixtures_url: https://www.football-data.co.uk/fixtures.csv
+  delay_seconds: 1.0
+  user_agent: "Mozilla/5.0 (football-edge-lab research script)"
+  timeout_seconds: 30
+
+seasons:
+  first: "0506"
+  current: "2627"
+
+bankroll:
+  starting: 30.0
+  fixed_stake: 5.0        # ~17% of bankroll per bet: VERY HIGH RISK, research parameter only
+  flat_pct_stakes: [0.01, 0.02]
+
+exchange_commission: 0.05  # applied to Betfair Exchange net winnings
+
+# Phase 3 C1 decision (research/phase3/results/c1_summary.md): power method best or tied in 10/12
+# development sets, never significantly worse than Shin; proportional significantly worse in several.
+market:
+  devig_method_1x2: power
+  devig_method_ou: power
+  devig_sensitivity: shin
+  benchmark_priority_1x2: [pinnacle, betfair_exchange, market_avg]   # closing odds
+  benchmark_priority_ou: [pinnacle, betfair_exchange, market_avg]

@@ -1,0 +1,2935 @@
+{
+ "NLeagues": {
+  "value": 8.0,
+  "text": "8",
+  "source": "paper/generated/data/coverage_league_season.csv",
+  "expr": "d.league.nunique()",
+  "fmt": "int"
+ },
+ "NLeagueSeasons": {
+  "value": 176.0,
+  "text": "176",
+  "source": "paper/generated/data/coverage_league_season.csv",
+  "expr": "len(d)",
+  "fmt": "int"
+ },
+ "NMatchesAll": {
+  "value": 62905.0,
+  "text": "62{,}905",
+  "source": "paper/generated/data/coverage_league_season.csv",
+  "expr": "d.matches.sum()",
+  "fmt": "int"
+ },
+ "NMatchesHoldoutAll": {
+  "value": 5832.0,
+  "text": "5{,}832",
+  "source": "paper/generated/data/coverage_league_season.csv",
+  "expr": "d[d.season.isin(['2425','2526'])].matches.sum()",
+  "fmt": "int"
+ },
+ "PinCovTopFiveHoTwo": {
+  "value": 0.5125570776255708,
+  "text": "51\\%",
+  "source": "paper/generated/data/coverage_league_season.csv",
+  "expr": "d[(d.season=='2526')&d.league.isin(['E0','SP1','I1','D1','F1'])].pinnacle_close.sum()/d[(d.season=='2526')&d.league.isin(['E0','SP1','I1','D1','F1'])].matches.sum()",
+  "fmt": "pct0"
+ },
+ "PinCovTopFiveHoOne": {
+  "value": 1.0,
+  "text": "100\\%",
+  "source": "paper/generated/data/coverage_league_season.csv",
+  "expr": "d[(d.season=='2425')&d.league.isin(['E0','SP1','I1','D1','F1'])].pinnacle_close.sum()/d[(d.season=='2425')&d.league.isin(['E0','SP1','I1','D1','F1'])].matches.sum()",
+  "fmt": "pct0"
+ },
+ "NDevMatches": {
+  "value": 21733.0,
+  "text": "21{,}733",
+  "source": "research/phase3/results/c1_margin_methods.csv",
+  "expr": "d[(d.set=='pinnacle_close_1x2')&(d.leagues=='top5')&(d.method=='power')].n.iloc[0]",
+  "fmt": "int"
+ },
+ "NDevMatchesOU": {
+  "value": 8910.0,
+  "text": "8{,}910",
+  "source": "research/phase3/results/c1_margin_methods.csv",
+  "expr": "d[(d.set=='pinnacle_close_ou')&(d.leagues=='top5')&(d.method=='power')].n.iloc[0]",
+  "fmt": "int"
+ },
+ "CalSlopeProp": {
+  "value": 1.0504479376368165,
+  "text": "1.050",
+  "source": "research/phase3/results/c1_margin_methods.csv",
+  "expr": "d[(d.set=='pinnacle_close_1x2')&(d.leagues=='top5')&(d.method=='proportional')].cal_slope.iloc[0]",
+  "fmt": "f3"
+ },
+ "CalSlopePower": {
+  "value": 1.0138757566184473,
+  "text": "1.014",
+  "source": "research/phase3/results/c1_margin_methods.csv",
+  "expr": "d[(d.set=='pinnacle_close_1x2')&(d.leagues=='top5')&(d.method=='power')].cal_slope.iloc[0]",
+  "fmt": "f3"
+ },
+ "CalSlopeShin": {
+  "value": 1.0247311697105743,
+  "text": "1.025",
+  "source": "research/phase3/results/c1_margin_methods.csv",
+  "expr": "d[(d.set=='pinnacle_close_1x2')&(d.leagues=='top5')&(d.method=='shin')].cal_slope.iloc[0]",
+  "fmt": "f3"
+ },
+ "DLLPowerVsProp": {
+  "value": -0.0001402026861553011,
+  "text": "\\ensuremath{-}0.00014",
+  "source": "research/phase3/results/c1_margin_methods.csv",
+  "expr": "d[(d.set=='pinnacle_close_1x2')&(d.leagues=='top5')&(d.method=='power')].dLL_vs_prop.iloc[0]",
+  "fmt": "f5s"
+ },
+ "DLLPowerVsPropP": {
+  "value": 0.20156677031752515,
+  "text": "0.202",
+  "source": "research/phase3/results/c1_margin_methods.csv",
+  "expr": "d[(d.set=='pinnacle_close_1x2')&(d.leagues=='top5')&(d.method=='power')].dLL_p.iloc[0]",
+  "fmt": "p"
+ },
+ "LogLossMarketPin": {
+  "value": 0.9627886862486124,
+  "text": "0.9628",
+  "source": "research/phase3/results/c1_margin_methods.csv",
+  "expr": "d[(d.set=='pinnacle_close_1x2')&(d.leagues=='top5')&(d.method=='power')].log_loss.iloc[0]",
+  "fmt": "f4"
+ },
+ "LogLossMarketAvgCloseTopFive": {
+  "value": 0.9709459432664956,
+  "text": "0.9709",
+  "source": "research/phase3/results/c1_margin_methods.csv",
+  "expr": "d[(d.set=='avg_close_1x2')&(d.leagues=='top5')&(d.method=='power')].log_loss.iloc[0]",
+  "fmt": "f4"
+ },
+ "LogLossMarket": {
+  "value": 0.9627886862486124,
+  "text": "0.9628",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='MARKET'].log_loss.iloc[0]",
+  "fmt": "f4"
+ },
+ "RPSMarket": {
+  "value": 0.19374579253392105,
+  "text": "0.1937",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='MARKET'].rps.iloc[0]",
+  "fmt": "f4"
+ },
+ "DLLElo": {
+  "value": 0.019930882169425203,
+  "text": "+0.0199",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='elo'].dLL.iloc[0]",
+  "fmt": "f4s"
+ },
+ "DLLEloLo": {
+  "value": 0.01741688118113006,
+  "text": "+0.0174",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='elo'].dLL_lo.iloc[0]",
+  "fmt": "f4s"
+ },
+ "DLLEloHi": {
+  "value": 0.022410879711463303,
+  "text": "+0.0224",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='elo'].dLL_hi.iloc[0]",
+  "fmt": "f4s"
+ },
+ "DLLPi": {
+  "value": 0.021365181740614036,
+  "text": "+0.0214",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='pi'].dLL.iloc[0]",
+  "fmt": "f4s"
+ },
+ "DLLPiLo": {
+  "value": 0.018724071368073632,
+  "text": "+0.0187",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='pi'].dLL_lo.iloc[0]",
+  "fmt": "f4s"
+ },
+ "DLLPiHi": {
+  "value": 0.02384804181129024,
+  "text": "+0.0238",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='pi'].dLL_hi.iloc[0]",
+  "fmt": "f4s"
+ },
+ "DLLEloPi": {
+  "value": 0.019660028984513578,
+  "text": "+0.0197",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='elo_pi'].dLL.iloc[0]",
+  "fmt": "f4s"
+ },
+ "DLLEloPiLo": {
+  "value": 0.017100422186624446,
+  "text": "+0.0171",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='elo_pi'].dLL_lo.iloc[0]",
+  "fmt": "f4s"
+ },
+ "DLLEloPiHi": {
+  "value": 0.022126883538647762,
+  "text": "+0.0221",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='elo_pi'].dLL_hi.iloc[0]",
+  "fmt": "f4s"
+ },
+ "DLLDC": {
+  "value": 0.019778814741292637,
+  "text": "+0.0198",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='dc'].dLL.iloc[0]",
+  "fmt": "f4s"
+ },
+ "DLLDCLo": {
+  "value": 0.017226659166673097,
+  "text": "+0.0172",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='dc'].dLL_lo.iloc[0]",
+  "fmt": "f4s"
+ },
+ "DLLDCHi": {
+  "value": 0.02212326769908962,
+  "text": "+0.0221",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='dc'].dLL_hi.iloc[0]",
+  "fmt": "f4s"
+ },
+ "DLLLR": {
+  "value": 0.014974228879297051,
+  "text": "+0.0150",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='lr'].dLL.iloc[0]",
+  "fmt": "f4s"
+ },
+ "DLLLRLo": {
+  "value": 0.012672140775815247,
+  "text": "+0.0127",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='lr'].dLL_lo.iloc[0]",
+  "fmt": "f4s"
+ },
+ "DLLLRHi": {
+  "value": 0.01719873354585331,
+  "text": "+0.0172",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='lr'].dLL_hi.iloc[0]",
+  "fmt": "f4s"
+ },
+ "DLLLGBM": {
+  "value": 0.01612724629211099,
+  "text": "+0.0161",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='lgbm'].dLL.iloc[0]",
+  "fmt": "f4s"
+ },
+ "DLLLGBMLo": {
+  "value": 0.013887331011856565,
+  "text": "+0.0139",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='lgbm'].dLL_lo.iloc[0]",
+  "fmt": "f4s"
+ },
+ "DLLLGBMHi": {
+  "value": 0.018336145046702067,
+  "text": "+0.0183",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='lgbm'].dLL_hi.iloc[0]",
+  "fmt": "f4s"
+ },
+ "DLLEns": {
+  "value": 0.015761615848896005,
+  "text": "+0.0158",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='ens'].dLL.iloc[0]",
+  "fmt": "f4s"
+ },
+ "DLLEnsLo": {
+  "value": 0.013586837193771586,
+  "text": "+0.0136",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='ens'].dLL_lo.iloc[0]",
+  "fmt": "f4s"
+ },
+ "DLLEnsHi": {
+  "value": 0.01780344685215423,
+  "text": "+0.0178",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='ens'].dLL_hi.iloc[0]",
+  "fmt": "f4s"
+ },
+ "DLLBest": {
+  "value": 0.014974228879297051,
+  "text": "+0.0150",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d.dLL.min()",
+  "fmt": "f4s"
+ },
+ "DLLWorst": {
+  "value": 0.021365181740614036,
+  "text": "+0.0214",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d.dLL.max()",
+  "fmt": "f4s"
+ },
+ "DLLEnsSE": {
+  "value": 0.0010756657291792458,
+  "text": "0.0011",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "(d[d.model=='ens'].dLL_hi.iloc[0]-d[d.model=='ens'].dLL_lo.iloc[0])/3.92",
+  "fmt": "f4"
+ },
+ "DLLEnsZ": {
+  "value": 14.652893944034481,
+  "text": "15",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='ens'].dLL.iloc[0]/((d[d.model=='ens'].dLL_hi.iloc[0]-d[d.model=='ens'].dLL_lo.iloc[0])/3.92)",
+  "fmt": "f0"
+ },
+ "DLLOUBest": {
+  "value": 0.007567882910342151,
+  "text": "+0.0076",
+  "source": "research/phase3/results/c3_OU25_top5_models.csv",
+  "expr": "d.dLL.min()",
+  "fmt": "f4s"
+ },
+ "DLLOUWorst": {
+  "value": 0.012468715480405438,
+  "text": "+0.0125",
+  "source": "research/phase3/results/c3_OU25_top5_models.csv",
+  "expr": "d.dLL.max()",
+  "fmt": "f4s"
+ },
+ "CalSlopeEloPi": {
+  "value": 0.9303765179504346,
+  "text": "0.93",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='elo_pi'].cal_slope.iloc[0]",
+  "fmt": "f2"
+ },
+ "CalSlopeLGBM": {
+  "value": 0.9540950489884897,
+  "text": "0.95",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='lgbm'].cal_slope.iloc[0]",
+  "fmt": "f2"
+ },
+ "CalSlopeMarket": {
+  "value": 1.0138757566184484,
+  "text": "1.01",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "d[d.model=='MARKET'].cal_slope.iloc[0]",
+  "fmt": "f2"
+ },
+ "DevBlendB": {
+  "value": -0.11867898285722514,
+  "text": "\\ensuremath{-}0.119",
+  "source": "research/phase4/results/frozen_blend.json",
+  "expr": "d['blend_b']",
+  "fmt": "f3s"
+ },
+ "DevBlendBSE": {
+  "value": 0.04921657038081578,
+  "text": "0.049",
+  "source": "research/phase4/results/frozen_blend.json",
+  "expr": "d['blend_b_se']",
+  "fmt": "f3"
+ },
+ "DevBlendN": {
+  "value": 21733.0,
+  "text": "21{,}733",
+  "source": "research/phase4/results/frozen_blend.json",
+  "expr": "d['n']",
+  "fmt": "int"
+ },
+ "DevOOSBlendEns": {
+  "value": 0.0001066624723781748,
+  "text": "+0.00011",
+  "source": "research/phase3/results/c3_1X2_top5_blend.csv",
+  "expr": "d[d.model=='ens'].oos_blend_minus_market.iloc[0]",
+  "fmt": "f5s"
+ },
+ "DevOOSBlendEnsP": {
+  "value": 0.5422468635607138,
+  "text": "0.542",
+  "source": "research/phase3/results/c3_1X2_top5_blend.csv",
+  "expr": "d[d.model=='ens'].p_vs_market.iloc[0]",
+  "fmt": "p"
+ },
+ "DevOOSBlendMinB": {
+  "value": -0.11867898285722515,
+  "text": "\\ensuremath{-}0.119",
+  "source": "research/phase3/results/c3_1X2_top5_blend.csv",
+  "expr": "d.full_b.min()",
+  "fmt": "f3s"
+ },
+ "DevOOSBlendMaxB": {
+  "value": -0.075482393797489,
+  "text": "\\ensuremath{-}0.075",
+  "source": "research/phase3/results/c3_1X2_top5_blend.csv",
+  "expr": "d.full_b.max()",
+  "fmt": "f3s"
+ },
+ "ExpHoldoutBSE": {
+  "value": 0.12055825797677591,
+  "text": "0.12",
+  "source": "research/phase4/results/frozen_blend.json",
+  "expr": "d['b_se_holdout_expected']",
+  "fmt": "f2"
+ },
+ "PowerBQuarter": {
+  "value": 0.5452710129150052,
+  "text": "55\\%",
+  "source": "research/phase4/results/frozen_blend.json",
+  "expr": "d['power_b']['0.25']",
+  "fmt": "pct0"
+ },
+ "PowerBFourTenths": {
+  "value": 0.9127576846662424,
+  "text": "91\\%",
+  "source": "research/phase4/results/frozen_blend.json",
+  "expr": "d['power_b']['0.4']",
+  "fmt": "pct0"
+ },
+ "PFailIfDev": {
+  "value": 0.8639270372612569,
+  "text": "86\\%",
+  "source": "research/phase4/results/frozen_blend.json",
+  "expr": "d['p_failure_criterion_if_b_equals_dev']",
+  "fmt": "pct0"
+ },
+ "NVariantsRebuilt": {
+  "value": 160.0,
+  "text": "160",
+  "source": "research/phase4/results/s3_global_spa.csv",
+  "expr": "d.K.iloc[0]",
+  "fmt": "int"
+ },
+ "NWeeksDev": {
+  "value": 482.0,
+  "text": "482",
+  "source": "research/phase4/results/s3_global_spa.csv",
+  "expr": "d.T_weeks.iloc[0]",
+  "fmt": "int"
+ },
+ "GlobalRCp": {
+  "value": 0.771,
+  "text": "0.771",
+  "source": "research/phase4/results/s3_global_spa.csv",
+  "expr": "d.rc_p.iloc[0]",
+  "fmt": "p"
+ },
+ "GlobalSPAp": {
+  "value": 0.277,
+  "text": "0.277",
+  "source": "research/phase4/results/s3_global_spa.csv",
+  "expr": "d.spa_p_consistent.iloc[0]",
+  "fmt": "p"
+ },
+ "GlobalSPApLo": {
+  "value": 0.222,
+  "text": "0.222",
+  "source": "research/phase4/results/s3_global_spa.csv",
+  "expr": "d.spa_p_lower.iloc[0]",
+  "fmt": "p"
+ },
+ "GlobalSPApUp": {
+  "value": 0.333,
+  "text": "0.333",
+  "source": "research/phase4/results/s3_global_spa.csv",
+  "expr": "d.spa_p_upper.iloc[0]",
+  "fmt": "p"
+ },
+ "GlobalCLVSPAp": {
+  "value": 0.0,
+  "text": "\\ensuremath{<0.001}",
+  "source": "research/phase4/results/s3_global_spa.csv",
+  "expr": "d.spa_p_consistent.iloc[1]",
+  "fmt": "p"
+ },
+ "NCLVVariants": {
+  "value": 132.0,
+  "text": "132",
+  "source": "research/phase4/results/s3_global_spa.csv",
+  "expr": "d.K.iloc[1]",
+  "fmt": "int"
+ },
+ "NNegROISig": {
+  "value": 52.0,
+  "text": "52",
+  "source": "research/phase4/results/s3_all_variants.csv",
+  "expr": "((d.roi<0)&(d.roi_p_holm_all<0.05)).sum()",
+  "fmt": "int"
+ },
+ "NPosROISig": {
+  "value": 0.0,
+  "text": "0",
+  "source": "research/phase4/results/s3_all_variants.csv",
+  "expr": "((d.roi>0)&(d.roi_p_holm_all<0.05)).sum()",
+  "fmt": "int"
+ },
+ "NPosCLVSig": {
+  "value": 27.0,
+  "text": "27",
+  "source": "research/phase4/results/s3_all_variants.csv",
+  "expr": "((d.clv>0)&(d.clv_p_holm_all<0.05)).sum()",
+  "fmt": "int"
+ },
+ "NCFourVariants": {
+  "value": 60.0,
+  "text": "60",
+  "source": "research/phase4/results/s3_all_variants.csv",
+  "expr": "d.strategy.str.startswith('C4').sum()",
+  "fmt": "int"
+ },
+ "NESixVariants": {
+  "value": 16.0,
+  "text": "16",
+  "source": "research/phase4/results/s3_all_variants.csv",
+  "expr": "d.strategy.str.startswith('E6').sum()",
+  "fmt": "int"
+ },
+ "NESevenVariants": {
+  "value": 13.0,
+  "text": "13",
+  "source": "research/phase4/results/s3_all_variants.csv",
+  "expr": "d.strategy.str.startswith('E7').sum()",
+  "fmt": "int"
+ },
+ "NSTwoVariants": {
+  "value": 71.0,
+  "text": "71",
+  "source": "research/phase4/results/s2_consensus_variants.csv",
+  "expr": "len(d)",
+  "fmt": "int"
+ },
+ "NSTwoImpl": {
+  "value": 59.0,
+  "text": "59",
+  "source": "research/phase4/results/s2_consensus_variants.csv",
+  "expr": "(d.family=='implementable').sum()",
+  "fmt": "int"
+ },
+ "STwoSPAROIp": {
+  "value": 0.3785,
+  "text": "0.379",
+  "source": "research/phase4/results/s2_spa.csv",
+  "expr": "d[(d.metric=='roi')&(d.family=='all60')].spa_p_consistent.iloc[0]",
+  "fmt": "p"
+ },
+ "STwoSPAROIpGettable": {
+  "value": 0.7795,
+  "text": "0.779",
+  "source": "research/phase4/results/s2_spa.csv",
+  "expr": "d[(d.metric=='roi')&(d.family=='gettable48')].spa_p_consistent.iloc[0]",
+  "fmt": "p"
+ },
+ "NGettable": {
+  "value": 48.0,
+  "text": "48",
+  "source": "research/phase4/results/s2_spa.csv",
+  "expr": "d[(d.metric=='roi')&(d.family=='gettable48')].K.iloc[0]+1",
+  "fmt": "int"
+ },
+ "BestRealROI": {
+  "value": 0.016093423160275133,
+  "text": "+1.6\\%",
+  "source": "research/phase4/results/s2_consensus_variants.csv",
+  "expr": "d[d.strategy=='1X2|P0|max_cap5|pre'].roi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "BestRealROILo": {
+  "value": -0.006820121915463928,
+  "text": "\\ensuremath{-}0.7\\%",
+  "source": "research/phase4/results/s2_consensus_variants.csv",
+  "expr": "d[d.strategy=='1X2|P0|max_cap5|pre'].roi_lo.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "BestRealROIHi": {
+  "value": 0.039619899706807925,
+  "text": "+4.0\\%",
+  "source": "research/phase4/results/s2_consensus_variants.csv",
+  "expr": "d[d.strategy=='1X2|P0|max_cap5|pre'].roi_hi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "BestRealN": {
+  "value": 10613.0,
+  "text": "10{,}613",
+  "source": "research/phase4/results/s2_consensus_variants.csv",
+  "expr": "d[d.strategy=='1X2|P0|max_cap5|pre'].n_bets.iloc[0]",
+  "fmt": "int"
+ },
+ "OutlierShareMin": {
+  "value": 0.08874255252430228,
+  "text": "9\\%",
+  "source": "research/phase4/results/s2_max_outlier_diagnostics.csv",
+  "expr": "d.share_outlier_bets.min()",
+  "fmt": "pct0"
+ },
+ "OutlierShareMax": {
+  "value": 1.0,
+  "text": "100\\%",
+  "source": "research/phase4/results/s2_max_outlier_diagnostics.csv",
+  "expr": "d.share_outlier_bets.max()",
+  "fmt": "pct0"
+ },
+ "MaxRawPZeroROI": {
+  "value": 131.91,
+  "text": "+131.9",
+  "source": "research/phase4/results/s2_max_outlier_diagnostics.csv",
+  "expr": "d[d.strategy=='1X2|P0|max_raw|pre'].pl_total.iloc[0]",
+  "fmt": "f1s"
+ },
+ "MaxRawPZeroROIFromOutl": {
+  "value": 42.88000000000001,
+  "text": "+42.9",
+  "source": "research/phase4/results/s2_max_outlier_diagnostics.csv",
+  "expr": "d[d.strategy=='1X2|P0|max_raw|pre'].pl_from_outliers.iloc[0]",
+  "fmt": "f1s"
+ },
+ "CSoftDevN": {
+  "value": 1922.0,
+  "text": "1{,}922",
+  "source": "research/phase4/results/s3_backtest_summary.csv",
+  "expr": "d[d.strategy=='C-SOFT'].n_bets.iloc[0]",
+  "fmt": "int"
+ },
+ "CSoftDevCLV": {
+  "value": 0.015080809504617463,
+  "text": "+1.51\\%",
+  "source": "research/phase4/results/s3_backtest_summary.csv",
+  "expr": "d[d.strategy=='C-SOFT'].clv.iloc[0]",
+  "fmt": "pct2s"
+ },
+ "CSoftDevCLVLo": {
+  "value": 0.009736374878500246,
+  "text": "+0.97\\%",
+  "source": "research/phase4/results/s3_backtest_summary.csv",
+  "expr": "d[d.strategy=='C-SOFT'].clv_lo.iloc[0]",
+  "fmt": "pct2s"
+ },
+ "CSoftDevCLVHi": {
+  "value": 0.020504631154488036,
+  "text": "+2.05\\%",
+  "source": "research/phase4/results/s3_backtest_summary.csv",
+  "expr": "d[d.strategy=='C-SOFT'].clv_hi.iloc[0]",
+  "fmt": "pct2s"
+ },
+ "CSoftDevROI": {
+  "value": 0.0018418314255983384,
+  "text": "+0.2\\%",
+  "source": "research/phase4/results/s3_backtest_summary.csv",
+  "expr": "d[d.strategy=='C-SOFT'].roi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "CSoftDevROILo": {
+  "value": -0.06940989776716062,
+  "text": "\\ensuremath{-}6.9\\%",
+  "source": "research/phase4/results/s3_backtest_summary.csv",
+  "expr": "d[d.strategy=='C-SOFT'].roi_lo.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "CSoftDevROIHi": {
+  "value": 0.07454947448920544,
+  "text": "+7.5\\%",
+  "source": "research/phase4/results/s3_backtest_summary.csv",
+  "expr": "d[d.strategy=='C-SOFT'].roi_hi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "CSoftDevOdds": {
+  "value": 3.948283038501561,
+  "text": "3.95",
+  "source": "research/phase4/results/s3_backtest_summary.csv",
+  "expr": "d[d.strategy=='C-SOFT'].avg_odds.iloc[0]",
+  "fmt": "f2"
+ },
+ "CSoftDevCLVShin": {
+  "value": 0.015051265883682953,
+  "text": "+1.51\\%",
+  "source": "research/phase4/results/s2b_clv_robustness.csv",
+  "expr": "d[d.strategy=='1X2|P0|soft_best|pre'].clv_shin_pin.iloc[0]",
+  "fmt": "pct2s"
+ },
+ "CSoftDevCLVProp": {
+  "value": 0.0212535623215598,
+  "text": "+2.13\\%",
+  "source": "research/phase4/results/s2b_clv_robustness.csv",
+  "expr": "d[d.strategy=='1X2|P0|soft_best|pre'].clv_prop_pin.iloc[0]",
+  "fmt": "pct2s"
+ },
+ "CSoftDevCLVAvgClose": {
+  "value": 0.01669750715125222,
+  "text": "+1.67\\%",
+  "source": "research/phase4/results/s2b_clv_robustness.csv",
+  "expr": "d[d.strategy=='1X2|P0|soft_best|pre'].clv_power_avgclose.iloc[0]",
+  "fmt": "pct2s"
+ },
+ "HDisDevN": {
+  "value": 2508.0,
+  "text": "2{,}508",
+  "source": "research/phase4/results/s3_backtest_summary.csv",
+  "expr": "d[d.strategy=='H-DISAGREE'].n_bets.iloc[0]",
+  "fmt": "int"
+ },
+ "HDisDevROI": {
+  "value": 0.044611244019138754,
+  "text": "+4.5\\%",
+  "source": "research/phase4/results/s3_backtest_summary.csv",
+  "expr": "d[d.strategy=='H-DISAGREE'].roi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "HDisDevROILo": {
+  "value": 0.003010150487668957,
+  "text": "+0.3\\%",
+  "source": "research/phase4/results/s3_backtest_summary.csv",
+  "expr": "d[d.strategy=='H-DISAGREE'].roi_lo.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "HDisDevROIHi": {
+  "value": 0.08406007343942723,
+  "text": "+8.4\\%",
+  "source": "research/phase4/results/s3_backtest_summary.csv",
+  "expr": "d[d.strategy=='H-DISAGREE'].roi_hi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "HDisDevCLV": {
+  "value": -0.01640628031668331,
+  "text": "\\ensuremath{-}1.6\\%",
+  "source": "research/phase4/results/s3_backtest_summary.csv",
+  "expr": "d[d.strategy=='H-DISAGREE'].clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "HDisDevCLVLo": {
+  "value": -0.01983605974788778,
+  "text": "\\ensuremath{-}2.0\\%",
+  "source": "research/phase4/results/s3_backtest_summary.csv",
+  "expr": "d[d.strategy=='H-DISAGREE'].clv_lo.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "HDisDevCLVHi": {
+  "value": -0.012948285298495212,
+  "text": "\\ensuremath{-}1.3\\%",
+  "source": "research/phase4/results/s3_backtest_summary.csv",
+  "expr": "d[d.strategy=='H-DISAGREE'].clv_hi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "FavDevCLV": {
+  "value": -0.008758737217173912,
+  "text": "\\ensuremath{-}0.9\\%",
+  "source": "research/phase4/results/s3_backtest_summary.csv",
+  "expr": "d[d.strategy=='REF-FAV'].clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "FavDevROI": {
+  "value": -0.008207471264367827,
+  "text": "\\ensuremath{-}0.8\\%",
+  "source": "research/phase4/results/s3_backtest_summary.csv",
+  "expr": "d[d.strategy=='REF-FAV'].roi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "CFourAllCLV": {
+  "value": -0.03239177262038785,
+  "text": "\\ensuremath{-}3.2\\%",
+  "source": "research/phase3/results/c4_clv.csv",
+  "expr": "d[(d.model=='ALL_OUTCOMES')&(d.market=='1X2')&(d.price=='pinnacle_pre')].mean_fair_clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "CFourAllN": {
+  "value": 65127.0,
+  "text": "65{,}127",
+  "source": "research/phase3/results/c4_clv.csv",
+  "expr": "d[(d.model=='ALL_OUTCOMES')&(d.market=='1X2')&(d.price=='pinnacle_pre')].n_bets.iloc[0]",
+  "fmt": "int"
+ },
+ "PlcHDisRand": {
+  "value": -0.031179780568718736,
+  "text": "\\ensuremath{-}3.1\\%",
+  "source": "paper/generated/data/dev_placebo.csv",
+  "expr": "d[(d.strategy=='H-DISAGREE')&(d.placebo=='random_outcome')].clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "PlcCSoftRand": {
+  "value": -0.034823725364996685,
+  "text": "\\ensuremath{-}3.5\\%",
+  "source": "paper/generated/data/dev_placebo.csv",
+  "expr": "d[(d.strategy=='C-SOFT')&(d.placebo=='random_outcome')].clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "PlcCSoftAll": {
+  "value": -0.04143462941900956,
+  "text": "\\ensuremath{-}4.1\\%",
+  "source": "paper/generated/data/dev_placebo.csv",
+  "expr": "d[(d.strategy=='C-SOFT')&(d.placebo=='all_outcomes_all_matches')].clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "PlcCSoftAllN": {
+  "value": 44097.0,
+  "text": "44{,}097",
+  "source": "paper/generated/data/dev_placebo.csv",
+  "expr": "d[(d.strategy=='C-SOFT')&(d.placebo=='all_outcomes_all_matches')].n.iloc[0]",
+  "fmt": "int"
+ },
+ "DevMCHDisFiveBoot": {
+  "value": 0.535,
+  "text": "54\\%",
+  "source": "research/phase4/results/s3_backtest_monte_carlo.csv",
+  "expr": "d[(d.strategy=='H-DISAGREE')&(d.rule=='fixed_5')&(d['mode']=='bootstrap')&(d.horizon_bets==209)].risk_of_ruin.iloc[0]",
+  "fmt": "pct0"
+ },
+ "CSoftExpBets": {
+  "value": 768.0,
+  "text": "768",
+  "source": "research/phase4/results/s3_backtest_holdout_power.csv",
+  "expr": "d[d.strategy=='C-SOFT'].holdout_bets_expected.iloc[0]",
+  "fmt": "int"
+ },
+ "HDisExpBets": {
+  "value": 418.0,
+  "text": "418",
+  "source": "research/phase4/results/s3_backtest_holdout_power.csv",
+  "expr": "d[d.strategy=='H-DISAGREE'].holdout_bets_expected.iloc[0]",
+  "fmt": "int"
+ },
+ "CSoftPowerDev": {
+  "value": 0.9273625396862883,
+  "text": "93\\%",
+  "source": "research/phase4/results/s3_backtest_holdout_power.csv",
+  "expr": "d[d.strategy=='C-SOFT'].power_clv_obs.iloc[0]",
+  "fmt": "pct0"
+ },
+ "HDisPowerOne": {
+  "value": 0.6127670456980788,
+  "text": "61\\%",
+  "source": "research/phase4/results/s3_backtest_holdout_power.csv",
+  "expr": "d[d.strategy=='H-DISAGREE'].power_clv_1pct.iloc[0]",
+  "fmt": "pct0"
+ },
+ "HDisPowerTwo": {
+  "value": 0.9943461051082326,
+  "text": "99\\%",
+  "source": "research/phase4/results/s3_backtest_holdout_power.csv",
+  "expr": "d[d.strategy=='H-DISAGREE'].power_clv_2pct.iloc[0]",
+  "fmt": "pct0"
+ },
+ "HDisPowerROIFour": {
+  "value": 0.12108198741888154,
+  "text": "12\\%",
+  "source": "research/phase4/results/s3_backtest_holdout_power.csv",
+  "expr": "d[d.strategy=='H-DISAGREE'].power_roi_4pct.iloc[0]",
+  "fmt": "pct0"
+ },
+ "HoTOneN": {
+  "value": 3504.0,
+  "text": "3{,}504",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['n_matches']",
+  "fmt": "int"
+ },
+ "HoTOneNPin": {
+  "value": 2650.0,
+  "text": "2{,}650",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['benchmark_sources']['pinnacle_closing']",
+  "fmt": "int"
+ },
+ "HoTOneNBfx": {
+  "value": 743.0,
+  "text": "743",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['benchmark_sources']['betfair_exchange_closing']",
+  "fmt": "int"
+ },
+ "HoTOneNAvg": {
+  "value": 111.0,
+  "text": "111",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['benchmark_sources']['market_avg_closing']",
+  "fmt": "int"
+ },
+ "HoTOneB": {
+  "value": -0.23235918701467936,
+  "text": "\\ensuremath{-}0.23",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['b']",
+  "fmt": "f2s"
+ },
+ "HoTOneBthree": {
+  "value": -0.23235918701467936,
+  "text": "\\ensuremath{-}0.232",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['b']",
+  "fmt": "f3s"
+ },
+ "HoTOneBSE": {
+  "value": 0.12997849046458293,
+  "text": "0.130",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['b_se']",
+  "fmt": "f3"
+ },
+ "HoTOneBLo": {
+  "value": -0.4871123490996052,
+  "text": "\\ensuremath{-}0.49",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['b_ci95'][0]",
+  "fmt": "f2s"
+ },
+ "HoTOneBHi": {
+  "value": 0.022393975070246458,
+  "text": "+0.02",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['b_ci95'][1]",
+  "fmt": "f2s"
+ },
+ "HoTOneZ": {
+  "value": -1.7876741465773027,
+  "text": "\\ensuremath{-}1.79",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['z']",
+  "fmt": "f2s"
+ },
+ "HoTOneP": {
+  "value": 0.963085702410687,
+  "text": "0.963",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['p_one_sided']",
+  "fmt": "p"
+ },
+ "HoTOneHolm": {
+  "value": 1.0,
+  "text": "1.000",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['holm_adjusted_p']['test1']",
+  "fmt": "p"
+ },
+ "HoTOneA": {
+  "value": 1.2635199910437445,
+  "text": "1.26",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['a']",
+  "fmt": "f2"
+ },
+ "HoTOneDLL": {
+  "value": 0.017755757047499335,
+  "text": "+0.0178",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['raw_dLL_ens_minus_market']['mean_diff']",
+  "fmt": "f4s"
+ },
+ "HoTOneDLLLo": {
+  "value": 0.012134644147566624,
+  "text": "+0.0121",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['raw_dLL_ens_minus_market']['ci_low']",
+  "fmt": "f4s"
+ },
+ "HoTOneDLLHi": {
+  "value": 0.022939069947416683,
+  "text": "+0.0229",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['raw_dLL_ens_minus_market']['ci_high']",
+  "fmt": "f4s"
+ },
+ "HoTOneFrozen": {
+  "value": -0.00032107895695995174,
+  "text": "\\ensuremath{-}0.0003",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['frozen_blend_minus_frozen_recal']['mean_diff']",
+  "fmt": "f4s"
+ },
+ "HoTOneFrozenLo": {
+  "value": -0.0008758861515740285,
+  "text": "\\ensuremath{-}0.0009",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['frozen_blend_minus_frozen_recal']['ci_low']",
+  "fmt": "f4s"
+ },
+ "HoTOneFrozenHi": {
+  "value": 0.00027156106425415844,
+  "text": "+0.0003",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['frozen_blend_minus_frozen_recal']['ci_high']",
+  "fmt": "f4s"
+ },
+ "HoTOneOU": {
+  "value": 0.0079802630262062,
+  "text": "+0.0080",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['ou25_raw_dLL_ens_minus_market']['mean_diff']",
+  "fmt": "f4s"
+ },
+ "HoTOneOULo": {
+  "value": 0.0045360477914458235,
+  "text": "+0.0045",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['ou25_raw_dLL_ens_minus_market']['ci_low']",
+  "fmt": "f4s"
+ },
+ "HoTOneOUHi": {
+  "value": 0.011342336305693255,
+  "text": "+0.0113",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['ou25_raw_dLL_ens_minus_market']['ci_high']",
+  "fmt": "f4s"
+ },
+ "HoTOneDLLPin": {
+  "value": 0.01914,
+  "text": "+0.0191",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['raw_dLL_by_benchmark_source']['pinnacle_closing']['mean']",
+  "fmt": "f4s"
+ },
+ "HoTOneDLLBfx": {
+  "value": 0.01364,
+  "text": "+0.0136",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['raw_dLL_by_benchmark_source']['betfair_exchange_closing']['mean']",
+  "fmt": "f4s"
+ },
+ "HoTOneSharpN": {
+  "value": 2649.0,
+  "text": "2{,}649",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['sharpness_common_matches']['n']",
+  "fmt": "int"
+ },
+ "HoTOneSharpPin": {
+  "value": 0.961342291082788,
+  "text": "0.9613",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['sharpness_common_matches']['pinnacle']",
+  "fmt": "f4"
+ },
+ "HoTOneSharpBfx": {
+  "value": 0.9608989815588929,
+  "text": "0.9609",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['sharpness_common_matches']['betfair_exchange']",
+  "fmt": "f4"
+ },
+ "HoTOneSharpAvg": {
+  "value": 0.9605782992130232,
+  "text": "0.9606",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test1']['sharpness_common_matches']['market_avg']",
+  "fmt": "f4"
+ },
+ "HoTwoN": {
+  "value": 352.0,
+  "text": "352",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test2']['n_bets']",
+  "fmt": "int"
+ },
+ "HoTwoWeeks": {
+  "value": 73.0,
+  "text": "73",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test2']['clv_test']['clusters']",
+  "fmt": "int"
+ },
+ "HoTwoCLV": {
+  "value": -0.031336020406345276,
+  "text": "\\ensuremath{-}3.1\\%",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test2']['clv_test']['mean']",
+  "fmt": "pct1s"
+ },
+ "HoTwoCLVLo": {
+  "value": -0.041057558279157,
+  "text": "\\ensuremath{-}4.1\\%",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test2']['clv_test']['ci_lo']",
+  "fmt": "pct1s"
+ },
+ "HoTwoCLVHi": {
+  "value": -0.02173516687688758,
+  "text": "\\ensuremath{-}2.2\\%",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test2']['clv_test']['ci_hi']",
+  "fmt": "pct1s"
+ },
+ "HoTwoCLVSE": {
+  "value": 0.004922637603005862,
+  "text": "0.49\\%",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test2']['clv_test']['se']",
+  "fmt": "pct2"
+ },
+ "HoTwoCLVt": {
+  "value": -6.365697200056098,
+  "text": "\\ensuremath{-}6.37",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test2']['clv_test']['t']",
+  "fmt": "f2s"
+ },
+ "HoTwoP": {
+  "value": 0.9999999920193848,
+  "text": "1.000",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test2']['clv_test']['p_one_sided']",
+  "fmt": "p"
+ },
+ "HoTwoHolm": {
+  "value": 1.0,
+  "text": "1.000",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['holm_adjusted_p']['test2']",
+  "fmt": "p"
+ },
+ "HoTwoROI": {
+  "value": 0.07164772727272727,
+  "text": "+7.2\\%",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test2']['summary']['roi']",
+  "fmt": "pct1s"
+ },
+ "HoTwoROILo": {
+  "value": -0.03071095687331536,
+  "text": "\\ensuremath{-}3.1\\%",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test2']['summary']['roi_lo']",
+  "fmt": "pct1s"
+ },
+ "HoTwoROIHi": {
+  "value": 0.17371269069412662,
+  "text": "+17.4\\%",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test2']['summary']['roi_hi']",
+  "fmt": "pct1s"
+ },
+ "HoTwoROIP": {
+  "value": 0.18141953289191762,
+  "text": "0.181",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test2']['summary']['roi_p']",
+  "fmt": "p"
+ },
+ "HoTwoOdds": {
+  "value": 2.150625,
+  "text": "2.15",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test2']['summary']['avg_odds']",
+  "fmt": "f2"
+ },
+ "HoTwoWinRate": {
+  "value": 0.5397727272727273,
+  "text": "54.0\\%",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test2']['summary']['win_rate']",
+  "fmt": "pct1"
+ },
+ "HoTwoBEWinRate": {
+  "value": 0.5157988192269166,
+  "text": "51.6\\%",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test2']['summary']['breakeven_win_rate']",
+  "fmt": "pct1"
+ },
+ "HoTwoNPinClose": {
+  "value": 249.0,
+  "text": "249",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test2']['close_sources']['pinnacle_closing']",
+  "fmt": "int"
+ },
+ "HoThreeN": {
+  "value": 1373.0,
+  "text": "1{,}373",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test3']['n_bets']",
+  "fmt": "int"
+ },
+ "HoThreeWeeks": {
+  "value": 76.0,
+  "text": "76",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test3']['clv_test']['clusters']",
+  "fmt": "int"
+ },
+ "HoThreeCLV": {
+  "value": 0.011869830945602837,
+  "text": "+1.19\\%",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test3']['clv_test']['mean']",
+  "fmt": "pct2s"
+ },
+ "HoThreeCLVLo": {
+  "value": 0.007507031152732227,
+  "text": "+0.75\\%",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test3']['clv_test']['ci_lo']",
+  "fmt": "pct2s"
+ },
+ "HoThreeCLVHi": {
+  "value": 0.0158054882994281,
+  "text": "+1.58\\%",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test3']['clv_test']['ci_hi']",
+  "fmt": "pct2s"
+ },
+ "HoThreeCLVSE": {
+  "value": 0.0021460643815046586,
+  "text": "0.21\\%",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test3']['clv_test']['se']",
+  "fmt": "pct2"
+ },
+ "HoThreeCLVt": {
+  "value": 5.530976166372327,
+  "text": "+5.53",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test3']['clv_test']['t']",
+  "fmt": "f2s"
+ },
+ "HoThreeP": {
+  "value": 2.2219456994829715e-07,
+  "text": "\\ensuremath{2.2\\times10^{-7}}",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test3']['clv_test']['p_one_sided']",
+  "fmt": "p"
+ },
+ "HoThreeHolm": {
+  "value": 6.665837098448914e-07,
+  "text": "\\ensuremath{6.7\\times10^{-7}}",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['holm_adjusted_p']['test3']",
+  "fmt": "p"
+ },
+ "HoThreeROI": {
+  "value": 0.020145666423889295,
+  "text": "+2.0\\%",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test3']['summary']['roi']",
+  "fmt": "pct1s"
+ },
+ "HoThreeROILo": {
+  "value": -0.032511449259533844,
+  "text": "\\ensuremath{-}3.3\\%",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test3']['summary']['roi_lo']",
+  "fmt": "pct1s"
+ },
+ "HoThreeROIHi": {
+  "value": 0.0738899477185805,
+  "text": "+7.4\\%",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test3']['summary']['roi_hi']",
+  "fmt": "pct1s"
+ },
+ "HoThreeROIP": {
+  "value": 0.48599467520760414,
+  "text": "0.486",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test3']['summary']['roi_p']",
+  "fmt": "p"
+ },
+ "HoThreeOdds": {
+  "value": 2.574974508375819,
+  "text": "2.57",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test3']['summary']['avg_odds']",
+  "fmt": "f2"
+ },
+ "HoThreeWinRate": {
+  "value": 0.526584122359796,
+  "text": "52.7\\%",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test3']['summary']['win_rate']",
+  "fmt": "pct1"
+ },
+ "HoThreeBEWinRate": {
+  "value": 0.5140826154727243,
+  "text": "51.4\\%",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test3']['summary']['breakeven_win_rate']",
+  "fmt": "pct1"
+ },
+ "HoThreeNPinClose": {
+  "value": 1183.0,
+  "text": "1{,}183",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test3']['close_sources']['pinnacle_closing']",
+  "fmt": "int"
+ },
+ "HoThreeNOneX": {
+  "value": 826.0,
+  "text": "826",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test3']['price_books']['1xbet']",
+  "fmt": "int"
+ },
+ "HoThreeShareOneX": {
+  "value": 0.6016023306627822,
+  "text": "60\\%",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test3']['price_books']['1xbet']/d['results']['test3']['n_bets']",
+  "fmt": "pct0"
+ },
+ "HoTwoNSeasonOne": {
+  "value": 163.0,
+  "text": "163",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test2']['by_season']['2425']['n']",
+  "fmt": "int"
+ },
+ "HoTwoNSeasonTwo": {
+  "value": 189.0,
+  "text": "189",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "d['results']['test2']['by_season']['2526']['n']",
+  "fmt": "int"
+ },
+ "MCTwoFiveBootRuin": {
+  "value": 0.451,
+  "text": "45.1\\%",
+  "source": "research/phase4/results/holdout/test2_monte_carlo.csv",
+  "expr": "d[(d.rule=='fixed_5')&(d['mode']=='bootstrap')].risk_of_ruin.iloc[0]",
+  "fmt": "pct1"
+ },
+ "MCTwoFiveBootLoss": {
+  "value": 0.4545,
+  "text": "45\\%",
+  "source": "research/phase4/results/holdout/test2_monte_carlo.csv",
+  "expr": "d[(d.rule=='fixed_5')&(d['mode']=='bootstrap')].p_loss.iloc[0]",
+  "fmt": "pct0"
+ },
+ "MCTwoFiveBootMed": {
+  "value": 92.87500000000009,
+  "text": "\\$92.88",
+  "source": "research/phase4/results/holdout/test2_monte_carlo.csv",
+  "expr": "d[(d.rule=='fixed_5')&(d['mode']=='bootstrap')].final_median.iloc[0]",
+  "fmt": "usd"
+ },
+ "MCTwoFiveMktRuin": {
+  "value": 0.877,
+  "text": "87.7\\%",
+  "source": "research/phase4/results/holdout/test2_monte_carlo.csv",
+  "expr": "d[(d.rule=='fixed_5')&(d['mode']=='market')].risk_of_ruin.iloc[0]",
+  "fmt": "pct1"
+ },
+ "MCTwoFiveMktLoss": {
+  "value": 0.8835,
+  "text": "88\\%",
+  "source": "research/phase4/results/holdout/test2_monte_carlo.csv",
+  "expr": "d[(d.rule=='fixed_5')&(d['mode']=='market')].p_loss.iloc[0]",
+  "fmt": "pct0"
+ },
+ "MCTwoFiveMktMed": {
+  "value": 3.200000000000003,
+  "text": "\\$3.20",
+  "source": "research/phase4/results/holdout/test2_monte_carlo.csv",
+  "expr": "d[(d.rule=='fixed_5')&(d['mode']=='market')].final_median.iloc[0]",
+  "fmt": "usd"
+ },
+ "MCTwoOneBootRuin": {
+  "value": 0.0,
+  "text": "0.0\\%",
+  "source": "research/phase4/results/holdout/test2_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_1pct')&(d['mode']=='bootstrap')].risk_of_ruin.iloc[0]",
+  "fmt": "pct1"
+ },
+ "MCTwoOneBootLoss": {
+  "value": 0.0895,
+  "text": "9\\%",
+  "source": "research/phase4/results/holdout/test2_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_1pct')&(d['mode']=='bootstrap')].p_loss.iloc[0]",
+  "fmt": "pct0"
+ },
+ "MCTwoOneBootMed": {
+  "value": 37.456500000000204,
+  "text": "\\$37.46",
+  "source": "research/phase4/results/holdout/test2_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_1pct')&(d['mode']=='bootstrap')].final_median.iloc[0]",
+  "fmt": "usd"
+ },
+ "MCTwoOneMktRuin": {
+  "value": 0.0,
+  "text": "0.0\\%",
+  "source": "research/phase4/results/holdout/test2_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_1pct')&(d['mode']=='market')].risk_of_ruin.iloc[0]",
+  "fmt": "pct1"
+ },
+ "MCTwoOneMktLoss": {
+  "value": 0.7135,
+  "text": "71\\%",
+  "source": "research/phase4/results/holdout/test2_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_1pct')&(d['mode']=='market')].p_loss.iloc[0]",
+  "fmt": "pct0"
+ },
+ "MCTwoOneMktMed": {
+  "value": 26.440499999999883,
+  "text": "\\$26.44",
+  "source": "research/phase4/results/holdout/test2_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_1pct')&(d['mode']=='market')].final_median.iloc[0]",
+  "fmt": "usd"
+ },
+ "MCTwoTwoPctBootRuin": {
+  "value": 0.0,
+  "text": "0.0\\%",
+  "source": "research/phase4/results/holdout/test2_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_2pct')&(d['mode']=='bootstrap')].risk_of_ruin.iloc[0]",
+  "fmt": "pct1"
+ },
+ "MCTwoTwoPctBootLoss": {
+  "value": 0.0895,
+  "text": "9\\%",
+  "source": "research/phase4/results/holdout/test2_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_2pct')&(d['mode']=='bootstrap')].p_loss.iloc[0]",
+  "fmt": "pct0"
+ },
+ "MCTwoTwoPctBootMed": {
+  "value": 44.912999999999755,
+  "text": "\\$44.91",
+  "source": "research/phase4/results/holdout/test2_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_2pct')&(d['mode']=='bootstrap')].final_median.iloc[0]",
+  "fmt": "usd"
+ },
+ "MCTwoTwoPctMktRuin": {
+  "value": 0.0425,
+  "text": "4.2\\%",
+  "source": "research/phase4/results/holdout/test2_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_2pct')&(d['mode']=='market')].risk_of_ruin.iloc[0]",
+  "fmt": "pct1"
+ },
+ "MCTwoTwoPctMktLoss": {
+  "value": 0.7135,
+  "text": "71\\%",
+  "source": "research/phase4/results/holdout/test2_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_2pct')&(d['mode']=='market')].p_loss.iloc[0]",
+  "fmt": "pct0"
+ },
+ "MCTwoTwoPctMktMed": {
+  "value": 22.880999999999723,
+  "text": "\\$22.88",
+  "source": "research/phase4/results/holdout/test2_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_2pct')&(d['mode']=='market')].final_median.iloc[0]",
+  "fmt": "usd"
+ },
+ "MCThreeFiveBootRuin": {
+  "value": 0.821,
+  "text": "82.1\\%",
+  "source": "research/phase4/results/holdout/test3_monte_carlo.csv",
+  "expr": "d[(d.rule=='fixed_5')&(d['mode']=='bootstrap')].risk_of_ruin.iloc[0]",
+  "fmt": "pct1"
+ },
+ "MCThreeFiveBootLoss": {
+  "value": 0.8215,
+  "text": "82\\%",
+  "source": "research/phase4/results/holdout/test3_monte_carlo.csv",
+  "expr": "d[(d.rule=='fixed_5')&(d['mode']=='bootstrap')].p_loss.iloc[0]",
+  "fmt": "pct0"
+ },
+ "MCThreeFiveBootMed": {
+  "value": 3.600000000000014,
+  "text": "\\$3.60",
+  "source": "research/phase4/results/holdout/test3_monte_carlo.csv",
+  "expr": "d[(d.rule=='fixed_5')&(d['mode']=='bootstrap')].final_median.iloc[0]",
+  "fmt": "usd"
+ },
+ "MCThreeFiveMktRuin": {
+  "value": 0.876,
+  "text": "87.6\\%",
+  "source": "research/phase4/results/holdout/test3_monte_carlo.csv",
+  "expr": "d[(d.rule=='fixed_5')&(d['mode']=='market')].risk_of_ruin.iloc[0]",
+  "fmt": "pct1"
+ },
+ "MCThreeFiveMktLoss": {
+  "value": 0.876,
+  "text": "88\\%",
+  "source": "research/phase4/results/holdout/test3_monte_carlo.csv",
+  "expr": "d[(d.rule=='fixed_5')&(d['mode']=='market')].p_loss.iloc[0]",
+  "fmt": "pct0"
+ },
+ "MCThreeFiveMktMed": {
+  "value": 3.2500000000000018,
+  "text": "\\$3.25",
+  "source": "research/phase4/results/holdout/test3_monte_carlo.csv",
+  "expr": "d[(d.rule=='fixed_5')&(d['mode']=='market')].final_median.iloc[0]",
+  "fmt": "usd"
+ },
+ "MCThreeOneBootRuin": {
+  "value": 0.001,
+  "text": "0.1\\%",
+  "source": "research/phase4/results/holdout/test3_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_1pct')&(d['mode']=='bootstrap')].risk_of_ruin.iloc[0]",
+  "fmt": "pct1"
+ },
+ "MCThreeOneBootLoss": {
+  "value": 0.2325,
+  "text": "23\\%",
+  "source": "research/phase4/results/holdout/test3_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_1pct')&(d['mode']=='bootstrap')].p_loss.iloc[0]",
+  "fmt": "pct0"
+ },
+ "MCThreeOneBootMed": {
+  "value": 38.1375000000011,
+  "text": "\\$38.14",
+  "source": "research/phase4/results/holdout/test3_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_1pct')&(d['mode']=='bootstrap')].final_median.iloc[0]",
+  "fmt": "usd"
+ },
+ "MCThreeOneMktRuin": {
+  "value": 0.01,
+  "text": "1.0\\%",
+  "source": "research/phase4/results/holdout/test3_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_1pct')&(d['mode']=='market')].risk_of_ruin.iloc[0]",
+  "fmt": "pct1"
+ },
+ "MCThreeOneMktLoss": {
+  "value": 0.3675,
+  "text": "37\\%",
+  "source": "research/phase4/results/holdout/test3_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_1pct')&(d['mode']=='market')].p_loss.iloc[0]",
+  "fmt": "pct0"
+ },
+ "MCThreeOneMktMed": {
+  "value": 34.672500000000696,
+  "text": "\\$34.67",
+  "source": "research/phase4/results/holdout/test3_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_1pct')&(d['mode']=='market')].final_median.iloc[0]",
+  "fmt": "usd"
+ },
+ "MCThreeTwoPctBootRuin": {
+  "value": 0.0625,
+  "text": "6.2\\%",
+  "source": "research/phase4/results/holdout/test3_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_2pct')&(d['mode']=='bootstrap')].risk_of_ruin.iloc[0]",
+  "fmt": "pct1"
+ },
+ "MCThreeTwoPctBootLoss": {
+  "value": 0.2365,
+  "text": "24\\%",
+  "source": "research/phase4/results/holdout/test3_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_2pct')&(d['mode']=='bootstrap')].p_loss.iloc[0]",
+  "fmt": "pct0"
+ },
+ "MCThreeTwoPctBootMed": {
+  "value": 46.27499999999904,
+  "text": "\\$46.27",
+  "source": "research/phase4/results/holdout/test3_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_2pct')&(d['mode']=='bootstrap')].final_median.iloc[0]",
+  "fmt": "usd"
+ },
+ "MCThreeTwoPctMktRuin": {
+  "value": 0.1845,
+  "text": "18.4\\%",
+  "source": "research/phase4/results/holdout/test3_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_2pct')&(d['mode']=='market')].risk_of_ruin.iloc[0]",
+  "fmt": "pct1"
+ },
+ "MCThreeTwoPctMktLoss": {
+  "value": 0.3855,
+  "text": "39\\%",
+  "source": "research/phase4/results/holdout/test3_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_2pct')&(d['mode']=='market')].p_loss.iloc[0]",
+  "fmt": "pct0"
+ },
+ "MCThreeTwoPctMktMed": {
+  "value": 38.873999999999036,
+  "text": "\\$38.87",
+  "source": "research/phase4/results/holdout/test3_monte_carlo.csv",
+  "expr": "d[(d.rule=='flat_2pct')&(d['mode']=='market')].final_median.iloc[0]",
+  "fmt": "usd"
+ },
+ "PathTwoFiveRuinAt": {
+  "value": 22.0,
+  "text": "22",
+  "source": "research/phase4/results/holdout/test2_paths.csv",
+  "expr": "d[d.rule=='fixed_5'].ruined_at_bet.iloc[0]",
+  "fmt": "int"
+ },
+ "PathTwoFiveFinal": {
+  "value": 2.0500000000000043,
+  "text": "\\$2.05",
+  "source": "research/phase4/results/holdout/test2_paths.csv",
+  "expr": "d[d.rule=='fixed_5'].final.iloc[0]",
+  "fmt": "usd"
+ },
+ "PathTwoOneFinal": {
+  "value": 37.56600000000018,
+  "text": "\\$37.57",
+  "source": "research/phase4/results/holdout/test2_paths.csv",
+  "expr": "d[d.rule=='flat_1pct'].final.iloc[0]",
+  "fmt": "usd"
+ },
+ "PathTwoOneProfit": {
+  "value": 7.56600000000018,
+  "text": "\\$7.57",
+  "source": "research/phase4/results/holdout/test2_paths.csv",
+  "expr": "d[d.rule=='flat_1pct'].profit.iloc[0]",
+  "fmt": "usd"
+ },
+ "PathTwoOneDD": {
+  "value": 0.1423000000000009,
+  "text": "14\\%",
+  "source": "research/phase4/results/holdout/test2_paths.csv",
+  "expr": "d[d.rule=='flat_1pct'].max_dd_pct.iloc[0]",
+  "fmt": "pct0"
+ },
+ "PathTwoTwoFinal": {
+  "value": 45.13199999999976,
+  "text": "\\$45.13",
+  "source": "research/phase4/results/holdout/test2_paths.csv",
+  "expr": "d[d.rule=='flat_2pct'].final.iloc[0]",
+  "fmt": "usd"
+ },
+ "PathThreeFiveRuinAt": {
+  "value": 18.0,
+  "text": "18",
+  "source": "research/phase4/results/holdout/test3_paths.csv",
+  "expr": "d[d.rule=='fixed_5'].ruined_at_bet.iloc[0]",
+  "fmt": "int"
+ },
+ "PathThreeFiveFinal": {
+  "value": 4.2499999999999964,
+  "text": "\\$4.25",
+  "source": "research/phase4/results/holdout/test3_paths.csv",
+  "expr": "d[d.rule=='fixed_5'].final.iloc[0]",
+  "fmt": "usd"
+ },
+ "PathThreeOneFinal": {
+  "value": 38.298000000000414,
+  "text": "\\$38.30",
+  "source": "research/phase4/results/holdout/test3_paths.csv",
+  "expr": "d[d.rule=='flat_1pct'].final.iloc[0]",
+  "fmt": "usd"
+ },
+ "PathThreeOneProfit": {
+  "value": 8.298000000000414,
+  "text": "\\$8.30",
+  "source": "research/phase4/results/holdout/test3_paths.csv",
+  "expr": "d[d.rule=='flat_1pct'].profit.iloc[0]",
+  "fmt": "usd"
+ },
+ "PathThreeOneDD": {
+  "value": 0.3593070168499292,
+  "text": "36\\%",
+  "source": "research/phase4/results/holdout/test3_paths.csv",
+  "expr": "d[d.rule=='flat_1pct'].max_dd_pct.iloc[0]",
+  "fmt": "pct0"
+ },
+ "PathThreeTwoFinal": {
+  "value": 46.59599999999897,
+  "text": "\\$46.60",
+  "source": "research/phase4/results/holdout/test3_paths.csv",
+  "expr": "d[d.rule=='flat_2pct'].final.iloc[0]",
+  "fmt": "usd"
+ },
+ "XpSOneN": {
+  "value": 1032.0,
+  "text": "1{,}032",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='season')&(d.key=='2425')].n.iloc[0]",
+  "fmt": "int"
+ },
+ "XpSOneCLV": {
+  "value": 0.014019952502935418,
+  "text": "+1.4\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='season')&(d.key=='2425')].clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpSOneCLVLo": {
+  "value": 0.008795120598342273,
+  "text": "+0.9\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='season')&(d.key=='2425')].clv_lo.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpSOneCLVHi": {
+  "value": 0.018968399407382045,
+  "text": "+1.9\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='season')&(d.key=='2425')].clv_hi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpTwoSOneCLV": {
+  "value": -0.026697513171553028,
+  "text": "\\ensuremath{-}2.7\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='H-DISAGREE')&(d.by=='season')&(d.key=='2425')].clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpSTwoN": {
+  "value": 341.0,
+  "text": "341",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='season')&(d.key=='2526')].n.iloc[0]",
+  "fmt": "int"
+ },
+ "XpSTwoCLV": {
+  "value": 0.005362718197311869,
+  "text": "+0.5\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='season')&(d.key=='2526')].clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpSTwoCLVLo": {
+  "value": -0.0013033315705144953,
+  "text": "\\ensuremath{-}0.1\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='season')&(d.key=='2526')].clv_lo.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpSTwoCLVHi": {
+  "value": 0.012259265602168954,
+  "text": "+1.2\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='season')&(d.key=='2526')].clv_hi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpTwoSTwoCLV": {
+  "value": -0.03533642611677457,
+  "text": "\\ensuremath{-}3.5\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='H-DISAGREE')&(d.by=='season')&(d.key=='2526')].clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpBenchPinN": {
+  "value": 1183.0,
+  "text": "1{,}183",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='close_source')&(d.key=='pinnacle_closing')].n.iloc[0]",
+  "fmt": "int"
+ },
+ "XpBenchPinCLV": {
+  "value": 0.0135498328625383,
+  "text": "+1.4\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='close_source')&(d.key=='pinnacle_closing')].clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpBenchPinCLVLo": {
+  "value": 0.008832795813403104,
+  "text": "+0.9\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='close_source')&(d.key=='pinnacle_closing')].clv_lo.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpBenchPinCLVHi": {
+  "value": 0.018033841546270357,
+  "text": "+1.8\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='close_source')&(d.key=='pinnacle_closing')].clv_hi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpBenchBfxN": {
+  "value": 159.0,
+  "text": "159",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='close_source')&(d.key=='betfair_exchange_closing')].n.iloc[0]",
+  "fmt": "int"
+ },
+ "XpBenchBfxCLV": {
+  "value": 1.0262370063080685e-05,
+  "text": "+0.0\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='close_source')&(d.key=='betfair_exchange_closing')].clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpBenchBfxCLVLo": {
+  "value": -0.00914872397398068,
+  "text": "\\ensuremath{-}0.9\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='close_source')&(d.key=='betfair_exchange_closing')].clv_lo.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpBenchBfxCLVHi": {
+  "value": 0.008013646384128914,
+  "text": "+0.8\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='close_source')&(d.key=='betfair_exchange_closing')].clv_hi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpBenchAvgN": {
+  "value": 31.0,
+  "text": "31",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='close_source')&(d.key=='market_avg_closing')].n.iloc[0]",
+  "fmt": "int"
+ },
+ "XpBenchAvgCLV": {
+  "value": 0.00858689984160838,
+  "text": "+0.9\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='close_source')&(d.key=='market_avg_closing')].clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpBenchAvgCLVLo": {
+  "value": 0.0010440800125314101,
+  "text": "+0.1\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='close_source')&(d.key=='market_avg_closing')].clv_lo.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpBenchAvgCLVHi": {
+  "value": 0.018192241036110886,
+  "text": "+1.8\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='close_source')&(d.key=='market_avg_closing')].clv_hi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpBookOneXN": {
+  "value": 826.0,
+  "text": "826",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='price_book')&(d.key=='1xbet')].n.iloc[0]",
+  "fmt": "int"
+ },
+ "XpBookOneXCLV": {
+  "value": 0.017667299675353996,
+  "text": "+1.8\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='price_book')&(d.key=='1xbet')].clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpBookOneXCLVLo": {
+  "value": 0.012777747190204422,
+  "text": "+1.3\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='price_book')&(d.key=='1xbet')].clv_lo.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpBookOneXCLVHi": {
+  "value": 0.022191798848797153,
+  "text": "+2.2\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='price_book')&(d.key=='1xbet')].clv_hi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpBookBThreeN": {
+  "value": 115.0,
+  "text": "115",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='price_book')&(d.key=='bet365')].n.iloc[0]",
+  "fmt": "int"
+ },
+ "XpBookBThreeCLV": {
+  "value": -0.0068278086288040525,
+  "text": "\\ensuremath{-}0.7\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='price_book')&(d.key=='bet365')].clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpBookBThreeCLVLo": {
+  "value": -0.020395635583444646,
+  "text": "\\ensuremath{-}2.0\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='price_book')&(d.key=='bet365')].clv_lo.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpBookBThreeCLVHi": {
+  "value": 0.006610068321023613,
+  "text": "+0.7\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='price_book')&(d.key=='bet365')].clv_hi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpBookMGMN": {
+  "value": 80.0,
+  "text": "80",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='price_book')&(d.key=='betmgm')].n.iloc[0]",
+  "fmt": "int"
+ },
+ "XpBookMGMCLV": {
+  "value": 0.02310446802368405,
+  "text": "+2.3\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='price_book')&(d.key=='betmgm')].clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpBookMGMCLVLo": {
+  "value": 0.011469162748336332,
+  "text": "+1.1\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='price_book')&(d.key=='betmgm')].clv_lo.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpBookMGMCLVHi": {
+  "value": 0.037072080239776505,
+  "text": "+3.7\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='price_book')&(d.key=='betmgm')].clv_hi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpNoOneXN": {
+  "value": 547.0,
+  "text": "547",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='subset')&(d.key=='excluding 1xBet')].n.iloc[0]",
+  "fmt": "int"
+ },
+ "XpNoOneXCLV": {
+  "value": 0.0031153352037848175,
+  "text": "+0.3\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='subset')&(d.key=='excluding 1xBet')].clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpNoOneXCLVLo": {
+  "value": -0.004047217035526731,
+  "text": "\\ensuremath{-}0.4\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='subset')&(d.key=='excluding 1xBet')].clv_lo.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpNoOneXCLVHi": {
+  "value": 0.010081653395107736,
+  "text": "+1.0\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='subset')&(d.key=='excluding 1xBet')].clv_hi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpPinSTwoN": {
+  "value": 151.0,
+  "text": "151",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='subset')&(d.key=='Pinnacle benchmark, 2025/26')].n.iloc[0]",
+  "fmt": "int"
+ },
+ "XpPinSTwoCLV": {
+  "value": 0.010336829757307668,
+  "text": "+1.0\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='subset')&(d.key=='Pinnacle benchmark, 2025/26')].clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpPinSTwoCLVLo": {
+  "value": -0.0024380939535523388,
+  "text": "\\ensuremath{-}0.2\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='subset')&(d.key=='Pinnacle benchmark, 2025/26')].clv_lo.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpPinSTwoCLVHi": {
+  "value": 0.021774141744333564,
+  "text": "+2.2\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='subset')&(d.key=='Pinnacle benchmark, 2025/26')].clv_hi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpNonPinSTwoN": {
+  "value": 190.0,
+  "text": "190",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='subset')&(d.key=='non-Pinnacle benchmark, 2025/26')].n.iloc[0]",
+  "fmt": "int"
+ },
+ "XpNonPinSTwoCLV": {
+  "value": 0.0014096084838415243,
+  "text": "+0.1\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='subset')&(d.key=='non-Pinnacle benchmark, 2025/26')].clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpNonPinSTwoCLVLo": {
+  "value": -0.006236807747299336,
+  "text": "\\ensuremath{-}0.6\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='subset')&(d.key=='non-Pinnacle benchmark, 2025/26')].clv_lo.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpNonPinSTwoCLVHi": {
+  "value": 0.008593986513527746,
+  "text": "+0.9\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='subset')&(d.key=='non-Pinnacle benchmark, 2025/26')].clv_hi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpNoOneXP": {
+  "value": 0.3990731350131871,
+  "text": "0.399",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='subset')&(d.key=='excluding 1xBet')].clv_p.iloc[0]",
+  "fmt": "p"
+ },
+ "XpLeagueMinCLV": {
+  "value": 0.0011797796707670464,
+  "text": "+0.1\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='league')].clv.min()",
+  "fmt": "pct1s"
+ },
+ "XpLeagueMaxCLV": {
+  "value": 0.02166600493734294,
+  "text": "+2.2\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='league')].clv.max()",
+  "fmt": "pct1s"
+ },
+ "XpNLeaguesPos": {
+  "value": 8.0,
+  "text": "8",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "(d[(d.test=='C-SOFT')&(d.by=='league')].clv>0).sum()",
+  "fmt": "int"
+ },
+ "XpTwoLeagueMaxCLV": {
+  "value": -0.02985528568063627,
+  "text": "\\ensuremath{-}3.0\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='H-DISAGREE')&(d.by=='league')].clv.max()",
+  "fmt": "pct1s"
+ },
+ "DevBookInterwettenN": {
+  "value": 654.0,
+  "text": "654",
+  "source": "paper/generated/data/dev_csoft_by_book.csv",
+  "expr": "d[d.key=='interwetten'].n.iloc[0]",
+  "fmt": "int"
+ },
+ "DevBookInterwettenShare": {
+  "value": 0.34027055150884494,
+  "text": "34\\%",
+  "source": "paper/generated/data/dev_csoft_by_book.csv",
+  "expr": "d[d.key=='interwetten'].n.iloc[0]/d.n.sum()",
+  "fmt": "pct0"
+ },
+ "ThHoTwoZ": {
+  "value": 1.9196749333747822,
+  "text": "+1.92",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test2_holdout']['z_roi_minus_clv_cluster']",
+  "fmt": "f2s"
+ },
+ "ThHoTwoPz": {
+  "value": 0.05886150186821207,
+  "text": "0.059",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test2_holdout']['p_two_sided_cluster']",
+  "fmt": "p"
+ },
+ "ThHoTwoWinRate": {
+  "value": 0.5397727272727273,
+  "text": "54.0\\%",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test2_holdout']['win_rate']",
+  "fmt": "pct1"
+ },
+ "ThHoTwoPClose": {
+  "value": 0.5009983393570554,
+  "text": "50.1\\%",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test2_holdout']['mean_p_close']",
+  "fmt": "pct1"
+ },
+ "ThHoTwoZWins": {
+  "value": 1.53623790929035,
+  "text": "+1.54",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test2_holdout']['z_wins']",
+  "fmt": "f2s"
+ },
+ "ThHoTwoSDUnit": {
+  "value": 1.0632505151809732,
+  "text": "1.06",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test2_holdout']['sd_unit_return']",
+  "fmt": "f2"
+ },
+ "ThHoTwoSERoi": {
+  "value": 0.05667144287551384,
+  "text": "5.7\\%",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test2_holdout']['se_roi_indep']",
+  "fmt": "pct1"
+ },
+ "ThHoThreeZ": {
+  "value": 0.2899655818343232,
+  "text": "+0.29",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test3_holdout']['z_roi_minus_clv_cluster']",
+  "fmt": "f2s"
+ },
+ "ThHoThreePz": {
+  "value": 0.7726427437653408,
+  "text": "0.773",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test3_holdout']['p_two_sided_cluster']",
+  "fmt": "p"
+ },
+ "ThHoThreeWinRate": {
+  "value": 0.526584122359796,
+  "text": "52.7\\%",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test3_holdout']['win_rate']",
+  "fmt": "pct1"
+ },
+ "ThHoThreePClose": {
+  "value": 0.5182695232534477,
+  "text": "51.8\\%",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test3_holdout']['mean_p_close']",
+  "fmt": "pct1"
+ },
+ "ThHoThreeZWins": {
+  "value": 0.6901266614582354,
+  "text": "+0.69",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test3_holdout']['z_wins']",
+  "fmt": "f2s"
+ },
+ "ThHoThreeSDUnit": {
+  "value": 1.2633981027474506,
+  "text": "1.26",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test3_holdout']['sd_unit_return']",
+  "fmt": "f2"
+ },
+ "ThHoThreeSERoi": {
+  "value": 0.03409611928572785,
+  "text": "3.4\\%",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test3_holdout']['se_roi_indep']",
+  "fmt": "pct1"
+ },
+ "ThDevHDisZ": {
+  "value": 2.974331510771228,
+  "text": "+2.97",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['H-DISAGREE_dev']['z_roi_minus_clv_cluster']",
+  "fmt": "f2s"
+ },
+ "ThDevHDisPz": {
+  "value": 0.003094869889897494,
+  "text": "0.003",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['H-DISAGREE_dev']['p_two_sided_cluster']",
+  "fmt": "p"
+ },
+ "ThDevHDisWinRate": {
+  "value": 0.543677702433187,
+  "text": "54.4\\%",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['H-DISAGREE_dev']['win_rate']",
+  "fmt": "pct1"
+ },
+ "ThDevHDisPClose": {
+  "value": 0.5154043710709827,
+  "text": "51.5\\%",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['H-DISAGREE_dev']['mean_p_close']",
+  "fmt": "pct1"
+ },
+ "ThDevHDisZWins": {
+  "value": 2.983921133985445,
+  "text": "+2.98",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['H-DISAGREE_dev']['z_wins']",
+  "fmt": "f2s"
+ },
+ "ThDevHDisSDUnit": {
+  "value": 1.046044681961348,
+  "text": "1.05",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['H-DISAGREE_dev']['sd_unit_return']",
+  "fmt": "f2"
+ },
+ "ThDevHDisSERoi": {
+  "value": 0.02089166575239275,
+  "text": "2.1\\%",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['H-DISAGREE_dev']['se_roi_indep']",
+  "fmt": "pct1"
+ },
+ "ThDevCSoftZ": {
+  "value": -0.3599158086830267,
+  "text": "\\ensuremath{-}0.36",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['C-SOFT_dev']['z_roi_minus_clv_cluster']",
+  "fmt": "f2s"
+ },
+ "ThDevCSoftPz": {
+  "value": 0.7193140870366534,
+  "text": "0.719",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['C-SOFT_dev']['p_two_sided_cluster']",
+  "fmt": "p"
+ },
+ "ThDevCSoftWinRate": {
+  "value": 0.4339229968782518,
+  "text": "43.4\\%",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['C-SOFT_dev']['win_rate']",
+  "fmt": "pct1"
+ },
+ "ThDevCSoftPClose": {
+  "value": 0.43008353300347585,
+  "text": "43.0\\%",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['C-SOFT_dev']['mean_p_close']",
+  "fmt": "pct1"
+ },
+ "ThDevCSoftZWins": {
+  "value": 0.40561286209280895,
+  "text": "+0.41",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['C-SOFT_dev']['z_wins']",
+  "fmt": "f2s"
+ },
+ "ThDevCSoftSDUnit": {
+  "value": 1.7385792796642041,
+  "text": "1.74",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['C-SOFT_dev']['sd_unit_return']",
+  "fmt": "f2"
+ },
+ "ThDevCSoftSERoi": {
+  "value": 0.0396568128477736,
+  "text": "4.0\\%",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['C-SOFT_dev']['se_roi_indep']",
+  "fmt": "pct1"
+ },
+ "ThHoThreeKelly": {
+  "value": 0.0075,
+  "text": "0.75\\%",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test3_holdout']['kelly_fstar']",
+  "fmt": "pct2"
+ },
+ "ThHoThreeKellyApprox": {
+  "value": 0.007436423127497648,
+  "text": "0.74\\%",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test3_holdout']['kelly_fstar_approx']",
+  "fmt": "pct2"
+ },
+ "ThHoThreeVar": {
+  "value": 1.5961747660258578,
+  "text": "1.60",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test3_holdout']['mean_var_unit']",
+  "fmt": "f2"
+ },
+ "ThDevCSoftKelly": {
+  "value": 0.005,
+  "text": "0.50\\%",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['C-SOFT_dev']['kelly_fstar']",
+  "fmt": "pct2"
+ },
+ "ThHoThreeGOne": {
+  "value": 0.4013874863670484,
+  "text": "+0.40",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test3_holdout']['growth_per_bet']['0.0100']*1e4",
+  "fmt": "f2s"
+ },
+ "ThHoThreeGTwo": {
+  "value": -0.716147914761653,
+  "text": "\\ensuremath{-}0.72",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test3_holdout']['growth_per_bet']['0.0200']*1e4",
+  "fmt": "f2s"
+ },
+ "ThHoThreeGFive": {
+  "value": -1.6724815694359463,
+  "text": "\\ensuremath{-}1.67",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test3_holdout']['growth_per_bet']['0.1667']*1e2",
+  "fmt": "f2s"
+ },
+ "ThHoThreeGKelly": {
+  "value": 0.4463353238953826,
+  "text": "+0.45",
+  "source": "paper/generated/data/theory.json",
+  "expr": "max(d['test3_holdout']['growth_per_bet'].values())*1e4",
+  "fmt": "f2s"
+ },
+ "ThRuinSix": {
+  "value": 0.9146287099533249,
+  "text": "91\\%",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test3_holdout']['ruin_diffusion']['6']",
+  "fmt": "pct0"
+ },
+ "ThRuinHundred": {
+  "value": 0.2259854583193856,
+  "text": "23\\%",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test3_holdout']['ruin_diffusion']['100']",
+  "fmt": "pct0"
+ },
+ "ThRuinFifty": {
+  "value": 0.47537927838662214,
+  "text": "48\\%",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test3_holdout']['ruin_diffusion']['50']",
+  "fmt": "pct0"
+ },
+ "NoiseSDTwoK": {
+  "value": 0.03162277660168379,
+  "text": "3.2\\%",
+  "source": "paper/generated/data/roi_noise_table.csv",
+  "expr": "d[(d.odds==2.0)&(d.n==1000)].sd_roi.iloc[0]",
+  "fmt": "pct1"
+ },
+ "NoiseHWTwoThreeFifty": {
+  "value": 0.10476640682967035,
+  "text": "10.5\\%",
+  "source": "paper/generated/data/roi_noise_table.csv",
+  "expr": "d[(d.odds==2.0)&(d.n==350)].ci95_halfwidth.iloc[0]",
+  "fmt": "pct1"
+ },
+ "NeedROIOneTwoSix": {
+  "value": 99285.68658900545,
+  "text": "99{,}286",
+  "source": "paper/generated/data/bets_needed.csv",
+  "expr": "d[(d.odds==2.6)&(d.edge==0.01)].n_roi.iloc[0]",
+  "fmt": "int"
+ },
+ "NeedCLVOneTwoSix": {
+  "value": 320.5233908686667,
+  "text": "321",
+  "source": "paper/generated/data/bets_needed.csv",
+  "expr": "d[(d.odds==2.6)&(d.edge==0.01)].n_clv.iloc[0]",
+  "fmt": "int"
+ },
+ "NeedRatio": {
+  "value": 309.7611263874573,
+  "text": "310",
+  "source": "paper/generated/data/bets_needed.csv",
+  "expr": "d[(d.odds==2.6)&(d.edge==0.01)].n_roi.iloc[0]/d[(d.odds==2.6)&(d.edge==0.01)].n_clv.iloc[0]",
+  "fmt": "f0"
+ },
+ "MDETOneB": {
+  "value": 0.3231882489490941,
+  "text": "0.32",
+  "source": "paper/generated/data/power.json",
+  "expr": "d['mde']['0.0500']['test1_b']",
+  "fmt": "f2"
+ },
+ "MDETwoCLV": {
+  "value": 0.012240014647346099,
+  "text": "1.2\\%",
+  "source": "paper/generated/data/power.json",
+  "expr": "d['mde']['0.0500']['test2_clv']",
+  "fmt": "pct1"
+ },
+ "MDEThreeCLV": {
+  "value": 0.005336135133678149,
+  "text": "0.53\\%",
+  "source": "paper/generated/data/power.json",
+  "expr": "d['mde']['0.0500']['test3_clv']",
+  "fmt": "pct2"
+ },
+ "MDEThreeROI": {
+  "value": 0.07154337806694715,
+  "text": "7.2\\%",
+  "source": "paper/generated/data/power.json",
+  "expr": "d['mde']['0.0500']['test3_roi']",
+  "fmt": "pct1"
+ },
+ "MDETwoROI": {
+  "value": 0.13201664491245008,
+  "text": "13.2\\%",
+  "source": "paper/generated/data/power.json",
+  "expr": "d['mde']['0.0500']['test2_roi']",
+  "fmt": "pct1"
+ },
+ "SDCLVThree": {
+  "value": 0.07200220419179677,
+  "text": "0.072",
+  "source": "paper/generated/data/power.json",
+  "expr": "d['sd_clv_test3_holdout']",
+  "fmt": "f3"
+ },
+ "HypEloK": {
+  "value": 10.0,
+  "text": "10",
+  "source": "research/phase3/results/c2_ratings_best.json",
+  "expr": "d['elo']['k']",
+  "fmt": "int"
+ },
+ "HypEloHFA": {
+  "value": 20.0,
+  "text": "20",
+  "source": "research/phase3/results/c2_ratings_best.json",
+  "expr": "d['elo']['home_adv']",
+  "fmt": "int"
+ },
+ "HypEloLambda": {
+  "value": 0.75,
+  "text": "0.75",
+  "source": "research/phase3/results/c2_ratings_best.json",
+  "expr": "d['elo']['gd_lambda']",
+  "fmt": "f2"
+ },
+ "HypPiLambda": {
+  "value": 0.035,
+  "text": "0.035",
+  "source": "research/phase3/results/c2_ratings_best.json",
+  "expr": "d['pi']['lam']",
+  "fmt": "f3"
+ },
+ "HypPiGamma": {
+  "value": 0.9,
+  "text": "0.9",
+  "source": "research/phase3/results/c2_ratings_best.json",
+  "expr": "d['pi']['gamma']",
+  "fmt": "f1"
+ },
+ "HypPiReg": {
+  "value": 0.1,
+  "text": "0.1",
+  "source": "research/phase3/results/c2_ratings_best.json",
+  "expr": "d['pi']['season_regression']",
+  "fmt": "f1"
+ },
+ "HypRatingConfigs": {
+  "value": 71.0,
+  "text": "71",
+  "source": "research/phase3/results/c2_ratings_best.json",
+  "expr": "d['n_configs_evaluated']",
+  "fmt": "int"
+ },
+ "HypDCXi": {
+  "value": 0.0019,
+  "text": "0.0019",
+  "source": "research/phase3/results/c2_dc_best.json",
+  "expr": "d['xi']",
+  "fmt": "f4"
+ },
+ "HypDCHalfLife": {
+  "value": 0.9988071336286543,
+  "text": "1.0",
+  "source": "research/phase3/results/c2_dc_best.json",
+  "expr": "math.log(2)/d['xi']/365.25",
+  "fmt": "f1"
+ },
+ "HypDCKappa": {
+  "value": 3.0,
+  "text": "3",
+  "source": "research/phase3/results/c2_dc_best.json",
+  "expr": "d['l2']",
+  "fmt": "int"
+ },
+ "HypDCFits": {
+  "value": 4252.0,
+  "text": "4{,}252",
+  "source": "research/phase3/results/c2_dc_best.json",
+  "expr": "d['eval_fits']",
+  "fmt": "int"
+ },
+ "HypDCRhoMean": {
+  "value": -0.046687198694453265,
+  "text": "\\ensuremath{-}0.047",
+  "source": "research/phase3/results/c2_dc_best.json",
+  "expr": "d['rho_mean']",
+  "fmt": "f3s"
+ },
+ "HypDCHome": {
+  "value": 0.2483321444683368,
+  "text": "0.25",
+  "source": "research/phase3/results/c2_dc_best.json",
+  "expr": "d['home_mean']",
+  "fmt": "f2"
+ },
+ "HypLGBMLeaves": {
+  "value": 8.0,
+  "text": "8",
+  "source": "research/phase3/results/c2_ml_best.json",
+  "expr": "d['1X2']['lgbm_num_leaves']",
+  "fmt": "int"
+ },
+ "HypLGBMTrees": {
+  "value": 152.0,
+  "text": "152",
+  "source": "research/phase3/results/c2_ml_best.json",
+  "expr": "d['1X2']['lgbm_n_est']",
+  "fmt": "int"
+ },
+ "HypLGBMTreesOU": {
+  "value": 113.0,
+  "text": "113",
+  "source": "research/phase3/results/c2_ml_best.json",
+  "expr": "d['OU25']['lgbm_n_est']",
+  "fmt": "int"
+ },
+ "HypLRC": {
+  "value": 0.001,
+  "text": "0.001",
+  "source": "research/phase3/results/c2_ml_best.json",
+  "expr": "d['1X2']['lr_C']",
+  "fmt": "f3"
+ },
+ "CfgBankroll": {
+  "value": 30.0,
+  "text": "\\$30",
+  "source": "config/settings.yaml",
+  "expr": "d['bankroll']['starting']",
+  "fmt": "usd0"
+ },
+ "CfgStake": {
+  "value": 5.0,
+  "text": "\\$5",
+  "source": "config/settings.yaml",
+  "expr": "d['bankroll']['fixed_stake']",
+  "fmt": "usd0"
+ },
+ "CfgStakePct": {
+  "value": 0.16666666666666666,
+  "text": "16.7\\%",
+  "source": "config/settings.yaml",
+  "expr": "d['bankroll']['fixed_stake']/d['bankroll']['starting']",
+  "fmt": "pct1"
+ },
+ "CfgCommission": {
+  "value": 0.05,
+  "text": "5\\%",
+  "source": "config/settings.yaml",
+  "expr": "d['exchange_commission']",
+  "fmt": "pct0"
+ },
+ "NTally": {
+  "value": 162.0,
+  "text": "162",
+  "source": "docs/ROADMAP.md",
+  "expr": "int(__import__('re').search(r'Total strategy variants tried: ([0-9]+)', d).group(1))",
+  "fmt": "int"
+ },
+ "DQChecked": {
+  "value": 176.0,
+  "text": "176",
+  "source": "research/data_quality_report.md",
+  "expr": "int(__import__('re').search(r'League-seasons checked: ([0-9]+)', d).group(1))",
+  "fmt": "int"
+ },
+ "DQFailed": {
+  "value": 84.0,
+  "text": "84",
+  "source": "research/data_quality_report.md",
+  "expr": "int(__import__('re').search(r'Failed checks: ([0-9]+)', d).group(1))",
+  "fmt": "int"
+ },
+ "DQFailedExCov": {
+  "value": 28.0,
+  "text": "28",
+  "source": "research/data_quality_report.md",
+  "expr": "int(__import__('re').search(r'Failed checks: [0-9]+ [(]([0-9]+) excluding', d).group(1))",
+  "fmt": "int"
+ },
+ "DQRowsOverround": {
+  "value": 23.0,
+  "text": "23",
+  "source": "research/data_quality_report.md",
+  "expr": "len(__import__('re').findall(r'implausible_overround', d.split('## Closing')[0]))",
+  "fmt": "int"
+ },
+ "StakeOverKelly": {
+  "value": 1.3333333333333335,
+  "text": "1.3",
+  "source": "paper/generated/data/theory.json",
+  "expr": "0.01/d['test3_holdout']['kelly_fstar']",
+  "fmt": "f1"
+ },
+ "FiveOverKelly": {
+  "value": 22.22222222222222,
+  "text": "22",
+  "source": "paper/generated/data/theory.json",
+  "expr": "(5/30)/d['test3_holdout']['kelly_fstar']",
+  "fmt": "f0"
+ },
+ "ExpUnitsSeason": {
+  "value": 8.148638944156348,
+  "text": "8.1",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test3_holdout']['n']/2*d['test3_holdout']['clv']",
+  "fmt": "f1"
+ },
+ "SDUnitsSeason": {
+  "value": 33.10247689942176,
+  "text": "33",
+  "source": "paper/generated/data/theory.json",
+  "expr": "(d['test3_holdout']['n']/2)**0.5*d['test3_holdout']['sd_unit_return']",
+  "fmt": "f0"
+ },
+ "BetsPerSeasonThree": {
+  "value": 686.5,
+  "text": "686",
+  "source": "paper/generated/data/theory.json",
+  "expr": "d['test3_holdout']['n']/2",
+  "fmt": "int"
+ },
+ "SizeRC": {
+  "value": 0.055,
+  "text": "5.5\\%",
+  "source": "paper/generated/data/spa_size.json",
+  "expr": "d['size_rc']",
+  "fmt": "pct1"
+ },
+ "SizeSPA": {
+  "value": 0.075,
+  "text": "7.5\\%",
+  "source": "paper/generated/data/spa_size.json",
+  "expr": "d['size_spa']",
+  "fmt": "pct1"
+ },
+ "SizeN": {
+  "value": 200.0,
+  "text": "200",
+  "source": "paper/generated/data/spa_size.json",
+  "expr": "d['n_datasets']",
+  "fmt": "int"
+ },
+ "NFrozenFiles": {
+  "value": 23.0,
+  "text": "23",
+  "source": "docs/PREREGISTRATION.md",
+  "expr": "len(__import__('re').findall(r'[|] `([^`]+)` [|] `([0-9a-f]{64})` [|]', d))",
+  "fmt": "int"
+ },
+ "NAccessLog": {
+  "value": 4.0,
+  "text": "4",
+  "source": "research/holdout_access.log",
+  "expr": "len(d.strip().splitlines())",
+  "fmt": "int"
+ },
+ "XpEdgeFiveN": {
+  "value": 9.0,
+  "text": "9",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='edge_band')&(d.key=='5%+')].n.iloc[0]",
+  "fmt": "int"
+ },
+ "XpNoEdgeFiveCLV": {
+  "value": 0.011636932152903212,
+  "text": "+1.16\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='subset')&(d.key=='excluding claimed edge 5%+')].clv.iloc[0]",
+  "fmt": "pct2s"
+ },
+ "XpNoEdgeFiveCLVLo": {
+  "value": 0.007258417631311033,
+  "text": "+0.73\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='subset')&(d.key=='excluding claimed edge 5%+')].clv_lo.iloc[0]",
+  "fmt": "pct2s"
+ },
+ "XpNoEdgeFiveCLVHi": {
+  "value": 0.015606370756975007,
+  "text": "+1.56\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='subset')&(d.key=='excluding claimed edge 5%+')].clv_hi.iloc[0]",
+  "fmt": "pct2s"
+ },
+ "XpEdgeLowN": {
+  "value": 919.0,
+  "text": "919",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='edge_band')&(d.key=='0-1%')].n.iloc[0]",
+  "fmt": "int"
+ },
+ "XpEdgeLowCLV": {
+  "value": 0.004952927859729078,
+  "text": "+0.5\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='edge_band')&(d.key=='0-1%')].clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpEdgeMidCLV": {
+  "value": 0.025367610646451978,
+  "text": "+2.5\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='edge_band')&(d.key=='1-2%')].clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpOneXLowEdgeCLV": {
+  "value": 0.010706031666767138,
+  "text": "+1.1\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='book_x_edge')&(d.key=='1xBet / 0-1%')].clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpOneXLowEdgeCLVLo": {
+  "value": 0.004301345671288628,
+  "text": "+0.4\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='book_x_edge')&(d.key=='1xBet / 0-1%')].clv_lo.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpOneXLowEdgeCLVHi": {
+  "value": 0.016639357041042527,
+  "text": "+1.7\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='book_x_edge')&(d.key=='1xBet / 0-1%')].clv_hi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpOtherLowEdgeCLV": {
+  "value": -0.0033181126267818753,
+  "text": "\\ensuremath{-}0.3\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='book_x_edge')&(d.key=='other / 0-1%')].clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpOtherLowEdgeCLVLo": {
+  "value": -0.01123996864503059,
+  "text": "\\ensuremath{-}1.1\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='book_x_edge')&(d.key=='other / 0-1%')].clv_lo.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpOtherLowEdgeCLVHi": {
+  "value": 0.004203590777239634,
+  "text": "+0.4\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='book_x_edge')&(d.key=='other / 0-1%')].clv_hi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpOneXShareCLVSum": {
+  "value": 0.8954372400011446,
+  "text": "90\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='subset')&(d.key=='1xBet only')].clv_sum.iloc[0]/(d[(d.test=='C-SOFT')&(d.by=='subset')&(d.key=='1xBet only')].clv_sum.iloc[0]+d[(d.test=='C-SOFT')&(d.by=='subset')&(d.key=='excluding 1xBet')].clv_sum.iloc[0])",
+  "fmt": "pct0"
+ },
+ "HolmTwoFamOne": {
+  "value": 1.0,
+  "text": "1.000",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "min(1.0, 2*min(d['results']['test1']['p_one_sided'],d['results']['test2']['clv_test']['p_one_sided'])) if d['results']['test1']['p_one_sided'] <= d['results']['test2']['clv_test']['p_one_sided'] else max(min(1.0, 2*d['results']['test2']['clv_test']['p_one_sided']), d['results']['test1']['p_one_sided'])",
+  "fmt": "p"
+ },
+ "BonfAll": {
+  "value": 0.00030303030303030303,
+  "text": "\\ensuremath{3.0\\times10^{-4}}",
+  "source": "docs/ROADMAP.md",
+  "expr": "0.05/(int(__import__('re').search(r'Total strategy variants tried: ([0-9]+)', d).group(1))+3)",
+  "fmt": "p"
+ },
+ "OneXShareSOne": {
+  "value": 0.9742798353909465,
+  "text": "97\\%",
+  "source": "paper/generated/data/books_share_by_season.csv",
+  "expr": "d[d.season=='2425']['1xbet'].iloc[0]",
+  "fmt": "pct0"
+ },
+ "OneXShareSTwo": {
+  "value": 0.0,
+  "text": "0\\%",
+  "source": "paper/generated/data/books_share_by_season.csv",
+  "expr": "d[d.season=='2526']['1xbet'].iloc[0]",
+  "fmt": "pct0"
+ },
+ "XpSOneNoOneXN": {
+  "value": 206.0,
+  "text": "206",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='subset')&(d.key=='2024/25 excluding 1xBet')].n.iloc[0]",
+  "fmt": "int"
+ },
+ "XpSOneNoOneXCLV": {
+  "value": -0.0006048473243352076,
+  "text": "\\ensuremath{-}0.1\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='subset')&(d.key=='2024/25 excluding 1xBet')].clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpSOneNoOneXCLVLo": {
+  "value": -0.015585119724237751,
+  "text": "\\ensuremath{-}1.6\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='subset')&(d.key=='2024/25 excluding 1xBet')].clv_lo.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "XpSOneNoOneXCLVHi": {
+  "value": 0.015342436279928219,
+  "text": "+1.5\\%",
+  "source": "paper/generated/data/holdout_exploratory.csv",
+  "expr": "d[(d.test=='C-SOFT')&(d.by=='subset')&(d.key=='2024/25 excluding 1xBet')].clv_hi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "RdNSuccess": {
+  "value": 1.0,
+  "text": "1",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "sum(v == 'SUCCESS' for v in d['verdict'].values())",
+  "fmt": "int"
+ },
+ "RdNFailure": {
+  "value": 2.0,
+  "text": "2",
+  "source": "research/phase4/results/holdout/results.json",
+  "expr": "sum(v == 'FAILURE' for v in d['verdict'].values())",
+  "fmt": "int"
+ },
+ "RdAllPinOneXTwoROI": {
+  "value": -0.03531784052697038,
+  "text": "\\ensuremath{-}3.5\\%",
+  "source": "research/phase3/results/c4_clv.csv",
+  "expr": "d[(d.market=='1X2')&(d.price=='pinnacle_pre')&(d.model=='ALL_OUTCOMES')].roi_pre.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "RdAllPinOneXTwoN": {
+  "value": 65127.0,
+  "text": "65{,}127",
+  "source": "research/phase3/results/c4_clv.csv",
+  "expr": "d[(d.market=='1X2')&(d.price=='pinnacle_pre')&(d.model=='ALL_OUTCOMES')].n_bets.iloc[0]",
+  "fmt": "int"
+ },
+ "RdAllAvgOneXTwoROI": {
+  "value": -0.05426178244360062,
+  "text": "\\ensuremath{-}5.4\\%",
+  "source": "research/phase3/results/c4_clv.csv",
+  "expr": "d[(d.market=='1X2')&(d.price=='avg_pre')&(d.model=='ALL_OUTCOMES')].roi_pre.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "RdAllAvgOneXTwoN": {
+  "value": 26862.0,
+  "text": "26{,}862",
+  "source": "research/phase3/results/c4_clv.csv",
+  "expr": "d[(d.market=='1X2')&(d.price=='avg_pre')&(d.model=='ALL_OUTCOMES')].n_bets.iloc[0]",
+  "fmt": "int"
+ },
+ "RdAllPinOUROI": {
+  "value": -0.03508208703474643,
+  "text": "\\ensuremath{-}3.5\\%",
+  "source": "research/phase3/results/c4_clv.csv",
+  "expr": "d[(d.market=='OU25')&(d.price=='pinnacle_pre')&(d.model=='ALL_OUTCOMES')].roi_pre.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "RdAllPinOUN": {
+  "value": 17786.0,
+  "text": "17{,}786",
+  "source": "research/phase3/results/c4_clv.csv",
+  "expr": "d[(d.market=='OU25')&(d.price=='pinnacle_pre')&(d.model=='ALL_OUTCOMES')].n_bets.iloc[0]",
+  "fmt": "int"
+ },
+ "RdAllAvgOUROI": {
+  "value": -0.05325923431009319,
+  "text": "\\ensuremath{-}5.3\\%",
+  "source": "research/phase3/results/c4_clv.csv",
+  "expr": "d[(d.market=='OU25')&(d.price=='avg_pre')&(d.model=='ALL_OUTCOMES')].roi_pre.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "RdAllAvgOUN": {
+  "value": 17814.0,
+  "text": "17{,}814",
+  "source": "research/phase3/results/c4_clv.csv",
+  "expr": "d[(d.market=='OU25')&(d.price=='avg_pre')&(d.model=='ALL_OUTCOMES')].n_bets.iloc[0]",
+  "fmt": "int"
+ },
+ "RdEnsEdgeZeroCLV": {
+  "value": -0.036257099177228434,
+  "text": "\\ensuremath{-}3.6\\%",
+  "source": "research/phase3/results/c4_clv.csv",
+  "expr": "d[(d.market=='1X2')&(d.price=='pinnacle_pre')&(d.model=='ens')&(d.threshold==0.0)].mean_fair_clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "RdEnsEdgeZeroN": {
+  "value": 26604.0,
+  "text": "26{,}604",
+  "source": "research/phase3/results/c4_clv.csv",
+  "expr": "d[(d.market=='1X2')&(d.price=='pinnacle_pre')&(d.model=='ens')&(d.threshold==0.0)].n_bets.iloc[0]",
+  "fmt": "int"
+ },
+ "RdEnsEdgeTenCLV": {
+  "value": -0.04285603027152464,
+  "text": "\\ensuremath{-}4.3\\%",
+  "source": "research/phase3/results/c4_clv.csv",
+  "expr": "d[(d.market=='1X2')&(d.price=='pinnacle_pre')&(d.model=='ens')&(d.threshold==0.1)].mean_fair_clv.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "RdEnsEdgeTenN": {
+  "value": 12142.0,
+  "text": "12{,}142",
+  "source": "research/phase3/results/c4_clv.csv",
+  "expr": "d[(d.market=='1X2')&(d.price=='pinnacle_pre')&(d.model=='ens')&(d.threshold==0.1)].n_bets.iloc[0]",
+  "fmt": "int"
+ },
+ "RdEdgeVariantsNeg": {
+  "value": 56.0,
+  "text": "56",
+  "source": "research/phase3/results/c4_clv.csv",
+  "expr": "(d[d.model!='ALL_OUTCOMES'].clv_hi < 0).sum()",
+  "fmt": "int"
+ },
+ "RdEdgeVariantsAll": {
+  "value": 56.0,
+  "text": "56",
+  "source": "research/phase3/results/c4_clv.csv",
+  "expr": "(d.model!='ALL_OUTCOMES').sum()",
+  "fmt": "int"
+ },
+ "RdFavN": {
+  "value": 1791.0,
+  "text": "1{,}791",
+  "source": "research/phase3/results/c6_e7_low_odds.csv",
+  "expr": "d[(d['range']=='1.10-1.30')&(d['filter']=='all')&(d['price']=='o_pc')].n_bets.iloc[0]",
+  "fmt": "int"
+ },
+ "RdFavWin": {
+  "value": 0.8107202680067002,
+  "text": "81\\%",
+  "source": "research/phase3/results/c6_e7_low_odds.csv",
+  "expr": "d[(d['range']=='1.10-1.30')&(d['filter']=='all')&(d['price']=='o_pc')].win_rate.iloc[0]",
+  "fmt": "pct0"
+ },
+ "RdFavBreakeven": {
+  "value": 0.8255078230472959,
+  "text": "83\\%",
+  "source": "research/phase3/results/c6_e7_low_odds.csv",
+  "expr": "d[(d['range']=='1.10-1.30')&(d['filter']=='all')&(d['price']=='o_pc')].breakeven.iloc[0]",
+  "fmt": "pct0"
+ },
+ "RdFavROIPin": {
+  "value": -0.018012283640424356,
+  "text": "\\ensuremath{-}1.8\\%",
+  "source": "research/phase3/results/c6_e7_low_odds.csv",
+  "expr": "d[(d['range']=='1.10-1.30')&(d['filter']=='all')&(d['price']=='o_pc')].roi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "RdFavROIAvg": {
+  "value": -0.063109243697479,
+  "text": "\\ensuremath{-}6.3\\%",
+  "source": "research/phase3/results/c6_e7_low_odds.csv",
+  "expr": "d[(d['range']=='1.10-1.30')&(d['filter']=='all')&(d['price']=='o_ac')].roi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "RdFavROIAvgLo": {
+  "value": -0.10072613939286784,
+  "text": "\\ensuremath{-}10.1\\%",
+  "source": "research/phase3/results/c6_e7_low_odds.csv",
+  "expr": "d[(d['range']=='1.10-1.30')&(d['filter']=='all')&(d['price']=='o_ac')].roi_lo.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "RdFavROIAvgHi": {
+  "value": -0.02582458454367359,
+  "text": "\\ensuremath{-}2.6\\%",
+  "source": "research/phase3/results/c6_e7_low_odds.csv",
+  "expr": "d[(d['range']=='1.10-1.30')&(d['filter']=='all')&(d['price']=='o_ac')].roi_hi.iloc[0]",
+  "fmt": "pct1s"
+ },
+ "RdFavNAvg": {
+  "value": 714.0,
+  "text": "714",
+  "source": "research/phase3/results/c6_e7_low_odds.csv",
+  "expr": "d[(d['range']=='1.10-1.30')&(d['filter']=='all')&(d['price']=='o_ac')].n_bets.iloc[0]",
+  "fmt": "int"
+ },
+ "RdNModels": {
+  "value": 7.0,
+  "text": "7",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "(d.model!='MARKET').sum()",
+  "fmt": "int"
+ },
+ "RdNModelsWorse": {
+  "value": 7.0,
+  "text": "7",
+  "source": "research/phase3/results/c3_1X2_top5_models.csv",
+  "expr": "((d.model!='MARKET')&(d.dLL_lo>0)).sum()",
+  "fmt": "int"
+ }
+}
