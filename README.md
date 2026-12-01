@@ -19,7 +19,7 @@ game where it counts: nothing we built made a significant profit.
 
 ---
 
-## 📄 The paper
+## The paper
 
 > **Can Free Data Beat the Football Betting Market? A Pre-Registered Evaluation of Forecasting Models and
 > Price-Dispersion Strategies**<br>
@@ -37,7 +37,7 @@ statistically significant profit.
 
 ---
 
-## ⚽ Full-time result
+## Full-time result
 
 <p align="center">
   <img src="assets/scoreboard.svg" width="100%" alt="Scoreboard: Bettor 1, Bookmaker 2. Test 1 failure, test 2 failure, test 3 success under review.">
@@ -59,7 +59,7 @@ statistically significant profit.
 
 ---
 
-## 🟥 The reasons you lose
+## The reasons you lose
 
 ### 1. The closing line knows more than any model built from free data
 
@@ -128,7 +128,7 @@ data-recording artifact rather than something a bettor could have taken.
 
 ---
 
-## 🔬 How we tested it: the VAR check
+## How we tested it: the VAR check
 
 Most "winning systems" are tested on the same data they were tuned on. This project used the rules of empirical
 finance:
@@ -159,7 +159,7 @@ test on new seasons is already pre-registered in
 
 ---
 
-## 📊 Data
+## Data
 
 - **Source:** [Football-Data.co.uk](https://www.football-data.co.uk/data.php): results and bookmaker odds for
   8 leagues (England 1–2, Spain, Italy, Germany, France, Netherlands and Portugal), 176
@@ -173,7 +173,7 @@ test on new seasons is already pre-registered in
 
 ---
 
-## 🛠️ Reproduce it
+## Reproduce it
 
 Python 3.12 is required. Run everything from the repository root.
 
@@ -216,7 +216,7 @@ against the published SHA-256 hashes. The paper's Data availability statement ha
 
 ---
 
-## 🗂️ Repository structure
+## Repository structure
 
 ```
 ├── paper/                 the paper: LaTeX sources, main.pdf, HTML/Markdown builds
@@ -235,7 +235,7 @@ against the published SHA-256 hashes. The paper's Data availability statement ha
 
 ---
 
-## 📚 Cite this work
+## Cite this work
 
 Citation metadata is in [`CITATION.cff`](CITATION.cff); GitHub's "Cite this repository" button uses it.
 
@@ -252,7 +252,7 @@ Citation metadata is in [`CITATION.cff`](CITATION.cff); GitHub's "Cite this repo
 
 ---
 
-## ⚠️ Disclaimer and responsible gambling
+## Disclaimer and responsible gambling
 
 This is research, carried out with **paper trading only**: no real money was wagered. Nothing here is betting advice,
 and nothing here is a system for winning.
